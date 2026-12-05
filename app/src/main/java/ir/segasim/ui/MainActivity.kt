@@ -75,6 +75,10 @@ data class PlaySession(
 class MainActivity : androidx.activity.ComponentActivity() {
     override fun onCreate(savedInstanceState: android.os.Bundle?) {
         super.onCreate(savedInstanceState)
+        // لبه‌تالبه: پس‌زمینه زیر نوارهای سیستم می‌رود و منوها با
+        // safeDrawing خودشان فاصله می‌گیرند. در صفحه‌ی بازی نوارها پنهان
+        // می‌شوند و ناحیه‌ی دسته تغییری نمی‌کند (چیدمان ذخیره‌شده پاک نشود).
+        androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
         setContent { AppRoot() }
     }
 }
@@ -704,8 +708,21 @@ fun loadAndPlay(
                 g.remoteUrl != null -> downloadBytes(g.remoteUrl)
                 else -> null
             }
-            if (rom != null) onPlay(PlaySession(g.title, rom, mode, null))
-            else statusUpdater("ROM در دسترس نیست")
+            if (rom != null) {
+                onPlay(PlaySession(g.title, rom, mode, null))
+            } else if (g.assetPath != null) {
+                statusUpdater("ROM «${g.title}» در برنامه نیست — فایل آن را در ${g.assetPath} بگذار")
+            } else {
+                statusUpdater("ROM «${g.title}» در دسترس نیست")
+            }
+        } catch (e: java.io.FileNotFoundException) {
+            statusUpdater(
+                if (g.assetPath != null) {
+                    "ROM «${g.title}» در برنامه نیست — فایل آن را در ${g.assetPath} بگذار"
+                } else {
+                    "ROM «${g.title}» در دسترس نیست"
+                }
+            )
         } catch (e: Exception) {
             statusUpdater("خطا در بارگذاری: ${e.message}")
         }

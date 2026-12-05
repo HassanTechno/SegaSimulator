@@ -385,6 +385,71 @@ Java_ir_segasim_emu_EmulatorCore_nativeLoadState(JNIEnv *env, jclass clazz,
    return ok ? JNI_TRUE : JNI_FALSE;
 }
 
+/* ------------------------------------------------------------------ */
+/* Battery-backed SRAM (in-game saves)                                  */
+/* The core exposes it through retro_get_memory_data; the frontend is   */
+/* responsible for persisting it between sessions.                      */
+/* ------------------------------------------------------------------ */
+#define SRAM_MAX_SIZE 0x10000
+
+JNIEXPORT jint JNICALL
+Java_ir_segasim_emu_EmulatorCore_nativeSramSize(JNIEnv *env, jclass clazz)
+{
+   (void)env; (void)clazz;
+   if (!retro_get_memory_data(RETRO_MEMORY_SAVE_RAM))
+      return 0;
+   size_t size = retro_get_memory_size(RETRO_MEMORY_SAVE_RAM);
+   if (size > SRAM_MAX_SIZE)
+      size = SRAM_MAX_SIZE;
+   return (jint)size;
+}
+
+JNIEXPORT jint JNICALL
+Java_ir_segasim_emu_EmulatorCore_nativeSramRead(JNIEnv *env, jclass clazz,
+                                                jbyteArray out)
+{
+   (void)clazz;
+   void *mem = retro_get_memory_data(RETRO_MEMORY_SAVE_RAM);
+   if (!mem)
+      return 0;
+   size_t size = retro_get_memory_size(RETRO_MEMORY_SAVE_RAM);
+   if (size > SRAM_MAX_SIZE)
+      size = SRAM_MAX_SIZE;
+   jsize len = (*env)->GetArrayLength(env, out);
+   if (size > (size_t)len)
+      size = (size_t)len;
+   if (size > 0)
+      (*env)->SetByteArrayRegion(env, out, 0, (jsize)size, (const jbyte *)mem);
+   return (jint)size;
+}
+
+JNIEXPORT jboolean JNICALL
+Java_ir_segasim_emu_EmulatorCore_nativeSramWrite(JNIEnv *env, jclass clazz,
+                                                 jbyteArray data)
+{
+   (void)clazz;
+   void *mem = retro_get_memory_data(RETRO_MEMORY_SAVE_RAM);
+   if (!mem)
+      return JNI_FALSE;
+   size_t max = retro_get_memory_size(RETRO_MEMORY_SAVE_RAM);
+   if (max == 0)
+      return JNI_FALSE;
+   if (max > SRAM_MAX_SIZE)
+      max = SRAM_MAX_SIZE;
+
+   jsize len = (*env)->GetArrayLength(env, data);
+   jbyte *buf = (*env)->GetByteArrayElements(env, data, NULL);
+   if (!buf)
+      return JNI_FALSE;
+   /* uninitialised SRAM reads as 0xFF on real hardware */
+   memset(mem, 0xff, max);
+   size_t n = (size_t)len < max ? (size_t)len : max;
+   if (n > 0)
+      memcpy(mem, buf, n);
+   (*env)->ReleaseByteArrayElements(env, data, buf, JNI_ABORT);
+   return JNI_TRUE;
+}
+
 JNIEXPORT void JNICALL
 Java_ir_segasim_emu_EmulatorCore_nativeReset(JNIEnv *env, jclass clazz)
 {

@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">سگاگیم</string>
+    <!-- فقط در build type «unlocked» استفاده می‌شود؛ هرگز برای فروشگاه نیست. -->
+    <string name="app_name_test">سگاگیم تست</string>
     <string name="rom_pick">انتخاب فایل ROM</string>
 </resources>

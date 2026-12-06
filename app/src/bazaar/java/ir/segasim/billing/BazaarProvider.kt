@@ -9,7 +9,9 @@ import ir.cafebazaar.poolakey.Payment
 import ir.cafebazaar.poolakey.config.PaymentConfiguration
 import ir.cafebazaar.poolakey.config.SecurityCheck
 import ir.cafebazaar.poolakey.entity.PurchaseInfo
+import ir.cafebazaar.poolakey.entity.PurchaseState
 import ir.cafebazaar.poolakey.request.PurchaseRequest
+import ir.segasim.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.suspendCancellableCoroutine
@@ -28,7 +30,7 @@ import kotlin.coroutines.resume
  *  1. اپ را در https://developers.cafebazaar.ir اضافه کنید.
  *  2. در بخش «کلید امضا»، SHA-256 کلید release محلی (خارج از git) را ثبت کنید.
  *  3. محصولی با شناسه‌ی «PremiumSegaGame» و نوع «غیرمصرفی» بسازید.
- *  4. مقدار BAZAAR_RSA_KEY را با کلید عمومی RSA پنل جایگزین کنید.
+ *  4. کلید عمومی RSA پنل را در local.properties با کلید bazaar.rsa.key بگذارید.
  *
  * API واقعی Poolakey 2.2.0 (استخراج‌شده از باینری AAR با javap):
  *  - Payment(context, PaymentConfiguration(localSecurityCheck))
@@ -38,7 +40,7 @@ import kotlin.coroutines.resume
  *      PurchaseQueryCallback DSL: querySucceed { List<PurchaseInfo> } / queryFailed { Throwable }
  *  - purchaseProduct(ActivityResultRegistry, PurchaseRequest, Function1<PurchaseCallback, Unit>)
  *      PurchaseCallback DSL: purchaseSucceed { PurchaseInfo } / purchaseCanceled { } / purchaseFailed { }
- *  - SecurityCheck.Enable(rsaPublicKey: String) / SecurityCheck.Disable
+ *  - SecurityCheck.Enable(rsaPublicKey: String) — برای انتشار واقعی الزامی است
  *  - Connection.disconnect()
  */
 class BazaarProvider(
@@ -46,6 +48,18 @@ class BazaarProvider(
     private val sku: String,
 ) : BillingProvider {
     override val displayName: String = "بازار"
+
+    /** کلید عمومی RSA که Gradle از local.properties در منابع تزریق کرده است. */
+    private val rsaKey: String = context.getString(R.string.bazaar_rsa_key).trim()
+
+    private val rsaConfigured: Boolean =
+        rsaKey.isNotBlank() && !rsaKey.startsWith("PASTE_")
+
+    init {
+        if (!rsaConfigured) {
+            Log.w(TAG, "بازار: کلید RSA تنظیم نشده — خرید و بازیابی تأیید نمی‌شود")
+        }
+    }
 
     private var payment: Payment? = null
     private var connection: Connection? = null
@@ -66,21 +80,24 @@ class BazaarProvider(
     override fun isAvailable(): Boolean = isAppInstalled(context, BAZAAR_PKG)
 
     override fun connect(): Boolean {
-        if (!isAvailable()) return false
+        if (!isAvailable()) {
+            onPurchaseError?.invoke("بازار روی این گوشی نصب نیست")
+            return false
+        }
+        if (!rsaConfigured) {
+            onPurchaseError?.invoke(
+                "کلید RSA بازار تنظیم نشده است؛ bazaar.rsa.key را در local.properties بگذارید",
+            )
+            return false
+        }
         if (connected.get()) return true
         return try {
+            // طبق مستندات Poolakey، برای انتشار واقعی باید SecurityCheck.Enable
+            // با کلید عمومی پنل بازار استفاده شود؛ خاموش‌کردن آن فقط برای
+            // REST API مجاز است و اینجا انجام نمی‌شود.
             val config =
                 PaymentConfiguration(
-                    // اگر کلید RSA هنوز جایگزین نشده، صحت‌سنجی محلی موقتاً خاموش
-                    // می‌شود تا تست خرید/restore کار کند؛ قبل از انتشار عمومی حتماً
-                    // کلید واقعی پنل را قرار دهید تا رسیدهای جعلی رد شوند.
-                    localSecurityCheck =
-                        if (BAZAAR_RSA_KEY.startsWith("PASTE_")) {
-                            Log.w(TAG, "کلید RSA بازار تنظیم نشده — صحت‌سنجی محلی خاموش است")
-                            SecurityCheck.Disable
-                        } else {
-                            SecurityCheck.Enable(BAZAAR_RSA_KEY)
-                        },
+                    localSecurityCheck = SecurityCheck.Enable(rsaKey),
                 )
             val p = Payment(context, config).also { payment = it }
             connection =
@@ -90,7 +107,9 @@ class BazaarProvider(
                         Log.d(TAG, "Poolakey: اتصال موفق")
                     }
                     connectionFailed { e ->
+                        connected.set(false)
                         Log.w(TAG, "Poolakey: اتصال ناموفق — ${e.message}")
+                        onPurchaseError?.invoke("اتصال به بازار ناموفق بود: ${e.message}")
                     }
                     disconnected {
                         connected.set(false)
@@ -99,6 +118,7 @@ class BazaarProvider(
             true // اتصال غیرهمگام است؛ نتیجه در callback ثبت می‌شود
         } catch (e: Throwable) {
             Log.w(TAG, "Poolakey: خطای اتصال — ${e.javaClass.simpleName}: ${e.message}")
+            onPurchaseError?.invoke("اتصال به بازار ناموفق بود: ${e.message}")
             false
         }
     }
@@ -120,7 +140,13 @@ class BazaarProvider(
                 suspendCancellableCoroutine<Set<String>> { cont ->
                     p.getPurchasedProducts {
                         querySucceed { list: List<PurchaseInfo> ->
-                            val ids = list.map { it.productId }.toSet()
+                            // فقط خریدهای فعال؛ رسید refunded نباید قفل را باز کند.
+                            val ids =
+                                list.filter {
+                                    it.purchaseState == PurchaseState.PURCHASED &&
+                                        it.packageName == context.packageName
+                                }.map { it.productId }
+                                    .toSet()
                             Log.d(TAG, "Poolakey: محصولات متعلق = $ids")
                             cont.resume(ids.filter { it == sku }.toSet())
                         }
@@ -150,8 +176,20 @@ class BazaarProvider(
         return try {
             p.purchaseProduct(registry, PurchaseRequest(productId = sku)) {
                 purchaseSucceed { info ->
-                    Log.d(TAG, "Poolakey: خرید موفق — ${info.productId}")
-                    onPurchased?.invoke()
+                    // رسید باید مربوط به همین برنامه، همین محصول و فعال باشد.
+                    if (info.productId != sku ||
+                        info.packageName != context.packageName ||
+                        info.purchaseState != PurchaseState.PURCHASED
+                    ) {
+                        Log.w(
+                            TAG,
+                            "Poolakey: رسید نامعتبر — sku=${info.productId} pkg=${info.packageName}",
+                        )
+                        onPurchaseError?.invoke("رسید خرید با این برنامه هم‌خوانی ندارد")
+                    } else {
+                        Log.d(TAG, "Poolakey: خرید موفق — ${info.productId}")
+                        onPurchased?.invoke()
+                    }
                 }
                 purchaseCanceled {
                     Log.d(TAG, "Poolakey: خرید لغو شد")
@@ -195,12 +233,5 @@ class BazaarProvider(
             } catch (_: Exception) {
                 false
             }
-
-        /**
-         * کلید عمومی RSA بازار (Base64) — از پنل توسعه‌دهندگان بازار.
-         * قبل از انتشار عمومی جایگزین شود؛ بدون آن، صحت‌سنجی امضای
-         * رسیدها شکست می‌خورد و restore کار نمی‌کند.
-         */
-        private const val BAZAAR_RSA_KEY = "PASTE_YOUR_BAZAAR_RSA_PUBLIC_KEY_HERE"
     }
 }

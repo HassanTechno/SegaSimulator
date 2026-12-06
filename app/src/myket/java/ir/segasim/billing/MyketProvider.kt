@@ -45,8 +45,11 @@ class MyketProvider(
     /** کلید عمومی RSA که Gradle از local.properties در منابع تزریق کرده است. */
     private val rsaKey: String = context.getString(R.string.myket_rsa_key).trim()
 
+    private val rsaConfigured: Boolean =
+        rsaKey.isNotBlank() && !rsaKey.startsWith("PASTE_")
+
     init {
-        if (rsaKey.startsWith("PASTE_")) {
+        if (!rsaConfigured) {
             Log.w(TAG, "مایکت: کلید RSA تنظیم نشده — خرید/بازیابی تأیید نمی‌شود")
         }
     }
@@ -68,7 +71,16 @@ class MyketProvider(
     override fun isAvailable(): Boolean = isAppInstalled(context, MYKET_PKG)
 
     override fun connect(): Boolean {
-        if (!isAvailable()) return false
+        if (!isAvailable()) {
+            onPurchaseError?.invoke("مایکت روی این گوشی نصب نیست")
+            return false
+        }
+        if (!rsaConfigured) {
+            onPurchaseError?.invoke(
+                "کلید RSA مایکت تنظیم نشده است؛ myket.rsa.key را در local.properties بگذارید",
+            )
+            return false
+        }
         if (helper != null) return true
         synchronized(this) {
             if (helper != null) return true
@@ -103,7 +115,9 @@ class MyketProvider(
             var owned = false
             try {
                 h.queryInventoryAsync(false, listOf(sku)) { result: IabResult, inv: Inventory? ->
-                    if (result.isSuccess && inv?.getPurchase(sku) != null) {
+                    val purchase = inv?.getPurchase(sku)
+                    // 0 = purchased؛ رسید refunded/canceled نباید قفل را باز کند.
+                    if (result.isSuccess && purchase != null && purchase.purchaseState == 0) {
                         owned = true
                         Log.d(TAG, "مایکت: خرید قبلی یافت شد")
                     } else if (!result.isSuccess) {
@@ -132,9 +146,25 @@ class MyketProvider(
                         result: IabResult,
                         info: Purchase?,
                     ) {
-                        if (result.isSuccess) {
-                            Log.d(TAG, "مایکت: خرید موفق — ${info?.sku}")
+                        if (result.response == IabHelper.BILLING_RESPONSE_RESULT_ITEM_ALREADY_OWNED) {
+                            // محصول غیرمصرفی است؛ «قبلاً خریداری شده» یعنی باید باز شود.
+                            Log.d(TAG, "مایکت: محصول قبلاً خریداری شده — باز می‌شود")
                             onPurchased?.invoke()
+                        } else if (result.isSuccess) {
+                            if (info == null ||
+                                info.sku != sku ||
+                                info.packageName != context.packageName ||
+                                info.purchaseState != 0
+                            ) {
+                                Log.w(
+                                    TAG,
+                                    "مایکت: رسید نامعتبر — sku=${info?.sku} pkg=${info?.packageName}",
+                                )
+                                onPurchaseError?.invoke("رسید خرید با این برنامه هم‌خوانی ندارد")
+                            } else {
+                                Log.d(TAG, "مایکت: خرید موفق — ${info.sku}")
+                                onPurchased?.invoke()
+                            }
                         } else {
                             val text =
                                 if (result.response == IabHelper.BILLING_RESPONSE_RESULT_USER_CANCELED) {

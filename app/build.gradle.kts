@@ -17,6 +17,10 @@ val myketRsaKey =
     (localProperties.getProperty("myket.rsa.key") ?: "PASTE_YOUR_MYKET_RSA_PUBLIC_KEY_HERE")
         .replace(Regex("\\s"), "")
 
+val bazaarRsaKey =
+    (localProperties.getProperty("bazaar.rsa.key") ?: "PASTE_YOUR_BAZAAR_RSA_PUBLIC_KEY_HERE")
+        .replace(Regex("\\s"), "")
+
 android {
     // namespace فقط برای تولید R و نام کلاس‌هاست؛ هویت نصب/فروشگاه
     // applicationId است. با تغییر applicationId، اپ یک بستهٔ جدید می‌شود.
@@ -30,6 +34,11 @@ android {
         targetSdk = 34
         versionCode = 8
         versionName = "0.8.0"
+
+        // نام نمایشی پیش‌فرض؛ build type «unlocked» آن را عوض می‌کند.
+        manifestPlaceholders["appLabel"] = "@string/app_name"
+        // فقط build type «unlocked» این را true می‌کند؛ نسخهٔ فروشگاه همیشه false است.
+        buildConfigField("boolean", "UNLOCKED_BUILD", "false")
 
         // پلیس‌هولدرهای مانیفست کتابخانه‌ی مایکت — بدون این‌ها merge مانیفست شکست می‌خورد
         manifestPlaceholders["marketApplicationId"] = "ir.mservices.market"
@@ -54,6 +63,8 @@ android {
     productFlavors {
         create("bazaar") {
             dimension = "store"
+            // کلید عمومی RSA از local.properties؛ پیش‌فرض فقط یک نگه‌دارنده است
+            resValue("string", "bazaar_rsa_key", bazaarRsaKey)
         }
         create("myket") {
             dimension = "store"
@@ -103,8 +114,25 @@ android {
         }
         debug {
             // اگر کلید release محلی موجود باشد با همان امضا می‌شود تا
-            // روی HyperOS 3 / MIUI هم نصب شود.
-            signingConfig = signingConfigs.findByName("release")
+            // روی HyperOS 3 / MIUI هم نصب شود؛ وگرنه کلید debug.
+            signingConfig =
+                signingConfigs.findByName("release") ?: signingConfigs.findByName("debug")
+        }
+        create("unlocked") {
+            // نسخهٔ شخصی برای تست: همهٔ قابلیت‌ها باز، بدون خرید.
+            // بستهٔ جدا دارد تا کنار نسخهٔ فروشگاه نصب شود و هرگز
+            // نباید در بازار/مایکت آپلود شود.
+            applicationIdSuffix = ".unlocked"
+            versionNameSuffix = "-unlocked"
+            isDebuggable = true
+            isMinifyEnabled = false
+            isShrinkResources = false
+            // اگر کلید release محلی نبود، با کلید debug امضا می‌شود تا
+            // نسخهٔ تست حتماً روی گوشی نصب شود.
+            signingConfig =
+                signingConfigs.findByName("release") ?: signingConfigs.findByName("debug")
+            buildConfigField("boolean", "UNLOCKED_BUILD", "true")
+            manifestPlaceholders["appLabel"] = "@string/app_name_test"
         }
     }
 
@@ -120,7 +148,8 @@ android {
 
     buildFeatures {
         compose = true
-        buildConfig = false
+        // برای BuildConfig.UNLOCKED_BUILD؛ فقط build type تست آن را true می‌کند.
+        buildConfig = true
         resValues = true
         viewBinding = false
     }

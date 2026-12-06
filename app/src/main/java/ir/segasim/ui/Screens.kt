@@ -55,6 +55,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import ir.segasim.BuildConfig
 import ir.segasim.catalog.Game
 import ir.segasim.catalog.GameRegistry
 import ir.segasim.data.MyGamesStore
@@ -541,6 +542,13 @@ fun AccountScreen(
                                 fontWeight = FontWeight.Bold,
                             )
                             Text(storeName, color = c.sub, fontSize = 11.sp)
+                            if (BuildConfig.UNLOCKED_BUILD) {
+                                Text(
+                                    "نسخهٔ تست شخصی — همهٔ قابلیت‌ها بدون خرید باز است",
+                                    color = c.warn,
+                                    fontSize = 10.5.sp,
+                                )
+                            }
                         }
                     }
                     Spacer(Modifier.height(11.dp))

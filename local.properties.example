@@ -1,0 +1,17 @@
+# این فایل را به local.properties کپی کنید و مقدارها را پر کنید.
+# local.properties در git نیست و نباید کلید/رمز واقعی را کامیت کرد.
+
+# مسیر Android SDK (ویندوز معمولاً با \\ نوشته می‌شود)
+sdk.dir=/path/to/Android/Sdk
+
+# کلید عمومی RSA پنل مایکت (Base64، بدون خط جدید)
+myket.rsa.key=PASTE_YOUR_MYKET_RSA_PUBLIC_KEY_HERE
+
+# کلید عمومی RSA پنل بازار (Base64، بدون خط جدید)
+bazaar.rsa.key=PASTE_YOUR_BAZAAR_RSA_PUBLIC_KEY_HERE
+
+# کلید امضای release محلی (خارج از git)
+segasim.storeFile=app/segagame-release.jks
+segasim.storePassword=CHANGE_ME
+segasim.keyAlias=segagame
+segasim.keyPassword=CHANGE_ME

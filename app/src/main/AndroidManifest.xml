@@ -5,10 +5,16 @@
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
     <uses-permission android:name="android.permission.VIBRATE" />
 
+    <!-- برای دیدن فروشگاه نصب‌شده روی Android 11+ (قبل از انتخاب provider) -->
+    <queries>
+        <package android:name="com.farsitel.bazaar" />
+        <package android:name="ir.mservices.market" />
+    </queries>
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/app_name"
+        android:label="${appLabel}"
         android:theme="@style/Theme.SegaLak">
 
         <!-- اسپلش انیمیشنی: پس‌زمینه سفید، لوگو + صدای کوتاه، سپس برنامه -->

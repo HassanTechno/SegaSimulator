@@ -1,0 +1,51 @@
+name: Personal unlocked test APK
+
+# فقط برای ساخت APK تست شخصی با BuildConfig.UNLOCKED_BUILD=true.
+# این APK با کلید debug امضا می‌شود، applicationId جدا دارد و
+# هرگز نباید در بازار/مایکت آپلود شود.
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Branch or tag to build"
+        required: true
+        default: "feat/sega-gamepad-sor"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout selected ref
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref }}
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v3
+
+      - name: Install NDK and CMake
+        run: |
+          sdkmanager --install "ndk;26.3.11579264" "cmake;3.22.1"
+
+      - name: Build unlocked test APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleMyketUnlocked --no-daemon --stacktrace
+
+      - name: Upload unlocked APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: SegaGame-unlocked
+          path: app/build/outputs/apk/myket/unlocked/**/*.apk
+          if-no-files-found: error
+          retention-days: 7

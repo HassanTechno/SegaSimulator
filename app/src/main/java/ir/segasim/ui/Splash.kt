@@ -13,12 +13,12 @@ import androidx.compose.ui.unit.dp
 import ir.segasim.ui.theme.LocalAppColors
 
 /**
- * نشانِ برنامه «سگالاک» — برداری و کاملاً اصلی:
+ * نشانِ برنامه «سگاگیم» — برداری و کاملاً اصلی:
  * یک صفحه‌ی آبی گردگوشه با نشانه‌ی دی‌پد و دو دکمه‌ی کنش.
  * در هدر تب خانه استفاده می‌شود.
  */
 @Composable
-fun SegaLakMark(size: Dp) {
+fun SegaGameMark(size: Dp) {
     val c = LocalAppColors.current
     Canvas(Modifier.size(size)) {
         val s = this.size.minDimension

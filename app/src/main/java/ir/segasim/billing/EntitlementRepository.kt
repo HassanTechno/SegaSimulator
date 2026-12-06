@@ -24,7 +24,6 @@ class EntitlementRepository(
     private val context: Context,
     private val onEntitlementChanged: (Boolean) -> Unit,
 ) {
-
     companion object {
         private const val TAG = "Entitlement"
         private const val PREFS = "entitlements"
@@ -37,6 +36,9 @@ class EntitlementRepository(
 
     @Volatile private var currentProvider: BillingProvider = OfflineFallback
 
+    /** UI این را تنظیم می‌کند تا خطای دقیق فروشگاه را نشان دهد. */
+    var onPurchaseError: ((String) -> Unit)? = null
+
     /**
      * ارائه‌دهنده‌ی پرداخت بر اساس آن‌که اپ از کدام فروشگاه نصب شده.
      * هر بار که اپ راه‌اندازی می‌شود فراخوانی کنید.
@@ -44,6 +46,9 @@ class EntitlementRepository(
     fun selectProvider(): BillingProvider {
         val p = BillingFactory.fromInstaller(context, GameRegistry.PRODUCT_UNLOCK_ALL)
         currentProvider = p
+        // خرید موفق باید همان لحظه قفل را باز کند، نه با ری‌استارت بعدی
+        p.setOnPurchasedListener { markUnlocked() }
+        p.setOnPurchaseErrorListener { text -> onPurchaseError?.invoke(text) }
         Log.d(TAG, "ارائه‌دهنده پرداخت: ${p.displayName}")
         // یادآور کش قبلی برای حالت‌هایی که اتصال اولیه شکست می‌خورد
         val cached = prefs().getBoolean(KEY_UNLOCKED, false)
@@ -60,22 +65,22 @@ class EntitlementRepository(
      * عملیات restore سروری. در UI به‌صورت یک «پرده‌ی صبر کن» کوتاه نشان
      * می‌دهیم تا در شبکه‌های ضعیف تجربه‌ی بد پیش نیاید.
      */
-    suspend fun refreshFromStore(): Boolean = withContext(Dispatchers.IO) {
-        val p = currentProvider
-        if (!p.isAvailable() || !p.connect()) return@withContext false
-        val owned = p.queryOwnedSkus()
-        val ownsUnlock = owned.contains(GameRegistry.PRODUCT_UNLOCK_ALL)
-        if (ownsUnlock != unlocked) {
-            unlocked = ownsUnlock
-            prefs().edit().putBoolean(KEY_UNLOCKED, ownsUnlock).apply()
-            withContext(Dispatchers.Main) { onEntitlementChanged(ownsUnlock) }
-            Log.d(TAG, "restore: ${if (ownsUnlock) "خرید قبلی پیدا شد" else "خریدی نیست"}")
+    suspend fun refreshFromStore(): Boolean =
+        withContext(Dispatchers.IO) {
+            val p = currentProvider
+            if (!p.isAvailable() || !p.connect()) return@withContext false
+            val owned = p.queryOwnedSkus()
+            val ownsUnlock = owned.contains(GameRegistry.PRODUCT_UNLOCK_ALL)
+            if (ownsUnlock != unlocked) {
+                unlocked = ownsUnlock
+                prefs().edit().putBoolean(KEY_UNLOCKED, ownsUnlock).apply()
+                withContext(Dispatchers.Main) { onEntitlementChanged(ownsUnlock) }
+                Log.d(TAG, "restore: ${if (ownsUnlock) "خرید قبلی پیدا شد" else "خریدی نیست"}")
+            }
+            ownsUnlock
         }
-        ownsUnlock
-    }
 
-    fun launchPurchase(activity: Activity): Boolean =
-        currentProvider.launchPurchase(activity, GameRegistry.PRODUCT_UNLOCK_ALL)
+    fun launchPurchase(activity: Activity): Boolean = currentProvider.launchPurchase(activity, GameRegistry.PRODUCT_UNLOCK_ALL)
 
     fun providerDisplayName(): String = currentProvider.displayName
 
@@ -84,15 +89,33 @@ class EntitlementRepository(
     }
 
     // ------------------ helpers -------------------------------------------
+
+    /** بعد از تأیید خرید توسط فروشگاه؛ کش و UI هم‌زمان به‌روز می‌شوند. */
+    private fun markUnlocked() {
+        if (unlocked) return
+        unlocked = true
+        prefs().edit().putBoolean(KEY_UNLOCKED, true).apply()
+        onEntitlementChanged(true)
+        Log.d(TAG, "خرید تأیید شد — پریمیوم باز شد")
+    }
+
     private fun prefs() = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
 
     /** برای زمانی که تا هنوز انتخاب ارائه‌دهنده تکمیل نشده (مثلاً شروع خیلی زود). */
     private object OfflineFallback : BillingProvider {
         override val displayName = "در حال شناسایی فروشگاه…"
+
         override fun isAvailable() = false
+
         override fun connect() = false
+
         override suspend fun queryOwnedSkus(): Set<String> = emptySet()
-        override fun launchPurchase(activity: Activity, sku: String) = false
+
+        override fun launchPurchase(
+            activity: Activity,
+            sku: String,
+        ) = false
+
         override fun disconnect() = Unit
     }
 }

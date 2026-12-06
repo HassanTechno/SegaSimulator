@@ -1,14 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!--
-      تمِ پایه‌ی پنجره پیش از بالا آمدن Compose. بدون این، یک فلاش سفید
-      قبل از اسپلش مشکی دیده می‌شد.
+      تمِ پایه‌ی پنجره پیش از بالا آمدن Compose. بدون این، یک فلاش روشن
+      قبل از تم تاریک برنامه دیده می‌شد.
     -->
     <style name="Theme.SegaLak" parent="@android:style/Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/splash_bg</item>
-        <item name="android:statusBarColor">@color/splash_bg</item>
-        <item name="android:navigationBarColor">@color/splash_bg</item>
+        <item name="android:windowBackground">@color/app_window_bg</item>
+        <item name="android:statusBarColor">@color/app_window_bg</item>
+        <item name="android:navigationBarColor">@color/app_window_bg</item>
         <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <!--
+      اسپلش سفید: پنجره پیش از Compose هم سفید است تا فلاش تیره نبینیم.
+      API 24–26 آیکون تیره‌ی نوار ناوبری ندارند، پس نوار مشکی می‌ماند؛
+      values-v27 آن را سفید می‌کند.
+    -->
+    <style name="Theme.SegaLak.Splash" parent="@style/Theme.SegaLak">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="android:colorBackground">@android:color/white</item>
+        <item name="android:statusBarColor">@android:color/white</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowLightNavigationBar">false</item>
     </style>
 </resources>

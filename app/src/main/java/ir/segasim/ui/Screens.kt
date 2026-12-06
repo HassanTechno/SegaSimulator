@@ -82,17 +82,9 @@ fun BrandHeader(
             Modifier.align(Alignment.Center),
             verticalAlignment = Alignment.CenterVertically,
         ) {
-            SegaLakMark(size = 44.dp)
+            SegaGameMark(size = 44.dp)
             Spacer(Modifier.width(11.dp))
-            Column {
-                Text("سگالاک", color = c.txt, fontSize = 24.sp, fontWeight = FontWeight.Bold)
-                Text(
-                    "MEGA DRIVE · CLASSICS",
-                    color = c.sub,
-                    fontSize = 9.5.sp,
-                    letterSpacing = 1.2.sp,
-                )
-            }
+            Text("سگاگیم", color = c.txt, fontSize = 24.sp, fontWeight = FontWeight.Bold)
         }
         PremiumBadge(
             unlocked = unlocked,
@@ -232,7 +224,7 @@ fun CoverImage(
         )
     } else {
         Box(modifier, contentAlignment = Alignment.Center) {
-            SegaLakMark(size = 30.dp)
+            SegaGameMark(size = 30.dp)
         }
     }
 }

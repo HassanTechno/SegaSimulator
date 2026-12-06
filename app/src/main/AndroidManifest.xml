@@ -11,12 +11,12 @@
         android:label="@string/app_name"
         android:theme="@style/Theme.SegaLak">
 
-        <!-- اسپلش تصویری: تصویر ثابت + صدای کوتاه، سپس انتقال به برنامه -->
+        <!-- اسپلش انیمیشنی: پس‌زمینه سفید، لوگو + صدای کوتاه، سپس برنامه -->
         <activity
             android:name=".ui.SplashActivity"
             android:exported="true"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode"
-            android:theme="@style/Theme.SegaLak">
+            android:theme="@style/Theme.SegaLak.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />

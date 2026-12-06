@@ -1,15 +1,31 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
 }
 
+// رازها از local.properties خوانده می‌شوند (خارج از git) تا داخل APK
+// فقط مقدار نهایی برود و در سورس ذخیره نشود.
+val localProperties =
+    Properties().apply {
+        val file = rootProject.file("local.properties")
+        if (file.exists()) file.inputStream().use { load(it) }
+    }
+
+val myketRsaKey =
+    (localProperties.getProperty("myket.rsa.key") ?: "PASTE_YOUR_MYKET_RSA_PUBLIC_KEY_HERE")
+        .replace(Regex("\\s"), "")
+
 android {
+    // namespace فقط برای تولید R و نام کلاس‌هاست؛ هویت نصب/فروشگاه
+    // applicationId است. با تغییر applicationId، اپ یک بستهٔ جدید می‌شود.
     namespace = "ir.segasim"
     compileSdk = 34
     ndkVersion = "26.3.11579264"
 
     defaultConfig {
-        applicationId = "ir.segasim"
+        applicationId = "com.techno.segagame"
         minSdk = 24
         targetSdk = 34
         versionCode = 8
@@ -41,6 +57,8 @@ android {
         }
         create("myket") {
             dimension = "store"
+            // کلید عمومی RSA از local.properties؛ پیش‌فرض فقط یک نگه‌دارنده است
+            resValue("string", "myket_rsa_key", myketRsaKey)
         }
     }
 
@@ -51,15 +69,27 @@ android {
         }
     }
 
+    // امضای release از local.properties خوانده می‌شود؛ کلید و رمز داخل
+    // مخزن نمی‌روند. اگر تنظیم نشده باشد release بدون امضا می‌ماند و
+    // debug با کلید پیش‌فرض اندروید ساخته می‌شود.
+    val releaseStoreFile = localProperties.getProperty("segasim.storeFile")
+    val releaseStorePassword = localProperties.getProperty("segasim.storePassword")
+    val releaseKeyAlias = localProperties.getProperty("segasim.keyAlias")
+    val releaseKeyPassword = localProperties.getProperty("segasim.keyPassword")
+    val hasReleaseSigning =
+        !releaseStoreFile.isNullOrBlank() &&
+            !releaseStorePassword.isNullOrBlank() &&
+            !releaseKeyAlias.isNullOrBlank() &&
+            !releaseKeyPassword.isNullOrBlank()
+
     signingConfigs {
-        create("release") {
-            // کلید داخل ریپو است تا کلون و بیلد بی‌دردسر کار کند.
-            // ⚠️ اگر ریپو عمومی است هر کسی می‌تواند با همین کلید امضا کند —
-            // قبل از انتشار تجاری، کلید را بچرخانید و مسیرش را محلی کنید.
-            storeFile = file("segasim-release.jks")
-            storePassword = "segasim123"
-            keyAlias = "segasim"
-            keyPassword = "segasim123"
+        if (hasReleaseSigning) {
+            create("release") {
+                storeFile = rootProject.file(releaseStoreFile!!)
+                storePassword = releaseStorePassword
+                keyAlias = releaseKeyAlias
+                keyPassword = releaseKeyPassword
+            }
         }
     }
 
@@ -68,12 +98,13 @@ android {
             isMinifyEnabled = false
             isShrinkResources = false
             isDebuggable = false
-            signingConfig = signingConfigs.getByName("release")
+            signingConfig = signingConfigs.findByName("release")
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
         debug {
-            // با همان کلید release امضا می‌شود تا روی HyperOS 3 / MIUI هم نصب شود
-            signingConfig = signingConfigs.getByName("release")
+            // اگر کلید release محلی موجود باشد با همان امضا می‌شود تا
+            // روی HyperOS 3 / MIUI هم نصب شود.
+            signingConfig = signingConfigs.findByName("release")
         }
     }
 
@@ -90,7 +121,7 @@ android {
     buildFeatures {
         compose = true
         buildConfig = false
-        resValues = false
+        resValues = true
         viewBinding = false
     }
     composeOptions {
@@ -104,9 +135,12 @@ android {
         jvmTarget = "17"
     }
     packaging {
-        resources.excludes += setOf(
-            "META-INF/*", "META-INF/versions/**", "DebugProbesKt.bin"
-        )
+        resources.excludes +=
+            setOf(
+                "META-INF/*",
+                "META-INF/versions/**",
+                "DebugProbesKt.bin",
+            )
     }
     lint {
         abortOnError = false

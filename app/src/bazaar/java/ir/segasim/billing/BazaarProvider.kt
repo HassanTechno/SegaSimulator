@@ -26,8 +26,8 @@ import kotlin.coroutines.resume
  *
  * پیش‌نیازهای پنل بازار (یک‌بار قبل از انتشار):
  *  1. اپ را در https://developers.cafebazaar.ir اضافه کنید.
- *  2. در بخش «کلید امضا»، SHA-256 کلید release (app/segasim-release.jks) را ثبت کنید.
- *  3. محصولی با شناسه‌ی «unlock_all» و نوع «غیرمصرفی» بسازید.
+ *  2. در بخش «کلید امضا»، SHA-256 کلید release محلی (خارج از git) را ثبت کنید.
+ *  3. محصولی با شناسه‌ی «PremiumSegaGame» و نوع «غیرمصرفی» بسازید.
  *  4. مقدار BAZAAR_RSA_KEY را با کلید عمومی RSA پنل جایگزین کنید.
  *
  * API واقعی Poolakey 2.2.0 (استخراج‌شده از باینری AAR با javap):
@@ -45,44 +45,57 @@ class BazaarProvider(
     private val context: Context,
     private val sku: String,
 ) : BillingProvider {
-
     override val displayName: String = "بازار"
 
     private var payment: Payment? = null
     private var connection: Connection? = null
     private val connected = AtomicBoolean(false)
 
-    override fun isAvailable(): Boolean =
-        isAppInstalled(context, BAZAAR_PKG)
+    @Volatile private var onPurchased: (() -> Unit)? = null
+
+    @Volatile private var onPurchaseError: ((String) -> Unit)? = null
+
+    override fun setOnPurchasedListener(listener: (() -> Unit)?) {
+        onPurchased = listener
+    }
+
+    override fun setOnPurchaseErrorListener(listener: ((String) -> Unit)?) {
+        onPurchaseError = listener
+    }
+
+    override fun isAvailable(): Boolean = isAppInstalled(context, BAZAAR_PKG)
 
     override fun connect(): Boolean {
         if (!isAvailable()) return false
         if (connected.get()) return true
         return try {
-            val config = PaymentConfiguration(
-                // اگر کلید RSA هنوز جایگزین نشده، صحت‌سنجی محلی موقتاً خاموش
-                // می‌شود تا تست خرید/restore کار کند؛ قبل از انتشار عمومی حتماً
-                // کلید واقعی پنل را قرار دهید تا رسیدهای جعلی رد شوند.
-                localSecurityCheck = if (BAZAAR_RSA_KEY.startsWith("PASTE_")) {
-                    Log.w(TAG, "کلید RSA بازار تنظیم نشده — صحت‌سنجی محلی خاموش است")
-                    SecurityCheck.Disable
-                } else {
-                    SecurityCheck.Enable(BAZAAR_RSA_KEY)
-                }
-            )
+            val config =
+                PaymentConfiguration(
+                    // اگر کلید RSA هنوز جایگزین نشده، صحت‌سنجی محلی موقتاً خاموش
+                    // می‌شود تا تست خرید/restore کار کند؛ قبل از انتشار عمومی حتماً
+                    // کلید واقعی پنل را قرار دهید تا رسیدهای جعلی رد شوند.
+                    localSecurityCheck =
+                        if (BAZAAR_RSA_KEY.startsWith("PASTE_")) {
+                            Log.w(TAG, "کلید RSA بازار تنظیم نشده — صحت‌سنجی محلی خاموش است")
+                            SecurityCheck.Disable
+                        } else {
+                            SecurityCheck.Enable(BAZAAR_RSA_KEY)
+                        },
+                )
             val p = Payment(context, config).also { payment = it }
-            connection = p.connect {
-                connectionSucceed {
-                    connected.set(true)
-                    Log.d(TAG, "Poolakey: اتصال موفق")
+            connection =
+                p.connect {
+                    connectionSucceed {
+                        connected.set(true)
+                        Log.d(TAG, "Poolakey: اتصال موفق")
+                    }
+                    connectionFailed { e ->
+                        Log.w(TAG, "Poolakey: اتصال ناموفق — ${e.message}")
+                    }
+                    disconnected {
+                        connected.set(false)
+                    }
                 }
-                connectionFailed { e ->
-                    Log.w(TAG, "Poolakey: اتصال ناموفق — ${e.message}")
-                }
-                disconnected {
-                    connected.set(false)
-                }
-            }
             true // اتصال غیرهمگام است؛ نتیجه در callback ثبت می‌شود
         } catch (e: Throwable) {
             Log.w(TAG, "Poolakey: خطای اتصال — ${e.javaClass.simpleName}: ${e.message}")
@@ -90,54 +103,63 @@ class BazaarProvider(
         }
     }
 
-    override suspend fun queryOwnedSkus(): Set<String> = withContext(Dispatchers.IO) {
-        val p = payment ?: return@withContext emptySet()
-        // تا ۱۵ ثانیه منتظر برقراری اتصال غیرهمگام می‌مانیم
-        val ok = withTimeoutOrNull(15_000L) {
-            while (!connected.get()) delay(200)
-            true
-        } ?: false
-        if (!ok) {
-            Log.w(TAG, "Poolakey: اتصال برای query آماده نشد")
-            return@withContext emptySet()
-        }
-        try {
-            suspendCancellableCoroutine<Set<String>> { cont ->
-                p.getPurchasedProducts {
-                    querySucceed { list: List<PurchaseInfo> ->
-                        val ids = list.map { it.productId }.toSet()
-                        Log.d(TAG, "Poolakey: محصولات متعلق = $ids")
-                        cont.resume(ids.filter { it == sku }.toSet())
-                    }
-                    queryFailed { e ->
-                        Log.w(TAG, "Poolakey: query ناموفق — ${e.message}")
-                        cont.resume(emptySet())
+    override suspend fun queryOwnedSkus(): Set<String> =
+        withContext(Dispatchers.IO) {
+            val p = payment ?: return@withContext emptySet()
+            // تا ۱۵ ثانیه منتظر برقراری اتصال غیرهمگام می‌مانیم
+            val ok =
+                withTimeoutOrNull(15_000L) {
+                    while (!connected.get()) delay(200)
+                    true
+                } ?: false
+            if (!ok) {
+                Log.w(TAG, "Poolakey: اتصال برای query آماده نشد")
+                return@withContext emptySet()
+            }
+            try {
+                suspendCancellableCoroutine<Set<String>> { cont ->
+                    p.getPurchasedProducts {
+                        querySucceed { list: List<PurchaseInfo> ->
+                            val ids = list.map { it.productId }.toSet()
+                            Log.d(TAG, "Poolakey: محصولات متعلق = $ids")
+                            cont.resume(ids.filter { it == sku }.toSet())
+                        }
+                        queryFailed { e ->
+                            Log.w(TAG, "Poolakey: query ناموفق — ${e.message}")
+                            cont.resume(emptySet())
+                        }
                     }
                 }
+            } catch (e: Throwable) {
+                Log.w(TAG, "Poolakey: queryOwnedSkus استثنا — ${e.message}")
+                emptySet()
             }
-        } catch (e: Throwable) {
-            Log.w(TAG, "Poolakey: queryOwnedSkus استثنا — ${e.message}")
-            emptySet()
         }
-    }
 
-    override fun launchPurchase(activity: Activity, sku: String): Boolean {
+    override fun launchPurchase(
+        activity: Activity,
+        sku: String,
+    ): Boolean {
         val p = payment ?: return false
         // Poolakey 2.x خرید را با ActivityResult API شروع می‌کند
-        val registry = (activity as? ComponentActivity)?.activityResultRegistry ?: run {
-            Log.w(TAG, "Poolakey: ActivityResultRegistry در دسترس نیست")
-            return false
-        }
+        val registry =
+            (activity as? ComponentActivity)?.activityResultRegistry ?: run {
+                Log.w(TAG, "Poolakey: ActivityResultRegistry در دسترس نیست")
+                return false
+            }
         return try {
             p.purchaseProduct(registry, PurchaseRequest(productId = sku)) {
                 purchaseSucceed { info ->
                     Log.d(TAG, "Poolakey: خرید موفق — ${info.productId}")
+                    onPurchased?.invoke()
                 }
                 purchaseCanceled {
                     Log.d(TAG, "Poolakey: خرید لغو شد")
+                    onPurchaseError?.invoke("خرید لغو شد")
                 }
                 purchaseFailed { e ->
                     Log.w(TAG, "Poolakey: خرید ناموفق — ${e.message}")
+                    onPurchaseError?.invoke("خطای بازار: ${e.message}")
                 }
             }
             Log.d(TAG, "Poolakey: درخواست خرید $sku ارسال شد")
@@ -149,7 +171,10 @@ class BazaarProvider(
     }
 
     override fun disconnect() {
-        try { connection?.disconnect() } catch (_: Throwable) {}
+        try {
+            connection?.disconnect()
+        } catch (_: Throwable) {
+        }
         connection = null
         payment = null
         connected.set(false)
@@ -160,10 +185,16 @@ class BazaarProvider(
         private const val BAZAAR_PKG = "com.farsitel.bazaar"
 
         /** آیا فروشگاه روی گوشی نصب است؟ */
-        private fun isAppInstalled(ctx: Context, pkg: String): Boolean = try {
-            ctx.packageManager.getPackageInfo(pkg, 0); true
-        } catch (_: Exception) { false
-        }
+        private fun isAppInstalled(
+            ctx: Context,
+            pkg: String,
+        ): Boolean =
+            try {
+                ctx.packageManager.getPackageInfo(pkg, 0)
+                true
+            } catch (_: Exception) {
+                false
+            }
 
         /**
          * کلید عمومی RSA بازار (Base64) — از پنل توسعه‌دهندگان بازار.

@@ -113,6 +113,11 @@ fun AppRoot() {
     var joinOpen by remember { mutableStateOf(false) }
     var message by remember { mutableStateOf<String?>(null) }
 
+    // خطای دقیق فروشگاه (کد پاسخ مایکت/بازار) را نشان بده
+    LaunchedEffect(billing) {
+        billing.onPurchaseError = { text -> message = text }
+    }
+
     fun buy() {
         val activity = context as? Activity
         if (activity == null) {
@@ -434,7 +439,7 @@ fun AppRoot() {
                     AlertDialog(
                         onDismissRequest = { message = null },
                         containerColor = c.card,
-                        title = { Text("سگالاک", color = c.txt, fontSize = 15.sp) },
+                        title = { Text("سگاگیم", color = c.txt, fontSize = 15.sp) },
                         text = { Text(text, color = c.txt, fontSize = 12.5.sp) },
                         confirmButton = {
                             TextButton(onClick = { message = null }) {

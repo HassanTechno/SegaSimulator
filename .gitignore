@@ -11,5 +11,9 @@ captures/
 *.apk
 *.aab
 
+# کلیدهای امضا هرگز داخل مخزن نروند
+*.jks
+*.keystore
+
 # ROMهای پریمیوم (تجاری) — فقط برای تست محلی، در مخزن عمومی منتشر نشود
 app/src/main/assets/games/premium/

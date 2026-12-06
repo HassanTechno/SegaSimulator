@@ -49,8 +49,6 @@ homebrew/مجوزدار یا ROM شخصیِ گذاشته‌شده توسط خو�
   app/src/main/assets/covers/     (۱۱۷ تصویر)
   app/src/main/assets/cheats/     (۱۱۷ فایل)
   app/src/main/assets/secrets/    (۱۱۸ فایل، شامل style.css)
-  app/src/main/assets/splash/     (تصویر SEGA)
-  app/src/main/res/raw/splash_audio.m4a
   app/src/main/assets/gamepad/Textures/*.png
 
 وضعیت لایسنس این دارایی‌ها مشخص نیست؛ حقوق کاورها و علائم تجاری متعلق
@@ -59,8 +57,13 @@ homebrew/مجوزدار یا ROM شخصیِ گذاشته‌شده توسط خو�
 با موارد دارای مجوز/ساخته‌ی خودتان جایگزین شوند.** نگه‌داشتن آن‌ها در
 مخزن عمومی می‌تواند ناشر را در معرض ادعای حق تکثیر قرار دهد.
 
-تصویر اسپلش و صدا از فریم/صدای ویدیوی معرفی سگا گرفته شده‌اند و علامت
-تجاری SEGA هستند.
+دارایی‌های اسپلش
+----------------
+  app/src/main/res/drawable/app_logo.png  (لوگوی SEGA)
+  app/src/main/res/raw/splash_sound.mp3   (صدای معرفی SEGA)
+
+این دو از فریم/صدای ویدیوی معرفی سگا گرفته شده‌اند و علامت تجاری/حق
+تکثیر SEGA هستند.
 
 کد برنامه
 ---------

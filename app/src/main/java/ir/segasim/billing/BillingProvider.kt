@@ -28,7 +28,19 @@ interface BillingProvider {
     suspend fun queryOwnedSkus(): Set<String>
 
     /** شیت/دیالوگ خرید فروشگاه را باز می‌کند. true اگر درخواست ارسال شد. */
-    fun launchPurchase(activity: Activity, sku: String): Boolean
+    fun launchPurchase(
+        activity: Activity,
+        sku: String,
+    ): Boolean
+
+    /**
+     * پس از تأیید رسید خرید موفق صدا زده می‌شود تا قفل بدون ری‌استارت باز شود.
+     * پیش‌فرض خالی است؛ Providerهای آفلاین نیازی به بازنویسی ندارند.
+     */
+    fun setOnPurchasedListener(listener: (() -> Unit)?) = Unit
+
+    /** پیام خطای فروشگاه (شامل کد پاسخ) را برای نمایش در UI می‌فرستد. */
+    fun setOnPurchaseErrorListener(listener: ((String) -> Unit)?) = Unit
 
     fun disconnect()
 }

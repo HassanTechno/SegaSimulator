@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- پس‌زمینه‌ی اسپلش و نوارهای سیستم: مشکی، مثل سالن تاریک کنسول -->
-    <color name="splash_bg">#FF04060A</color>
+    <!-- پس‌زمینه‌ی پنجره‌ی اصلی و نوارهای سیستم: مشکی، مثل سالن تاریک کنسول -->
+    <color name="app_window_bg">#FF04060A</color>
     <!-- آبی سگا (نسخه‌ی روشن‌شده برای خوانایی روی مشکی) -->
     <color name="sega_blue">#FF2F7DF6</color>
-    <!-- پس‌زمینه‌ی آیکون تطبیقی (adaptive icon) -->
-    <color name="ic_launcher_background">#FF0B5CAB</color>
+    <!-- پس‌زمینه‌ی سفید آیکون تطبیقی (adaptive icon) هماهنگ با اسپلش -->
+    <color name="ic_launcher_background">#FFFFFFFF</color>
 </resources>

@@ -40,8 +40,11 @@ data class Game(
  * برگرفته از کاتالوگ «سگا استیشن» (فقط رکورد و متادیتا؛ فایل ROM نه).
  */
 object GameRegistry {
-    /** محصول غیرمصرفی که کل بسته‌ی پریمیوم را باز می‌کند. */
-    const val PRODUCT_UNLOCK_ALL = "unlock_all"
+    /**
+     * محصول غیرمصرفی که کل بسته‌ی پریمیوم را باز می‌کند.
+     * همین شناسه باید در پنل بازار و مایکت یکسان تعریف شود.
+     */
+    const val PRODUCT_UNLOCK_ALL = "PremiumSegaGame"
 
     val all: List<Game> =
         listOf(
@@ -1348,7 +1351,8 @@ object GameRegistry {
     }
 
     private fun normalize(value: String): String =
-        value.substringBeforeLast('.')
+        value
+            .substringBeforeLast('.')
             .lowercase()
             .replace(Regex("[^\\p{L}\\p{N}]+"), "_")
             .trim('_')

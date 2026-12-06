@@ -41,12 +41,15 @@ class SaveStore(
                 out.write(MAGIC)
                 out.write(state)
             }
-            if (target.exists() && !target.delete()) return false
-            if (!tmp.renameTo(target)) {
-                tmp.copyTo(target, overwrite = true)
-                tmp.delete()
+            if (target.exists() && !target.delete()) {
+                false
+            } else {
+                if (!tmp.renameTo(target)) {
+                    tmp.copyTo(target, overwrite = true)
+                    tmp.delete()
+                }
+                true
             }
-            true
         } catch (_: Exception) {
             false
         }
@@ -55,14 +58,17 @@ class SaveStore(
     fun load(key: String): ByteArray? {
         return try {
             val file = File(dir, "$key.state")
-            if (!file.exists()) return null
-            val bytes = file.readBytes()
-            if (bytes.size > MAGIC.size &&
-                bytes.copyOfRange(0, MAGIC.size).contentEquals(MAGIC)
-            ) {
-                bytes.copyOfRange(MAGIC.size, bytes.size)
-            } else {
+            if (!file.exists()) {
                 null
+            } else {
+                val bytes = file.readBytes()
+                if (bytes.size > MAGIC.size &&
+                    bytes.copyOfRange(0, MAGIC.size).contentEquals(MAGIC)
+                ) {
+                    bytes.copyOfRange(MAGIC.size, bytes.size)
+                } else {
+                    null
+                }
             }
         } catch (_: Exception) {
             null
@@ -80,12 +86,15 @@ class SaveStore(
             val target = File(sramDir, "$key.srm")
             val tmp = File(sramDir, "$key.tmp")
             tmp.writeBytes(data)
-            if (target.exists() && !target.delete()) return false
-            if (!tmp.renameTo(target)) {
-                tmp.copyTo(target, overwrite = true)
-                tmp.delete()
+            if (target.exists() && !target.delete()) {
+                false
+            } else {
+                if (!tmp.renameTo(target)) {
+                    tmp.copyTo(target, overwrite = true)
+                    tmp.delete()
+                }
+                true
             }
-            true
         } catch (_: Exception) {
             false
         }

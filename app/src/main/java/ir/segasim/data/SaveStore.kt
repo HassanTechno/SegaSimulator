@@ -33,39 +33,47 @@ class SaveStore(
     fun save(
         key: String,
         state: ByteArray,
-    ): Boolean =
-        try {
+    ): Boolean {
+        return try {
             val target = File(dir, "$key.state")
             val tmp = File(dir, "$key.tmp")
             tmp.outputStream().use { out ->
                 out.write(MAGIC)
                 out.write(state)
             }
-            if (target.exists() && !target.delete()) return false
-            if (!tmp.renameTo(target)) {
-                tmp.copyTo(target, overwrite = true)
-                tmp.delete()
+            if (target.exists() && !target.delete()) {
+                false
+            } else {
+                if (!tmp.renameTo(target)) {
+                    tmp.copyTo(target, overwrite = true)
+                    tmp.delete()
+                }
+                true
             }
-            true
         } catch (_: Exception) {
             false
         }
+    }
 
-    fun load(key: String): ByteArray? =
-        try {
+    fun load(key: String): ByteArray? {
+        return try {
             val file = File(dir, "$key.state")
-            if (!file.exists()) return null
-            val bytes = file.readBytes()
-            if (bytes.size > MAGIC.size &&
-                bytes.copyOfRange(0, MAGIC.size).contentEquals(MAGIC)
-            ) {
-                bytes.copyOfRange(MAGIC.size, bytes.size)
-            } else {
+            if (!file.exists()) {
                 null
+            } else {
+                val bytes = file.readBytes()
+                if (bytes.size > MAGIC.size &&
+                    bytes.copyOfRange(0, MAGIC.size).contentEquals(MAGIC)
+                ) {
+                    bytes.copyOfRange(MAGIC.size, bytes.size)
+                } else {
+                    null
+                }
             }
         } catch (_: Exception) {
             null
         }
+    }
 
     fun has(key: String): Boolean = File(dir, "$key.state").exists()
 
@@ -73,20 +81,24 @@ class SaveStore(
     fun saveSram(
         key: String,
         data: ByteArray,
-    ): Boolean =
-        try {
+    ): Boolean {
+        return try {
             val target = File(sramDir, "$key.srm")
             val tmp = File(sramDir, "$key.tmp")
             tmp.writeBytes(data)
-            if (target.exists() && !target.delete()) return false
-            if (!tmp.renameTo(target)) {
-                tmp.copyTo(target, overwrite = true)
-                tmp.delete()
+            if (target.exists() && !target.delete()) {
+                false
+            } else {
+                if (!tmp.renameTo(target)) {
+                    tmp.copyTo(target, overwrite = true)
+                    tmp.delete()
+                }
+                true
             }
-            true
         } catch (_: Exception) {
             false
         }
+    }
 
     fun loadSram(key: String): ByteArray? =
         try {

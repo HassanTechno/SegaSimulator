@@ -1,0 +1,53 @@
+cheats = 13 
+
+cheat0_desc = "شروع تایمر از ۹۹ دقیقه"
+cheat0_code = "FFE890:63"
+cheat0_enable = false
+
+cheat1_desc = "شروع با سلامتی ۱۰"
+cheat1_code = "FF001F:0A"
+cheat0_enable = false
+
+cheat2_desc = "شروع با ۹۹ جان"
+cheat2_code = "FF0020:63"
+cheat2_enable = false
+
+cheat3_desc = "شروع با تغییردهنده مرحله (Stage Modifier)"
+cheat3_code = "FF0021:??"
+cheat3_enable = false
+
+cheat4_desc = "وکتورمن فوق‌العاده (Hyper Vectorman)"
+cheat4_code = "FFE37D:00"
+cheat4_enable = false
+
+cheat5_desc = "وکتورمن فوق‌العاده / درهم‌ریخته"
+cheat5_code = "FFE380:09"
+cheat5_enable = false
+
+cheat6_desc = "وکتورمن شکست‌ناپذیر"
+cheat6_code = "FFE46C:1F"
+cheat6_enable = false
+
+cheat7_desc = "مهمات نامحدود (تمام سلاح‌ها)"
+cheat7_code = "FFE887:78"
+cheat7_enable = false
+
+cheat8_desc = "وکتورمن سایه‌ای"
+cheat8_code = "FFC11E:00+FFC11F:00+FFC120:00+FFC121:00+FFC122:00+FFC123:00+FFC124:00+FFC125:00+FFC126:00+FFC127:00+FFC128:00+FFC129:00"
+cheat8_enable = false
+
+cheat9_desc = "تغییردهنده نمایش مختصات"
+cheat9_code = "FFF658:??"
+cheat9_enable = false
+
+cheat10_desc = "پیشرانه‌های موشکی نامحدود"
+cheat10_code = "FFE38C:00"
+cheat10_enable = false
+
+cheat11_desc = "شلیک سریع (تمام سلاح‌ها)"
+cheat11_code = "FFE390:FF"
+cheat11_enable = false
+
+cheat12_desc = "وکتورمن قرمز مورچه آتشین"
+cheat12_code = "FFC11E:00+FFC11F:2E+FFC120:00+FFC121:0C+FFC122:00+FFC123:0C+FFC124:00+FFC125:0A+FFC126:00+FFC127:08+FFC128:00+FFC129:04"
+cheat12_enable = false

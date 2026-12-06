@@ -1,0 +1,233 @@
+cheats = 58
+
+cheat0_desc = "شروع با ۱ جان"
+cheat0_code = "ACSA-AADL"
+cheat0_enable = false
+
+cheat1_desc = "شروع با ۱۰ جان"
+cheat1_code = "BGSA-AADL"
+cheat1_enable = false
+
+cheat2_desc = "شروع با ۱ کانتینیو / کردیت"
+cheat2_code = "AGSA-AADT"
+cheat2_enable = false
+
+cheat3_desc = "شروع با ۹ کانتینیو / کردیت"
+cheat3_code = "BGSA-AADT"
+cheat3_enable = false
+
+cheat4_desc = "سلامتی / انرژی بی‌نهایت"
+cheat4_code = "C2CA-CA5C"
+cheat4_enable = false
+
+cheat5_desc = "جان بی‌نهایت"
+cheat5_code = "AJCA-CA6W"
+cheat5_enable = false
+
+cheat6_desc = "سلاح خالی / تخلیه نمی‌شود (کم نشدن قدرت سلاح)"
+cheat6_code = "AJFA-CA8C"
+cheat6_enable = false
+
+cheat7_desc = "رسیدن به حداکثر قدرت سلاح با اولین پاورآپ (Power-Up)"
+cheat7_code = "A28T-DE2N"
+cheat7_enable = false
+
+cheat8_desc = "شروع با قدرتمندترین حالت سلاح (سطح ۶)"
+cheat8_code = "A4SA-AAD6"
+cheat8_enable = false
+
+cheat9_desc = "شروع با شوریکن (ستاره نینجا) به جای باترنگ"
+cheat9_code = "AGSA-AAD0"
+cheat9_enable = false
+
+cheat10_desc = "شروع با بولو (سلاح طنابی) به جای باترنگ"
+cheat10_code = "ALSA-AAD0"
+cheat10_enable = false
+
+cheat11_desc = "جان بی‌نهایت (روش دوم)"
+cheat11_code = "AACA-CA6W"
+cheat11_enable = false
+
+cheat12_desc = "سلامتی / انرژی بی‌نهایت (روش دوم)"
+cheat12_code = "AJCA-CA5C"
+cheat12_enable = false
+
+cheat13_desc = "نسوز شدن (Invincibility)"
+cheat13_code = "CBCA-AR6R"
+cheat13_enable = false
+
+cheat14_desc = "جان بی‌نهایت (کد RAM)"
+cheat14_code = "FFF656:0002"
+cheat14_enable = false
+
+cheat15_desc = "قدرت بی‌نهایت (کد RAM)"
+cheat15_code = "FFF658:2C80"
+cheat15_enable = false
+
+cheat16_desc = "سلامتی / انرژی بی‌نهایت (کد RAM)"
+cheat16_code = "FFF654:0100"
+cheat16_enable = false
+
+cheat17_desc = "اتمام آنی بازی"
+cheat17_code = "44ST-AB1A"
+cheat17_enable = false
+
+cheat18_desc = "توقف زمان در صفحه کانتینیو"
+cheat18_code = "FFAE22:0064"
+cheat18_enable = false
+
+cheat19_desc = "ارتفاع پرش بازیکن اول (کد RAM)"
+cheat19_code = "FFB14E:0002"
+cheat19_enable = false
+
+cheat20_desc = "نوار نارنجی سلاح بی‌نهایت (بازیکن اول)"
+cheat20_code = "FFF658:002D"
+cheat20_enable = false
+
+cheat21_desc = "کانتینیو بی‌نهایت (کد RAM)"
+cheat21_code = "FFF64E:0009"
+cheat21_enable = false
+
+cheat22_desc = "جان بی‌نهایت (بازیکن اول - کد RAM)"
+cheat22_code = "FFF656:0009"
+cheat22_enable = false
+
+cheat23_desc = "خالی شدن جان اولین غول / بوس"
+cheat23_code = "FFC1B0:0000"
+cheat23_enable = false
+
+cheat24_desc = "نوار نارنجی سلاح بی‌نهایت (بازیکن دوم)"
+cheat24_code = "FFF698:002D"
+cheat24_enable = false
+
+cheat25_desc = "جان بی‌نهایت (بازیکن دوم - کد RAM)"
+cheat25_code = "FFF696:0009"
+cheat25_enable = false
+
+cheat26_desc = "تغییر دهنده سلاح"
+cheat26_code = "FFF678:0000"
+cheat26_enable = false
+
+cheat27_desc = "تغییر دهنده ضریب / تعداد شلیک"
+cheat27_code = "FFF67A:0000"
+cheat27_enable = false
+
+cheat28_desc = "ضربه لگد پرشی چندتایی / متوالی"
+cheat28_code = "FFAF3A:0000+FFB048:0000+FFB1B0:0000"
+cheat28_enable = false
+
+cheat29_desc = "کشتن دشمنان با ۱ ضربه"
+cheat29_code = "AJ7A-AA2L+AJ7A-AA36"
+cheat29_enable = false
+
+cheat30_desc = "پاز کردن بازی و زدن B برای رفتن به بخش/مرحله بعد"
+cheat30_code = "RGRA-A60E"
+cheat30_enable = false
+
+cheat31_desc = "شروع از مرحله ۱ بخش ۴ (پس از شروع کد را خاموش کنید)"
+cheat31_code = "B4ST-ABJE+RGST-A60J"
+cheat31_enable = false
+
+cheat32_desc = "شروع از مرحله ۲ بخش ۱ (پس از شروع کد را خاموش کنید)"
+cheat32_code = "C4ST-ABJE+RGST-A60J"
+cheat32_enable = false
+
+cheat33_desc = "شروع از مرحله ۲ بخش ۴ (پس از شروع کد را خاموش کنید)"
+cheat33_code = "ELST-ABJE+RGST-A60J"
+cheat33_enable = false
+
+cheat34_desc = "شروع از مرحله ۳ بخش ۱ (پس از شروع کد را خاموش کنید)"
+cheat34_code = "F4ST-ABJE+RGST-A60J"
+cheat34_enable = false
+
+cheat35_desc = "شروع از مرحله ۳ بخش ۵ (پس از شروع کد را خاموش کنید)"
+cheat35_code = "H4ST-ABJE+RGST-A60J"
+cheat35_enable = false
+
+cheat36_desc = "شروع از مرحله ۴ بخش ۱ (پس از شروع کد را خاموش کنید)"
+cheat36_code = "KLST-ABJE+RGST-A60J"
+cheat36_enable = false
+
+cheat37_desc = "شروع از مرحله ۴ بخش ۳ (پس از شروع کد را خاموش کنید)"
+cheat37_code = "LLST-ABJE+RGST-A60J"
+cheat37_enable = false
+
+cheat38_desc = "منوی انتخاب مرحله (تست شده روی شبیه‌ساز Gens)"
+cheat38_code = "FFF602:2100"
+cheat38_enable = false
+
+cheat39_desc = "تغییر دهنده تصویر پرتره بازیکن اول"
+cheat39_code = "FFF674:2011"
+cheat39_enable = false
+
+cheat40_desc = "تغییر دهنده تصویر پرتره بازیکن دوم"
+cheat40_code = "FFF6B4:2011"
+cheat40_enable = false
+
+cheat41_desc = "غیرقابل لمس شدن / عبور از دشمنان"
+cheat41_code = "RYEA-C6TG"
+cheat41_enable = false
+
+cheat42_desc = "نسوز شدن (روش دوم)"
+cheat42_code = "REDT-C61T"
+cheat42_enable = false
+
+cheat43_desc = "حفظ سطح قدرت سلاح پس از مردن"
+cheat43_code = "AJCA-CA68"
+cheat43_enable = false
+
+cheat44_desc = "کانتینیو بی‌نهایت"
+cheat44_code = "ALJT-JA96"
+cheat44_enable = false
+
+cheat45_desc = "دور زدن قفل منطقه‌ای (کنسول‌های اروپایی)"
+cheat45_code = "AACA-AA3J"
+cheat45_enable = false
+
+cheat46_desc = "راه رفتن سریع‌تر بتمن"
+cheat46_code = "AC4A-JGE0"
+cheat46_enable = false
+
+cheat47_desc = "راه رفتن بسیار سریع‌تر بتمن"
+cheat47_code = "AC4A-JJE0"
+cheat47_enable = false
+
+cheat48_desc = "راه رفتن سریع‌تر رابین"
+cheat48_code = "ADST-JGGW"
+cheat48_enable = false
+
+cheat49_desc = "راه رفتن بسیار سریع‌تر رابین"
+cheat49_code = "ADST-JJGW"
+cheat49_enable = false
+
+cheat50_desc = "پرش بلندتر بتمن"
+cheat50_code = "TC4T-JAA0"
+cheat50_enable = false
+
+cheat51_desc = "پرش بسیار بلندتر بتمن"
+cheat51_code = "0C4T-JAA0"
+cheat51_enable = false
+
+cheat52_desc = "صعود کُندتر بتمن در هنگام پرش"
+cheat52_code = "JC4T-JEA2"
+cheat52_enable = false
+
+cheat53_desc = "صعود بسیار کُندتر بتمن در هنگام پرش"
+cheat53_code = "AC4T-JGA2"
+cheat53_enable = false
+
+cheat54_desc = "پرش بلندتر رابین"
+cheat54_code = "TDTA-JACW"
+cheat54_enable = false
+
+cheat55_desc = "پرش بسیار بلندتر رابین"
+cheat55_code = "0DTA-JACW"
+cheat55_enable = false
+
+cheat56_desc = "صعود کُندتر رابین در هنگام پرش"
+cheat56_code = "JDTA-JECY"
+cheat56_enable = false
+
+cheat57_desc = "صعود بسیار کُندتر رابین در هنگام پرش"
+cheat57_code = "ADTA-JGCY"
+cheat57_enable = false

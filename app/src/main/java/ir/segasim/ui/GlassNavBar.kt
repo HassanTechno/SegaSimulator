@@ -40,14 +40,18 @@ import androidx.compose.ui.unit.sp
 import ir.segasim.ui.theme.LocalAppColors
 
 /**
- * تب‌های ممکن نوار ناوبری پایین. چون کل برنامه راست‌به‌رچپ است و لیست به
- * ترتیب پیمایش می‌شود، «خانه» در سمت راست قرار می‌گیرد (مثل تلگرام فارسی).
+ * تب‌های ممکن نوار ناوبری پایین. چون کل برنامه راست‌به‌چپ است و لیست به
+ * ترتیب پیمایش می‌شود، «رایگان» در سمت راست قرار می‌گیرد (مثل تلگرام فارسی).
  *
- * ترتیب خوانده‌شده از راست به چپ: خانه، بازی‌های من، پریمیوم، حساب.
- * تب «پریمیوم» فقط تا وقتی خرید انجام نشده نمایش داده می‌شود.
+ * ترتیب خوانده‌شده از راست به چپ: رایگان، بازی‌های من، پریمیوم، حساب.
+ * هر چهار تب همیشه نمایش داده می‌شوند؛ تب پریمیوم پس از خرید حذف نمی‌شود
+ * و فقط محتوای صفحه‌اش از حالت قفل به گرید بازی‌ها تغییر می‌کند.
  */
-enum class Tab(val label: String, val icon: ImageVector) {
-    Home("خانه", Icons.Filled.Home),
+enum class Tab(
+    val label: String,
+    val icon: ImageVector,
+) {
+    Home("رایگان", Icons.Filled.Home),
     Mine("بازی‌های من", Icons.Filled.List),
     Premium("پریمیوم", Icons.Filled.Star),
     Account("حساب", Icons.Filled.AccountCircle),
@@ -60,7 +64,7 @@ enum class Tab(val label: String, val icon: ImageVector) {
  *  • خط مویی روشن روی لبه‌ها + سایه‌ی نرم
  *  • تب فعال با قرص آبی ملایم و متن بولد
  *
- * [tabs] عمداً پارامتر است تا پس از خرید پریمیوم، تبِ اضافه از نوار حذف شود.
+ * [tabs] عمداً پارامتر است تا نوار در صفحه‌های دیگر هم قابل استفاده باشد.
  */
 @Composable
 fun GlassNavBar(
@@ -109,21 +113,22 @@ private fun NavItem(
     val c = LocalAppColors.current
     val tint by animateColorAsState(if (active) c.accent else c.sub, label = "navTint")
     val pill by animateColorAsState(
-        if (active) c.accentSoft else Color.Transparent, label = "navPill",
+        if (active) c.accentSoft else Color.Transparent,
+        label = "navPill",
     )
     val scale by animateFloatAsState(if (active) 1f else 0.93f, label = "navScale")
 
     Column(
-        modifier = modifier
-            .padding(horizontal = 1.dp)
-            .clip(RoundedCornerShape(18.dp))
-            .background(pill)
-            .clickable(
-                interactionSource = remember { MutableInteractionSource() },
-                indication = null,
-                onClick = onClick,
-            )
-            .padding(vertical = 7.dp),
+        modifier =
+            modifier
+                .padding(horizontal = 1.dp)
+                .clip(RoundedCornerShape(18.dp))
+                .background(pill)
+                .clickable(
+                    interactionSource = remember { MutableInteractionSource() },
+                    indication = null,
+                    onClick = onClick,
+                ).padding(vertical = 7.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Icon(

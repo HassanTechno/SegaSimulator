@@ -1,0 +1,173 @@
+cheats = 43
+
+cheat0_desc = "تقریباً آسیب‌ناپذیر / عبور از اکثر ضربات"
+cheat0_code = "RZPV-A60T"
+cheat0_enable = false
+
+cheat1_desc = "نمایش صفحه انتخاب مرحله پس از شروع بازی"
+cheat1_code = "ALVT-8A82"
+cheat1_enable = false
+
+cheat2_desc = "آسیب ندیدن در حالت هالک / سوپر هالک"
+cheat2_code = "DVPV-AA9Y"
+cheat2_enable = false
+
+cheat3_desc = "آسیب ندیدن هنگام تبدیل شدن به هالک (Hulked-Out)"
+cheat3_code = "DVRB-AA6W"
+cheat3_enable = false
+
+cheat4_desc = "عدم کاهش سلامتی با مرور زمان در حالت هالک"
+cheat4_code = "A4YT-8A46"
+cheat4_enable = false
+
+cheat5_desc = "عدم کم شدن جان هنگام تمام شدن سلامتی"
+cheat5_code = "ABDV-AAA6"
+cheat5_enable = false
+
+cheat6_desc = "عدم کم شدن جان هنگام افتادن در آب"
+cheat6_code = "ABNB-AAGT"
+cheat6_enable = false
+
+cheat7_desc = "کپسول‌های تغییر شکل / گاما بی‌نهایت"
+cheat7_code = "ACYA-8AG2"
+cheat7_enable = false
+
+cheat8_desc = "زمان بی‌نهایت برای شکست دادن غول‌ها / بوس‌ها"
+cheat8_code = "AC5A-8AB4"
+cheat8_enable = false
+
+cheat9_desc = "تیر / مهمات بی‌نهایت برای اسلحه‌ها"
+cheat9_code = "ABRV-AAFN"
+cheat9_enable = false
+
+cheat10_desc = "امکان اجرای حرکات سوپر هالک در ۱۰٪ انرژی"
+cheat10_code = "BKJV-AAE6"
+cheat10_enable = false
+
+cheat11_desc = "امکان اجرای حرکات سوپر هالک در ۲۰٪ انرژی"
+cheat11_code = "CVJV-AAE6"
+cheat11_enable = false
+
+cheat12_desc = "امکان اجرای حرکات سوپر هالک در ۳۰٪ انرژی"
+cheat12_code = "D3JV-AAE6"
+cheat12_enable = false
+
+cheat13_desc = "عدم محدودیت کپسول‌های معمولی گاما در ۷۰٪ (امکان تبدیل کامل به هالک)"
+cheat13_code = "AJ2V-AA64"
+cheat13_enable = false
+
+cheat14_desc = "افزایش ۲ برابر ارزش کپسول‌ها (فقط حالت هالک)"
+cheat14_code = "CT3B-AAAJ"
+cheat14_enable = false
+
+cheat15_desc = "افزایش ۳ برابر ارزش کپسول‌ها (فقط حالت هالک)"
+cheat15_code = "D23B-AAAJ"
+cheat15_enable = false
+
+cheat16_desc = "شروع جان اول با ۷۵٪ سلامتی"
+cheat16_code = "KR4A-8AEN"
+cheat16_enable = false
+
+cheat17_desc = "شروع تمام جان‌ها (به جز جان اول) با ۷۵٪ سلامتی"
+cheat17_code = "KRXA-8AE8"
+cheat17_enable = false
+
+cheat18_desc = "شروع جان اول با ۱۰۰٪ سلامتی"
+cheat18_code = "PC4A-8AEN"
+cheat18_enable = false
+
+cheat19_desc = "شروع تمام جان‌ها (به جز جان اول) با ۱۰۰٪ سلامتی"
+cheat19_code = "PCXA-8AE8"
+cheat19_enable = false
+
+cheat20_desc = "شروع بازی با ۱ جان"
+cheat20_code = "AG4A-8AEY"
+cheat20_enable = false
+
+cheat21_desc = "شروع بازی با ۲ جان"
+cheat21_code = "AL4A-8AEY"
+cheat21_enable = false
+
+cheat22_desc = "شروع بازی با ۴ جان"
+cheat22_code = "AW4A-8AEY"
+cheat22_enable = false
+
+cheat23_desc = "شروع بازی با ۵ جان"
+cheat23_code = "A04A-8AEY"
+cheat23_enable = false
+
+cheat24_desc = "شروع بازی با ۷ جان"
+cheat24_code = "A84A-8AEY"
+cheat24_enable = false
+
+cheat25_desc = "شروع بازی با ۹ جان"
+cheat25_code = "BG4A-8AEY"
+cheat25_enable = false
+
+cheat26_desc = "سلامتی / انرژی بی‌نهایت"
+cheat26_code = "AVRB-AA2E"
+cheat26_enable = false
+
+cheat27_desc = "سلامتی / انرژی بی‌نهایت (کد RAM)"
+cheat27_code = "FF08A4:0032"
+cheat27_enable = false
+
+cheat28_desc = "جان بی‌نهایت (کد RAM)"
+cheat28_code = "FF0888:0003"
+cheat28_enable = false
+
+cheat29_desc = "فعال‌سازی منوی انتخاب مرحله هنگام شروع بازی جدید (کد RAM)"
+cheat29_code = "FF0826:FFFF"
+cheat29_enable = false
+
+cheat30_desc = "نگه داشتن دکمه B برای سوپر پرش"
+cheat30_code = "CPMV-AAGG"
+cheat30_enable = false
+
+cheat31_desc = "سلامتی بی‌نهایت (کد RAM - روش دوم)"
+cheat31_code = "FF08A4:0063"
+cheat31_enable = false
+
+cheat32_desc = "جان بی‌نهایت (کد RAM - روش دوم)"
+cheat32_code = "FF0888:0009"
+cheat32_enable = false
+
+cheat33_desc = "سلامتی بی‌نهایت ظاهری و فیک (کد RAM)"
+cheat33_code = "FF0010:0063"
+cheat33_enable = false
+
+cheat34_desc = "سلامتی / انرژی بی‌نهایت در حالت هالک"
+cheat34_code = "AVRB-AA2E+AVRB-AA7C+AJ4B-AA5L"
+cheat34_enable = false
+
+cheat35_desc = "نسوز شدن هالک / انسان (غیرفعال کردن برخورد ضربات)"
+cheat35_code = "RZPV-A61A+RZPV-A6Z6+RZRB-A6YC+RY4B-A6VR+RZAV-A6ZY+RZPV-A6W4"
+cheat35_enable = false
+
+cheat36_desc = "متوقف کردن زمان انرژی سفید در حالت هالک"
+cheat36_code = "AWYT-8A46"
+cheat36_enable = false
+
+cheat37_desc = "کپسول‌های بی‌نهایت (روش دوم)"
+cheat37_code = "AWYA-8A80"
+cheat37_enable = false
+
+cheat38_desc = "تیر / مهمات بی‌نهایت اسلحه در حالت انسان"
+cheat38_code = "A3RV-AA7L"
+cheat38_enable = false
+
+cheat39_desc = "متوقف کردن زمان در مبارزه با غول / بوس"
+cheat39_code = "A45A-8A32"
+cheat39_enable = false
+
+cheat40_desc = "فعال‌سازی کد چیت منوی انتخاب مرحله هنگام شروع بازی جدید"
+cheat40_code = "ACVT-8N82"
+cheat40_enable = false
+
+cheat41_desc = "پرش قابل کنترل"
+cheat41_code = "AKMV-AA84"
+cheat41_enable = false
+
+cheat42_desc = "کشتن دشمنان با ۱ ضربه"
+cheat42_code = "A35V-AA3G+A32B-AA4A+A31V-AA46+A4AV-AA9A+A36V-AA3L+A4FV-AA66+A4HV-AA24+A3YV-AA5G+A4DV-AA3N"
+cheat42_enable = false

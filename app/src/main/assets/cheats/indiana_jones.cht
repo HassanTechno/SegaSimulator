@@ -1,0 +1,121 @@
+cheats = 30
+
+cheat0_desc = "جان بی‌نهایت"
+cheat0_code = "D6KT-AAG8"
+cheat0_enable = false
+
+cheat1_desc = "سلامتی / انرژی بی‌نهایت"
+cheat1_code = "D62A-AAGY"
+cheat1_enable = false
+
+cheat2_desc = "تازیانه / شلاق بی‌نهایت"
+cheat2_code = "AT2T-AA2C"
+cheat2_enable = false
+
+cheat3_desc = "نسوز شدن"
+cheat3_code = "AB5A-AN3Y+9V7T-BGBL+AV7T-AABN+977T-AABR+YF7T-BKBT"
+cheat3_enable = false
+
+cheat4_desc = "جان بی‌نهایت (کد RAM)"
+cheat4_code = "FF7F5A:0008"
+cheat4_enable = false
+
+cheat5_desc = "سلامتی / انرژی بی‌نهایت (کد RAM)"
+cheat5_code = "FF7F58:0020"
+cheat5_enable = false
+
+cheat6_desc = "تازیانه / شلاق بی‌نهایت (کد RAM)"
+cheat6_code = "FF7F52:000A"
+cheat6_enable = false
+
+cheat7_desc = "نسوز شدن (کد RAM)"
+cheat7_code = "FF94A0:0004"
+cheat7_enable = false
+
+cheat8_desc = "تعداد شلاق بی‌نهایت (کد RAM - روش دوم)"
+cheat8_code = "FF7F52:000A"
+cheat8_enable = false
+
+cheat9_desc = "زمان بی‌نهایت"
+cheat9_code = "FF7D74:0009"
+cheat9_enable = false
+
+cheat10_desc = "کانتینیو / کردیت بی‌نهایت"
+cheat10_code = "FFA032:0009"
+cheat10_enable = false
+
+cheat11_desc = "از بین نرفتن مشعل پس از برداشتن آن"
+cheat11_code = "FF97E2:0000+FF97E7:0001"
+cheat11_enable = false
+
+cheat12_desc = "برداشتن مشعل از هر نقطه از صفحه"
+cheat12_code = "AKGT-AA44"
+cheat12_enable = false
+
+cheat13_desc = "نامرئی شدن همه چیز به جز پس‌زمینه"
+cheat13_code = "AB8A-AA5T"
+cheat13_enable = false
+
+cheat14_desc = "پریدن برای سقوط و عبور از زمین/کف"
+cheat14_code = "AATA-AA44"
+cheat14_enable = false
+
+cheat15_desc = "قفل شدن و عدم حرکت دشمنان"
+cheat15_code = "ABHA-AA30"
+cheat15_enable = false
+
+cheat16_desc = "افزایش مداوم امتیاز"
+cheat16_code = "AKHA-AA22"
+cheat16_enable = false
+
+cheat17_desc = "تاریک نشدن صفحه"
+cheat17_code = "AB4A-AA54"
+cheat17_enable = false
+
+cheat18_desc = "کم‌نور نشدن صفحه (روش دوم)"
+cheat18_code = "AB4A-AA7T"
+cheat18_enable = false
+
+cheat19_desc = "تغییر رنگ و تم صفحه به آبی"
+cheat19_code = "AB4A-AA2C"
+cheat19_enable = false
+
+cheat20_desc = "تغییر رنگ و تم صفحه به سبز"
+cheat20_code = "AB4A-AA3A"
+cheat20_enable = false
+
+cheat21_desc = "تغییر رنگ و تم صفحه به قرمز"
+cheat21_code = "AB4A-AA38"
+cheat21_enable = false
+
+cheat22_desc = "نسوز شدن (روش دوم)"
+cheat22_code = "RZ0A-A6T4+RYNA-A6Y8"
+cheat22_enable = false
+
+cheat23_desc = "عدم سقوط هنگام عبور از لبه‌ها (راه رفتن روی هوا)"
+cheat23_code = "RYWA-A60E"
+cheat23_enable = false
+
+cheat24_desc = "فشردن دکمه پرش برای شناور ماندن در هوا"
+cheat24_code = "A2RT-AA3T"
+cheat24_enable = false
+
+cheat25_desc = "نسوز شدن (روش سوم)"
+cheat25_code = "98JT-B97G"
+cheat25_enable = false
+
+cheat26_desc = "نسوز شدن در برابر خطرات آب، جمجمه‌ها، مواد مذاب، تله‌ها و غیره"
+cheat26_code = "RYYA-A6Y2"
+cheat26_enable = false
+
+cheat27_desc = "فشردن هر دکمه (A یا B یا C) در صفحه Lucasfilm برای منوی انتخاب مرحله"
+cheat27_code = "DMBA-AA8A"
+cheat27_enable = false
+
+cheat28_desc = "پرش بلندتر"
+cheat28_code = "6J3A-AF8J"
+cheat28_enable = false
+
+cheat29_desc = "پرش بسیار بلندتر"
+cheat29_code = "5A3A-BV0J"
+cheat29_enable = false

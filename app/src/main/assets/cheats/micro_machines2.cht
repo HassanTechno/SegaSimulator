@@ -1,0 +1,105 @@
+cheats = 26
+
+cheat0_desc = "جان بی‌نهایت (کد RAM)"
+cheat0_code = "FFF331:00FF"
+cheat0_enable = false
+
+cheat1_desc = "متوقف کردن تایمر"
+cheat1_code = "FFE05E:0001"
+cheat1_enable = false
+
+cheat2_desc = "پیروزی خودکار به محض شروع مسابقه"
+cheat2_code = "FFD965:0000"
+cheat2_enable = false
+
+cheat3_desc = "پیروزی خودکار در مرحله بونوس"
+cheat3_code = "FFE151:001E"
+cheat3_enable = false
+
+cheat4_desc = "حریفان هوش مصنوعی خنگ: ماشین زرد"
+cheat4_code = "FFD849:0001"
+cheat4_enable = false
+
+cheat5_desc = "حریفان هوش مصنوعی خنگ: ماشین آبی"
+cheat5_code = "FFD859:0001"
+cheat5_enable = false
+
+cheat6_desc = "حریفان هوش مصنوعی خنگ: ماشین سبز"
+cheat6_code = "FFD839:0003"
+cheat6_enable = false
+
+cheat7_desc = "قفل کردن و ثابت ماندن ماشین‌های هوش مصنوعی [حالت Challenge]"
+cheat7_code = "AXDA-CA3J+AXDT-CA5R+AXEA-CA7Y"
+cheat7_enable = false
+
+cheat8_desc = "قفل کردن شمارشگر هوش مصنوعی [حالت Head To Head]"
+cheat8_code = "AVGA-AA72"
+cheat8_enable = false
+
+cheat9_desc = "قفل کردن و ثابت ماندن ماشین‌های هوش مصنوعی [حالت Challenge - کد RAM]"
+cheat9_code = "FFD880:0000+FFD87E:0000+FFD87C:0000"
+cheat9_enable = false
+
+cheat10_desc = "جان بی‌نهایت"
+cheat10_code = "FFF331:0008"
+cheat10_enable = false
+
+cheat11_desc = "پیروزی خودکار در مسابقه - حالت‌های Challenge و Super League"
+cheat11_code = "FFD965:0000"
+cheat11_enable = false
+
+cheat12_desc = "بازیکن اول همیشگی در دور اول (Lap 1)"
+cheat12_code = "FFD965:0003"
+cheat12_enable = false
+
+cheat13_desc = "بازیکن دوم همیشگی در دور اول (Lap 1)"
+cheat13_code = "FFD967:0003"
+cheat13_enable = false
+
+cheat14_desc = "بازیکن سوم همیشگی در دور اول (Lap 1)"
+cheat14_code = "FFD969:0003"
+cheat14_enable = false
+
+cheat15_desc = "بازیکن چهارم همیشگی در دور اول (Lap 1)"
+cheat15_code = "FFD96B:0003"
+cheat15_enable = false
+
+cheat16_desc = "قفل کردن تایمر (کد RAM)"
+cheat16_code = "FFE061:0000"
+cheat16_enable = false
+
+cheat17_desc = "پیروزی خودکار در مینی‌گیم دریافت جان اضافه"
+cheat17_code = "FFE151:001E"
+cheat17_enable = false
+
+cheat18_desc = "جان بی‌نهایت - حالت Challenge"
+cheat18_code = "AJHA-AA4E"
+cheat18_enable = false
+
+cheat19_desc = "جان بی‌نهایت - حالت Head-to-Head"
+cheat19_code = "AJJA-AA3E"
+cheat19_enable = false
+
+cheat20_desc = "تغییر دهنده پیست/مسابقه - حالت‌های Challenge و تک‌نفره Head-to-Head"
+cheat20_code = "FFE13D:0000"
+cheat20_enable = false
+
+cheat21_desc = "زمان بی‌نهایت - حالت‌های Challenge و Time Trial"
+cheat21_code = "RFRA-A618"
+cheat21_enable = false
+
+cheat22_desc = "زمان بی‌نهایت - مینی‌گیم دریافت جان اضافه"
+cheat22_code = "RFSA-A6Z2"
+cheat22_enable = false
+
+cheat23_desc = "شروع با ۵ جان به جای ۳ جان"
+cheat23_code = "ATCA-AAHN"
+cheat23_enable = false
+
+cheat24_desc = "شروع با ۷ جان"
+cheat24_code = "A2CA-AAHN"
+cheat24_enable = false
+
+cheat25_desc = "شروع با ۹ جان"
+cheat25_code = "BACA-AAHN"
+cheat25_enable = false

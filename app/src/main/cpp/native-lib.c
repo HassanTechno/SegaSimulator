@@ -46,6 +46,8 @@ extern bool retro_unserialize(const void *data, size_t size);
 extern bool retro_load_game(const struct retro_game_info *game);
 extern void retro_unload_game(void);
 extern unsigned retro_get_region(void);
+extern void retro_cheat_reset(void);
+extern void retro_cheat_set(unsigned index, bool enabled, const char *code);
 
 /* ------------------------------------------------------------------ */
 /* Frame buffers                                                       */
@@ -251,6 +253,9 @@ Java_ir_segasim_emu_EmulatorCore_nativeLoadRom(JNIEnv *env, jclass clazz,
 
    ensure_started();
 
+   /* cheats are per-game: never carry patches from the previous ROM */
+   retro_cheat_reset();
+
    struct retro_game_info game;
    memset(&game, 0, sizeof(game));
    game.path = rom_path;
@@ -455,4 +460,43 @@ Java_ir_segasim_emu_EmulatorCore_nativeReset(JNIEnv *env, jclass clazz)
 {
    (void)env; (void)clazz;
    retro_reset();
+}
+
+/* ------------------------------------------------------------------ */
+/* Cheats (Game Genie / Pro Action Replay address:value)                */
+/* The vendored core's retro_cheat_set appends to its internal list;    */
+/* resetting first and re-adding the enabled codes keeps the list       */
+/* deterministic.                                                       */
+/* ------------------------------------------------------------------ */
+JNIEXPORT void JNICALL
+Java_ir_segasim_emu_EmulatorCore_nativeApplyCheats(JNIEnv *env, jclass clazz,
+                                                   jobjectArray codes)
+{
+   (void)clazz;
+   retro_cheat_reset();
+   if (!codes)
+      return;
+   jsize count = (*env)->GetArrayLength(env, codes);
+   if (count > 128)
+      count = 128;
+   for (jsize i = 0; i < count; i++)
+   {
+      jstring item = (jstring)(*env)->GetObjectArrayElement(env, codes, i);
+      if (!item)
+         continue;
+      const char *code = (*env)->GetStringUTFChars(env, item, NULL);
+      if (code)
+      {
+         retro_cheat_set((unsigned)i, true, code);
+         (*env)->ReleaseStringUTFChars(env, item, code);
+      }
+      (*env)->DeleteLocalRef(env, item);
+   }
+}
+
+JNIEXPORT void JNICALL
+Java_ir_segasim_emu_EmulatorCore_nativeCheatReset(JNIEnv *env, jclass clazz)
+{
+   (void)env; (void)clazz;
+   retro_cheat_reset();
 }

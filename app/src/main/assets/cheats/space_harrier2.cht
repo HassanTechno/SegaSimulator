@@ -1,0 +1,21 @@
+cheats = 5
+
+cheat0_desc = "جان نامحدود"
+cheat0_code = "AB8A-AAD0"
+cheat0_enable = false
+
+cheat1_desc = "شکست‌ناپذیری"
+cheat1_code = "RZ7T-A6VJ"
+cheat1_enable = false
+
+cheat2_desc = "جان نامحدود"
+cheat2_code = "BB7T-AA92"
+cheat2_enable = false
+
+cheat3_desc = "نیروهای نامحدود (Unlimited Men)"
+cheat3_code = "FFF205:0005"
+cheat3_enable = false
+
+cheat4_desc = "کد مرجع اصلی (Master Code)"
+cheat4_code = "AJBA-AA4A"
+cheat4_enable = false

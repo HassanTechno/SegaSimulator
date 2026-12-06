@@ -85,6 +85,40 @@ class GamepadProfile(
             buttons.mapTo(mutableListOf()) { it.copy() },
         )
 
+    /**
+     * چیدمان را به ابعاد کادر جدید مقیاس می‌دهد.
+     * در ویرایشگر، ارتفاع کادر با نوار بالا کمتر از صفحه‌ی بازی است؛
+     * بدون این کار چیدمان ذخیره‌شده در بازی پذیرفته نمی‌شد.
+     */
+    fun scaledTo(
+        width: Int,
+        height: Int,
+    ): GamepadProfile {
+        if (screenWidth <= 0 || screenHeight <= 0 || width <= 0 || height <= 0) {
+            return copy().also {
+                it.screenWidth = width
+                it.screenHeight = height
+            }
+        }
+        val sx = width.toFloat() / screenWidth
+        val sy = height.toFloat() / screenHeight
+        val scaled =
+            GamepadProfile(
+                width,
+                height,
+                buttons.mapTo(mutableListOf()) { button ->
+                    val r = button.rect
+                    GamepadButton(
+                        button.id,
+                        button.keys.copyOf(),
+                        button.icon,
+                        RectF(r.left * sx, r.top * sy, r.right * sx, r.bottom * sy),
+                    )
+                },
+            )
+        return scaled
+    }
+
     /** چیدمانی که برای گوشی دیگری ذخیره شده باشد، اگر کاملاً بیرون از صفحه باشد رد می‌شود. */
     fun isPlausibleFor(
         width: Int,
@@ -469,12 +503,25 @@ object GamepadStore {
                 abs(loaded.screenHeight - height) <= 12
         if (loaded != null &&
             loaded.buttons.isNotEmpty() &&
-            sameSize &&
-            loaded.isPlausibleFor(width, height)
+            loaded.screenWidth > 0 &&
+            loaded.screenHeight > 0
         ) {
-            loaded.screenWidth = width
-            loaded.screenHeight = height
-            return loaded
+            if (sameSize) {
+                if (loaded.isPlausibleFor(width, height)) {
+                    loaded.screenWidth = width
+                    loaded.screenHeight = height
+                    return loaded
+                }
+            } else {
+                // ویرایشگر و صفحه‌ی بازی ممکن است چند ده پیکسل اختلاف ارتفاع
+                // داشته باشند؛ چیدمان را نسبت به کادر جدید مقیاس بده تا حرکت
+                // و اندازه‌ی انتخاب‌شده‌ی کاربر از دست نرود.
+                val scaled = loaded.scaledTo(width, height)
+                if (scaled.isPlausibleFor(width, height)) {
+                    save(context, slot, scaled)
+                    return scaled
+                }
+            }
         }
         val fresh = GamepadDefaults.build(width, height, screenLayoutSize)
         save(context, slot, fresh)

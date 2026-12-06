@@ -33,8 +33,8 @@ class SaveStore(
     fun save(
         key: String,
         state: ByteArray,
-    ): Boolean =
-        try {
+    ): Boolean {
+        return try {
             val target = File(dir, "$key.state")
             val tmp = File(dir, "$key.tmp")
             tmp.outputStream().use { out ->
@@ -50,9 +50,10 @@ class SaveStore(
         } catch (_: Exception) {
             false
         }
+    }
 
-    fun load(key: String): ByteArray? =
-        try {
+    fun load(key: String): ByteArray? {
+        return try {
             val file = File(dir, "$key.state")
             if (!file.exists()) return null
             val bytes = file.readBytes()
@@ -66,6 +67,7 @@ class SaveStore(
         } catch (_: Exception) {
             null
         }
+    }
 
     fun has(key: String): Boolean = File(dir, "$key.state").exists()
 
@@ -73,8 +75,8 @@ class SaveStore(
     fun saveSram(
         key: String,
         data: ByteArray,
-    ): Boolean =
-        try {
+    ): Boolean {
+        return try {
             val target = File(sramDir, "$key.srm")
             val tmp = File(sramDir, "$key.tmp")
             tmp.writeBytes(data)
@@ -87,6 +89,7 @@ class SaveStore(
         } catch (_: Exception) {
             false
         }
+    }
 
     fun loadSram(key: String): ByteArray? =
         try {

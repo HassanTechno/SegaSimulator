@@ -1,0 +1,9 @@
+cheats = 2
+
+cheat0_desc = "تغییر دهنده امتیاز تیم ۱ (بازیکن اول - کد RAM)"
+cheat0_code = "FFF8A0:0000"
+cheat0_enable = false
+
+cheat1_desc = "تغییر دهنده امتیاز تیم ۲ (بازیکن دوم / کامپیوتر - کد RAM)"
+cheat1_code = "FFF8A2:0000"
+cheat1_enable = false

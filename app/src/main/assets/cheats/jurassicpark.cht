@@ -1,0 +1,153 @@
+cheats = 38
+
+cheat0_desc = "شروع بازی با ۲ جان کمتر از حد معمول"
+cheat0_code = "ARCT-AAET"
+cheat0_enable = false
+
+cheat1_desc = "شروع بازی با ۱ جان کمتر از حد معمول"
+cheat1_code = "AWCT-AAET"
+cheat1_enable = false
+
+cheat2_desc = "شروع بازی با ۱ جان بیشتر از حد معمول"
+cheat2_code = "A4CT-AAET"
+cheat2_enable = false
+
+cheat3_desc = "شروع بازی با ۲ جان بیشتر از حد معمول"
+cheat3_code = "A8CT-AAET"
+cheat3_enable = false
+
+cheat4_desc = "شروع بازی با ۳ جان بیشتر از حد معمول"
+cheat4_code = "BCCT-AAET"
+cheat4_enable = false
+
+cheat5_desc = "شروع بازی با ۴ جان بیشتر از حد معمول"
+cheat5_code = "BGCT-AAET"
+cheat5_enable = false
+
+cheat6_desc = "تقریباً نسوز شدن (در صورت گیر کردن در مراحل آن را خاموش کنید)"
+cheat6_code = "A4PA-CA5W"
+cheat6_enable = false
+
+cheat7_desc = "جان بی‌نهایت"
+cheat7_code = "BBSA-AA7E"
+cheat7_enable = false
+
+cheat8_desc = "بازیابی کامل سلامتی با پر کردن شکلات/آبنبات"
+cheat8_code = "ALRA-CA44"
+cheat8_enable = false
+
+cheat9_desc = "تیر / مهمات بی‌نهایت (تمام اسلحه ها به جز نارنجک)"
+cheat9_code = "CWCA-CA9J"
+cheat9_enable = false
+
+cheat10_desc = "نارنجک بی‌نهایت"
+cheat10_code = "BWFA-CA9Y"
+cheat10_enable = false
+
+cheat11_desc = "شروع بازی با ۱/۴ سلامتی"
+cheat11_code = "JDFA-CABT"
+cheat11_enable = false
+
+cheat12_desc = "شروع بازی با ۱/۲ سلامتی"
+cheat12_code = "TDFA-CABT"
+cheat12_enable = false
+
+cheat13_desc = "شروع بازی با ۳/۴ سلامتی"
+cheat13_code = "2DFA-CABT"
+cheat13_enable = false
+
+cheat14_desc = "تقریباً نسوز شدن (در صورت گیر کردن در مراحل آن را خاموش کنید - روش دوم)"
+cheat14_code = "AKDT-GA2R"
+cheat14_enable = false
+
+cheat15_desc = "جان بی‌نهایت (روش دوم)"
+cheat15_code = "DB4T-GA8T"
+cheat15_enable = false
+
+cheat16_desc = "بازیابی کامل سلامتی با شکلات (روش دوم)"
+cheat16_code = "RFET-G6WA"
+cheat16_enable = false
+
+cheat17_desc = "نیاز به نصف میزان لایزین (Lysine) برای خشم رپتور"
+cheat17_code = "BPET-GAAW"
+cheat17_enable = false
+
+cheat18_desc = "فعال شدن خشم رپتور تنها با دریافت مقدار بسیار کمی لایزین"
+cheat18_code = "RFET-G6T0"
+cheat18_enable = false
+
+cheat19_desc = "شروع بازی با ۱/۴ سلامتی (روش دوم)"
+cheat19_code = "JA9T-GAGT"
+cheat19_enable = false
+
+cheat20_desc = "شروع بازی با ۱/۲ سلامتی (روش دوم)"
+cheat20_code = "TA9T-GAGT"
+cheat20_enable = false
+
+cheat21_desc = "شروع بازی با ۳/۴ سلامتی (روش دوم)"
+cheat21_code = "2A9T-GAGT"
+cheat21_enable = false
+
+cheat22_desc = "جان بی‌نهایت (روش سوم)"
+cheat22_code = "AVSA-AA7E"
+cheat22_enable = false
+
+cheat23_desc = "سلامتی / انرژی بی‌نهایت"
+cheat23_code = "AWPA-CA54"
+cheat23_enable = false
+
+cheat24_desc = "سلامتی بی‌نهایت (شخصیت گرانت / Grant - کد RAM)"
+cheat24_code = "FFC968:00FF"
+cheat24_enable = false
+
+cheat25_desc = "سلامتی بی‌نهایت (شخصیت رپتور / Raptor - کد RAM)"
+cheat25_code = "FFC294:00FF"
+cheat25_enable = false
+
+cheat26_desc = "جان بی‌نهایت (گرانت و رپتور - کد RAM)"
+cheat26_code = "FFC968:0009"
+cheat26_enable = false
+
+cheat27_desc = "تغییر دهنده انتخاب مرحله / نشانگر (کد RAM)"
+cheat27_code = "FF98B2:0000"
+cheat27_enable = false
+
+cheat28_desc = "نسوز شدن کامل"
+cheat28_code = "R0PA-C6VC"
+cheat28_enable = false
+
+cheat29_desc = "پرش بلندتر (در حالت ایستاده)"
+cheat29_code = "ADNA-DP7E"
+cheat29_enable = false
+
+cheat30_desc = "پرش بسیار بلندتر (در حالت ایستاده)"
+cheat30_code = "ADNA-DF7E"
+cheat30_enable = false
+
+cheat31_desc = "پرش فضایی / ماهی (پرش بلندتر با سرعت فرود و صعود کندتر)"
+cheat31_code = "GXNA-CAE8"
+cheat31_enable = false
+
+cheat32_desc = "پرش فضایی فوق‌العاده (پرش بسیار بلندتر با فرود کندتر)"
+cheat32_code = "EDNA-CAE8"
+cheat32_enable = false
+
+cheat33_desc = "منوی انتخاب مرحله"
+cheat33_code = "A1BT-AACN+AXCA-AA44+R1BT-A6YW"
+cheat33_enable = false
+
+cheat34_desc = "پرش فضایی اولترا (پرش فوق‌العاده بلند با فرود کندتر)"
+cheat34_code = "BMNA-CAE8"
+cheat34_enable = false
+
+cheat35_desc = "حذف پترانودون (پرنده غول‌پیکر) در مرحله Aviary با شخصیت گرانت"
+cheat35_code = "AJKT-GA94"
+cheat35_enable = false
+
+cheat36_desc = "فشردن دکمه راست برای پایان و اتمام فوری مرحله"
+cheat36_code = "ADLA-CA7L"
+cheat36_enable = false
+
+cheat37_desc = "فشردن دکمه چپ برای پایان و اتمام فوری مرحله"
+cheat37_code = "4MLA-CA96"
+cheat37_enable = false

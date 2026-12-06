@@ -1,0 +1,89 @@
+cheats = 22
+
+cheat0_desc = "فعال‌سازی منوی تقلب"
+cheat0_code = "RGHT-26T4+A4GA-2A6C"
+cheat0_enable = false
+
+cheat1_desc = "عبور از دیوارها، موانع و غیره"
+cheat1_code = "DXWT-YA9Y"
+cheat1_enable = false
+
+cheat2_desc = "شروع با ۹ جان"
+cheat2_code = "BGJT-YAD6"
+cheat2_enable = false
+
+cheat3_desc = "جان نامحدود"
+cheat3_code = "REXT-26ZR"
+cheat3_enable = false
+
+cheat4_desc = "مدت زمان توقف زمان دو برابر بیشتر طول می‌کشد"
+cheat4_code = "GATT-2AFE"
+cheat4_enable = false
+
+cheat5_desc = "مدت زمان توقف زمان ۴ برابر بیشتر طول می‌کشد"
+cheat5_code = "DATT-2AFE"
+cheat5_enable = false
+
+cheat6_desc = "شارژ مجدد توقف زمان ۴ برابر سریع‌تر انجام می‌شود"
+cheat6_code = "JTTT-2AEJ"
+cheat6_enable = false
+
+cheat7_desc = "شارژ مجدد توقف زمان ۱۰ برابر سریع‌تر انجام می‌شود"
+cheat7_code = "ZJTT-2AEJ"
+cheat7_enable = false
+
+cheat8_desc = "انرژی نامحدود"
+cheat8_code = "ATXA-2A9T"
+cheat8_enable = false
+
+cheat9_desc = "شکست‌ناپذیری"
+cheat9_code = "RHZA-Y60J"
+cheat9_enable = false
+
+cheat10_desc = "فعال‌سازی منوی تقلب در تنظیمات"
+cheat10_code = "FF0BD4:00FF"
+cheat10_enable = false
+
+cheat11_desc = "هنگام راه رفتن روی لبه‌ها سقوط نکنید (راه رفتن روی هوا)"
+cheat11_code = "EDMT-YA4R"
+cheat11_enable = false
+
+cheat12_desc = "پرش/شناور ماندن در میان هوا"
+cheat12_code = "RHHT-Y6TC"
+cheat12_enable = false
+
+cheat13_desc = "ارتفاع پرش قابل تنظیم"
+cheat13_code = "ADHT-Y6C6"
+cheat13_enable = false
+
+cheat14_desc = "شکست‌ناپذیری"
+cheat14_code = "FF374E:0010"
+cheat14_enable = false
+
+cheat15_desc = "سلامتی نامحدود"
+cheat15_code = "FF4EFC:0005"
+cheat15_enable = false
+
+cheat16_desc = "جان نامحدود"
+cheat16_code = "FF4F02:0005"
+cheat16_enable = false
+
+cheat17_desc = "مرگ با یک ضربه برای دشمنان و غول‌ها"
+cheat17_code = "FF108A:0000"
+cheat17_enable = false
+
+cheat18_desc = "یک کشتن و از بین بردن موانع خاص با یک شلیک"
+cheat18_code = "FF15B2:00FF+FF11F2:00FF"
+cheat18_enable = false
+
+cheat19_desc = "دشمان به‌طور خودکار تخلیه الکتریکی دریافت می‌کنند"
+cheat19_code = "PAET-0E1E"
+cheat19_enable = false
+
+cheat20_desc = "شکست‌ناپذیری. می‌توانید از میان گلوله‌ها، دشمنان و غول‌ها عبور کنید"
+cheat20_code = "RYBA-06ZT+RYBT-061E+RYNT-06TA"
+cheat20_enable = false
+
+cheat21_desc = "مرگ دشمنان، غول‌ها، اشیاء خاص و غیره با یک ضربه و شلیک"
+cheat21_code = "RHDA-Y6W8"
+cheat21_enable = false

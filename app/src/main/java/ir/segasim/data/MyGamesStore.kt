@@ -14,16 +14,20 @@ import java.io.File
  * برای فایل‌های SAF (content://) فقط یک‌بار اجازه‌ی خواندن گرفتیم، پس باید
  * بایت‌ها را کنار خودمان نگه داریم — نه اینکه هر بار دوباره به Uri تکیه کنیم.
  */
-class MyGamesStore(private val context: Context) {
-
+class MyGamesStore(
+    private val context: Context,
+) {
     data class Entry(
         val id: String,
         val name: String,
         val path: String,
         val twoPlayer: Boolean,
         val sizeBytes: Long,
+        /** اگر این ROM از کارت کاتالوگ اضافه شده باشد، شناسه‌ی همان بازی. */
+        val catalogId: String? = null,
     ) {
         val file: File get() = File(path)
+
         fun exists(): Boolean = file.exists()
     }
 
@@ -44,6 +48,7 @@ class MyGamesStore(private val context: Context) {
                     path = path,
                     twoPlayer = o.optBoolean("twoPlayer", false),
                     sizeBytes = o.optLong("size", File(path).length()),
+                    catalogId = o.optString("catalogId").takeIf { it.isNotBlank() },
                 )
             }
         } catch (e: Exception) {
@@ -53,49 +58,82 @@ class MyGamesStore(private val context: Context) {
     }
 
     /** فایل SAF را داخل پوشه‌ی برنامه کپی می‌کند و به فهرست اضافه می‌کند. */
-    fun import(uri: Uri, displayName: String): Entry? {
+    fun import(
+        uri: Uri,
+        displayName: String,
+        catalogId: String? = null,
+    ): Entry? {
         return try {
-        val safe = sanitize(displayName)
-        val target = uniqueFile(safe)
-        context.contentResolver.openInputStream(uri)?.use { ins ->
-            target.outputStream().use { outs -> ins.copyTo(outs, 64 * 1024) }
-        } ?: return null
+            val safe = sanitize(displayName)
+            val target = uniqueFile(safe)
+            context.contentResolver.openInputStream(uri)?.use { ins ->
+                target.outputStream().use { outs -> ins.copyTo(outs, 64 * 1024) }
+            } ?: return null
 
-        if (target.length() < 1024) { // فایل خالی/نامعتبر
-            target.delete()
+            if (target.length() < 1024) { // فایل خالی/نامعتبر
+                target.delete()
+                null
+            } else {
+                val entry =
+                    Entry(
+                        id = target.name,
+                        name = displayName,
+                        path = target.absolutePath,
+                        twoPlayer = false,
+                        sizeBytes = target.length(),
+                        catalogId = catalogId,
+                    )
+                save(list() + entry)
+                entry
+            }
+        } catch (e: Exception) {
+            Log.w("MyGames", "افزودن ROM ناموفق: ${e.message}")
             null
-        } else {
-            val entry = Entry(
-                id = target.name,
-                name = displayName,
-                path = target.absolutePath,
-                twoPlayer = false,
-                sizeBytes = target.length(),
-            )
-            save(list() + entry)
-            entry
         }
-    } catch (e: Exception) {
-        Log.w("MyGames", "افزودن ROM ناموفق: ${e.message}")
-        null
-    }
     }
 
     fun delete(entry: Entry) {
-        try { entry.file.delete() } catch (_: Exception) {}
+        try {
+            entry.file.delete()
+        } catch (_: Exception) {
+        }
         save(list().filterNot { it.id == entry.id })
     }
 
-    fun setTwoPlayer(entry: Entry, value: Boolean) {
+    fun setTwoPlayer(
+        entry: Entry,
+        value: Boolean,
+    ) {
         save(list().map { if (it.id == entry.id) it.copy(twoPlayer = value) else it })
     }
 
-    fun readBytes(entry: Entry): ByteArray? = try {
-        entry.file.readBytes()
-    } catch (e: Exception) {
-        Log.w("MyGames", "خواندن ROM ناموفق: ${e.message}")
-        null
+    /** ROM متعلق به یک رکورد کاتالوگ را پیدا می‌کند (اول با شناسه، بعد با نام فایل). */
+    fun findForGame(
+        catalogId: String?,
+        romName: String,
+    ): Entry? {
+        val entries = list()
+        if (catalogId != null) {
+            entries.firstOrNull { it.catalogId == catalogId }?.let { return it }
+        }
+        val wanted = normalizeRomName(romName)
+        return entries.firstOrNull { normalizeRomName(it.name) == wanted }
     }
+
+    fun setCatalogId(
+        entry: Entry,
+        catalogId: String?,
+    ) {
+        save(list().map { if (it.id == entry.id) it.copy(catalogId = catalogId) else it })
+    }
+
+    fun readBytes(entry: Entry): ByteArray? =
+        try {
+            entry.file.readBytes()
+        } catch (e: Exception) {
+            Log.w("MyGames", "خواندن ROM ناموفق: ${e.message}")
+            null
+        }
 
     // ----------------- internals -----------------
 
@@ -109,12 +147,23 @@ class MyGamesStore(private val context: Context) {
                     put("path", e.path)
                     put("twoPlayer", e.twoPlayer)
                     put("size", e.sizeBytes)
-                }
+                    put("catalogId", e.catalogId ?: "")
+                },
             )
         }
-        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
-            .edit().putString(KEY_LIST, arr.toString()).apply()
+        context
+            .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .edit()
+            .putString(KEY_LIST, arr.toString())
+            .apply()
     }
+
+    private fun normalizeRomName(value: String): String =
+        value
+            .substringBeforeLast('.')
+            .lowercase(java.util.Locale.ROOT)
+            .replace(Regex("[^\\p{L}\\p{N}]+"), "_")
+            .trim('_')
 
     private fun sanitize(name: String): String {
         val base = name.substringAfterLast('/').substringAfterLast('\\')

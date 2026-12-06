@@ -1,0 +1,229 @@
+cheats = 57
+
+cheat0_desc = "شروع با ۱ هواپیما به جای ۳ تا"
+cheat0_code = "AANA-AABL"
+cheat0_enable = false
+
+cheat1_desc = "شروع با ۲ هواپیما"
+cheat1_code = "AENA-AABL"
+cheat1_enable = false
+
+cheat2_desc = "شروع با ۴ هواپیما"
+cheat2_code = "ANNA-AABL"
+cheat2_enable = false
+
+cheat3_desc = "شروع با ۵ هواپیما"
+cheat3_code = "ATNA-AABL"
+cheat3_enable = false
+
+cheat4_desc = "ادامه بازی (Continue) با ۱ هواپیما به جای ۳ تا"
+cheat4_code = "AE2A-AAD6"
+cheat4_enable = false
+
+cheat5_desc = "ادامه بازی با ۲ هواپیما"
+cheat5_code = "AJ2A-AAD6"
+cheat5_enable = false
+
+cheat6_desc = "ادامه بازی با ۴ هواپیما"
+cheat6_code = "AT2A-AAD6"
+cheat6_enable = false
+
+cheat7_desc = "ادامه بازی با ۵ هواپیما"
+cheat7_code = "AY2A-AAD6"
+cheat7_enable = false
+
+cheat8_desc = "هواپیمای تقریباً بی‌نهایت"
+cheat8_code = "AT0T-AA4T"
+cheat8_enable = false
+
+cheat9_desc = "شروع با ۰ موشک به جای ۵۰ تا"
+cheat9_code = "AANA-AABW+AANA-AAB4"
+cheat9_enable = false
+
+cheat10_desc = "شروع با ۱۰ موشک"
+cheat10_code = "BJNA-AABW+BJNA-AAB4"
+cheat10_enable = false
+
+cheat11_desc = "شروع با ۲۵ موشک"
+cheat11_code = "DENA-AABW+DENA-AAB4"
+cheat11_enable = false
+
+cheat12_desc = "شروع با ۷۵ موشک"
+cheat12_code = "KNNA-AABW+KNNA-AAB4"
+cheat12_enable = false
+
+cheat13_desc = "شروع با ۱۰۰ موشک"
+cheat13_code = "NTNA-AABW+NTNA-AAB4"
+cheat13_enable = false
+
+cheat14_desc = "ادامه بازی بدون موشک اضافه"
+cheat14_code = "AA2A-AAET"
+cheat14_enable = false
+
+cheat15_desc = "ادامه بازی با ۱۰ موشک اضافه"
+cheat15_code = "BJ2A-AAET"
+cheat15_enable = false
+
+cheat16_desc = "ادامه بازی با ۲۵ موشک اضافه"
+cheat16_code = "DE2A-AAET"
+cheat16_enable = false
+
+cheat17_desc = "ادامه بازی با ۷۵ موشک اضافه"
+cheat17_code = "KN2A-AAET"
+cheat17_enable = false
+
+cheat18_desc = "ادامه بازی با ۱۰۰ موشک اضافه"
+cheat18_code = "NT2A-AAET"
+cheat18_enable = false
+
+cheat19_desc = "موشک بی‌نهایت"
+cheat19_code = "BJ6A-AA26"
+cheat19_enable = false
+
+cheat20_desc = "۰ شانس ادامه (Continue) به جای ۳ تا"
+cheat20_code = "AAZA-AAEE"
+cheat20_enable = false
+
+cheat21_desc = "۱ شانس ادامه"
+cheat21_code = "AEZA-AAEE"
+cheat21_enable = false
+
+cheat22_desc = "۵ شانس ادامه"
+cheat22_code = "AYZA-AAEE"
+cheat22_enable = false
+
+cheat23_desc = "۹ شانس ادامه"
+cheat23_code = "BEZA-AAEE"
+cheat23_enable = false
+
+cheat24_desc = "شانس ادامه (Continue) بی‌نهایت"
+cheat24_code = "AT2A-AA6C"
+cheat24_enable = false
+
+cheat25_desc = "شروع از مرحله ۲"
+cheat25_code = "AKYT-AAHT"
+cheat25_enable = false
+
+cheat26_desc = "شروع از مرحله ۳"
+cheat26_code = "APYT-AAHT"
+cheat26_enable = false
+
+cheat27_desc = "شروع از مرحله ۴"
+cheat27_code = "AVYT-AAHT"
+cheat27_enable = false
+
+cheat28_desc = "شروع از مرحله ۵"
+cheat28_code = "AZYT-AAHT"
+cheat28_enable = false
+
+cheat29_desc = "شروع از مرحله ۶"
+cheat29_code = "A3YT-AAHT"
+cheat29_enable = false
+
+cheat30_desc = "شروع از مرحله ۷"
+cheat30_code = "A7YT-AAHT"
+cheat30_enable = false
+
+cheat31_desc = "شروع از مرحله ۸"
+cheat31_code = "BBYT-AAHT"
+cheat31_enable = false
+
+cheat32_desc = "شروع از مرحله ۹"
+cheat32_code = "BFYT-AAHT"
+cheat32_enable = false
+
+cheat33_desc = "شروع از مرحله ۱۰"
+cheat33_code = "BKYT-AAHT"
+cheat33_enable = false
+
+cheat34_desc = "شروع از مرحله ۱۱"
+cheat34_code = "BPYT-AAHT"
+cheat34_enable = false
+
+cheat35_desc = "شروع از مرحله ۱۲"
+cheat35_code = "BVYT-AAHT"
+cheat35_enable = false
+
+cheat36_desc = "شروع از مرحله ۱۳"
+cheat36_code = "BZYT-AAHT"
+cheat36_enable = false
+
+cheat37_desc = "شروع از مرحله ۱۴"
+cheat37_code = "B3YT-AAHT"
+cheat37_enable = false
+
+cheat38_desc = "شروع از مرحله ۱۵"
+cheat38_code = "B7YT-AAHT"
+cheat38_enable = false
+
+cheat39_desc = "شروع از مرحله ۱۶"
+cheat39_code = "CBYT-AAHT"
+cheat39_enable = false
+
+cheat40_desc = "شروع از مرحله ۱۷"
+cheat40_code = "CFYT-AAHT"
+cheat40_enable = false
+
+cheat41_desc = "شروع از مرحله ۱۸"
+cheat41_code = "CKYT-AAHT"
+cheat41_enable = false
+
+cheat42_desc = "شروع از مرحله ۱۹"
+cheat42_code = "CPYT-AAHT"
+cheat42_enable = false
+
+cheat43_desc = "شروع از مرحله ۲۰"
+cheat43_code = "CVYT-AAHT"
+cheat43_enable = false
+
+cheat44_desc = "شروع از مرحله ۲۱"
+cheat44_code = "CZYT-AAHT"
+cheat44_enable = false
+
+cheat45_desc = "شروع از مرحله ۲۲"
+cheat45_code = "C3YT-AAHT"
+cheat45_enable = false
+
+cheat46_desc = "شروع از مرحله ۲۳"
+cheat46_code = "C7YT-AAHT"
+cheat46_enable = false
+
+cheat47_desc = "کم شدن ۱ جان برای تمام کردن بازی"
+cheat47_code = "AT0T-AANR"
+cheat47_enable = false
+
+cheat48_desc = "جان بی‌نهایت"
+cheat48_code = "FF06C2:0002"
+cheat48_enable = false
+
+cheat49_desc = "موشک بی‌نهایت"
+cheat49_code = "FF06C4:0032"
+cheat49_enable = false
+
+cheat50_desc = "موشک بی‌نهایت"
+cheat50_code = "AE6A-AAA8"
+cheat50_enable = false
+
+cheat51_desc = "نسوز شدن (Invincibility)"
+cheat51_code = "FF0B30:0000"
+cheat51_enable = false
+
+cheat52_desc = "دشمنان (CPU) نمی‌توانند تیراندازی کنند"
+cheat52_code = "AVWA-AA62"
+cheat52_enable = false
+
+cheat53_desc = "نسوز شدن (روش دوم)"
+cheat53_code = "AVDT-AA4Y+AVBT-AA96+A3LA-AA6G"
+cheat53_enable = false
+
+cheat54_desc = "جان بی‌نهایت (جایگزین)"
+cheat54_code = "AT0T-AA4T"
+cheat54_enable = false
+
+cheat55_desc = "موشک بی‌نهایت (جایگزین)"
+cheat55_code = "BJ6A-AA26"
+cheat55_enable = false
+
+cheat56_desc = "ضربه‌ناپذیر (Untouchable)"
+cheat56_code = "RZDT-A6W0"
+cheat56_enable = false

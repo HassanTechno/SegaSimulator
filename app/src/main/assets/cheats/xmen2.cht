@@ -1,0 +1,65 @@
+cheats = 16 
+
+cheat0_desc = "سلامتی نامحدود بازیکن ۱"
+cheat0_code = "FFEB10:09"
+cheat0_enable = false
+
+cheat1_desc = "سلامتی نامحدود بازیکن ۲"
+cheat1_code = "FFEA20:09"
+cheat1_enable = false
+
+cheat2_desc = "جان نامحدود (تمام شخصیت‌ها)"
+cheat2_code = "FFC959:09"
+cheat2_enable = false
+
+cheat3_desc = "اجرای قدرت‌های جهش‌یافته در هر زمان بازیکن ۱"
+cheat3_code = "FFEA85:DD"
+cheat3_enable = false
+
+cheat4_desc = "اجرای قدرت‌های جهش‌یافته در هر زمان بازیکن ۲"
+cheat4_code = "FFFA9D:DD"
+cheat4_enable = false
+
+cheat5_desc = "حالت فوق‌العاده (Hyper) بازیکن ۱"
+cheat5_code = "FFEAF3:08"
+cheat5_enable = false
+
+cheat6_desc = "انتخاب‌گر شخصیت بازیکن ۱"
+cheat6_code = "FFC478:XX"
+cheat6_enable = false
+
+cheat7_desc = "انتخاب‌گر شخصیت بازیکن ۲"
+cheat7_code = "FFC4BA:XX"
+cheat7_enable = false
+
+cheat8_desc = "تغییردهنده مرحله (Level Modifier)"
+cheat8_code = "FFCC65:XX"
+cheat8_enable = false
+
+cheat9_desc = "حذف برخی برخوردها (کد تقلب درون بازی را فعال نمی‌کند)"
+cheat9_code = "FFEAD9:63"
+cheat9_enable = false
+
+cheat10_desc = "دشمان نمی‌توانند به بازیکن ۱ دست بزنند"
+cheat10_code = "FFEB13:1B"
+cheat10_enable = false
+
+cheat11_desc = "پرش ماه بازیکن ۱"
+cheat11_code = "FFEAC1:9B+FFEB13:1B"
+cheat11_enable = false
+
+cheat12_desc = "دویدن سریع + حرکت آزاد در هوا بازیکن ۱"
+cheat12_code = "FFEACA:10+FFEB13:1B"
+cheat12_enable = false
+
+cheat13_desc = "دشمان نمی‌توانند به بازیکن ۲ دست بزنند"
+cheat13_code = "FFEA23:1B"
+cheat13_enable = false
+
+cheat14_desc = "پرش ماه بازیکن ۲"
+cheat14_code = "FFE9D1:9B+FFEA23:1B"
+cheat14_enable = false
+
+cheat15_desc = "دویدن سریع + حرکت آزاد در هوا بازیکن ۲"
+cheat15_code = "FFE9DA:10+FFEA23:1B"
+cheat15_enable = false

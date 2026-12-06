@@ -1,129 +1,331 @@
 package ir.segasim.net
 
+import java.io.BufferedInputStream
+import java.io.BufferedOutputStream
+import java.io.DataInputStream
+import java.io.DataOutputStream
 import java.io.EOFException
-import java.io.InputStream
-import java.io.OutputStream
 import java.net.InetSocketAddress
 import java.net.ServerSocket
 import java.net.Socket
+import java.net.SocketTimeoutException
+import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicBoolean
 
+/** نتیجه‌ی آماده‌سازی: هر دو طرف باید با همین ROM و همین تنظیم شروع کنند. */
+data class NetSessionInfo(
+    val rom: ByteArray,
+    val title: String,
+    val catalogId: String?,
+    val delayFrames: Int,
+)
+
 /**
- * Minimal LAN netplay, delay-based lockstep:
+ * نت‌پلی LAN برای دو گوشی — قفل‌گام با تأخیر ورودی.
  *
- *   - Both peers run the same ROM and the same deterministic core.
- *   - Every emulated frame each side sends its local 16-bit input bitfield.
- *   - Input is applied `delayFrames` frames later on both sides, which hides
- *     one-way latency (frame delay = ping / 16.6ms, clamped to [1..8]).
- *   - A desync is detected by hashing the save-state every 600 frames.
+ * چرا تأخیر؟ هر طرف ورودی فریم F را برای طرف مقابل می‌فرستد، اما فریم F
+ * را فقط وقتی شبیه‌سازی می‌کند که ورودی هر دو بازیکن برای فریم F-D رسیده
+ * باشد. D از روی RTT انتخاب می‌شود (پیش‌فرض ۳ فریم ≈ ۵۰ms). به این ترتیب
+ * هر دو دستگاه دقیقاً همان ترتیب ورودی را می‌بینند و از هم جدا نمی‌شوند.
  *
- * This mirrors the RetroArch netplay lockstep model (input exchange per
- * frame, no state transfer during normal play). Rollback is a future
- * improvement: keep a save-state ring and re-simulate on late input.
+ * میزبان فایل ROM و عنوان بازی را در آغاز برای مهمان می‌فرستد؛ مهمان
+ * لازم نیست همان ROM را از قبل داشته باشد. هیچ داده‌ای از این کلاس به
+ * اینترنت نمی‌رود؛ فقط یک سوکت TCP روی شبکه‌ی محلی.
  */
 class NetSync(
     private val isHost: Boolean,
     private val host: String? = null,
-    private val port: Int = 24879,
+    private val port: Int = DEFAULT_PORT,
 ) {
-    private var socket: Socket? = null
-    private var input: InputStream? = null
-    private var output: OutputStream? = null
-    private val running = AtomicBoolean(false)
+    companion object {
+        const val DEFAULT_PORT = 24879
+        private const val MAGIC = 0x53474E31 // "SGN1"
+        private const val VERSION = 1
+        private const val DEFAULT_DELAY = 3
+        private const val MAX_ROM = 64 * 1024 * 1024
 
-    /** Frames of latency both sides agreed on. */
-    @Volatile var delayFrames: Int = 2
+        /** اگر ورودی طرف مقابل این مدت نرسد، اتصال مرده تلقی می‌شود. */
+        private const val STALL_TIMEOUT_MS = 15_000L
+    }
+
+    @Volatile var delayFrames: Int = DEFAULT_DELAY
         private set
 
-    /** Latest local input sampled by the engine for frame F. */
-    @Volatile var localInput: Int = 0
+    @Volatile var connected: Boolean = false
+        private set
 
-    /** Remote input valid for frame F (after delay). */
-    @Volatile var remoteInput: Int = 0
+    @Volatile var lastError: String? = null
+        private set
 
-    fun connect(timeoutMs: Int = 5000): Boolean {
-        running.set(true)
+    @Volatile var remoteStalled: Boolean = false
+        private set
+
+    @Volatile var peerLabel: String = ""
+        private set
+
+    private var socket: Socket? = null
+    private var server: ServerSocket? = null
+    private var input: DataInputStream? = null
+    private var output: DataOutputStream? = null
+    private val sendLock = Any()
+    private val running = AtomicBoolean(false)
+    private val remoteInputs = ConcurrentHashMap<Int, Int>()
+    private val localHistory = IntArray(256)
+    private var reader: Thread? = null
+
+    @Volatile private var cancelled = false
+
+    /** میزبان منتظر می‌ماند؛ مهمان به IP وصل می‌شود. */
+    fun connect(timeoutMs: Int = 60_000): Boolean {
+        lastError = null
+        cancelled = false
         return try {
-            val s = if (isHost) {
-                val server = ServerSocket(port)
-                server.reuseAddress = true
-                val accepted = server.accept()   // blocks until guest joins
-                server.close()
-                accepted
-            } else {
-                val s = Socket()
-                s.tcpNoDelay = true
-                s.connect(InetSocketAddress(host, port), timeoutMs)
-                s
-            }
+            val s =
+                if (isHost) {
+                    val srv = ServerSocket()
+                    srv.reuseAddress = true
+                    srv.bind(InetSocketAddress(port))
+                    srv.soTimeout = 1_000
+                    server = srv
+                    val deadline = System.currentTimeMillis() + timeoutMs
+                    var accepted: Socket? = null
+                    while (accepted == null && !cancelled && System.currentTimeMillis() < deadline) {
+                        try {
+                            accepted = srv.accept()
+                        } catch (_: SocketTimeoutException) {
+                            // برای بررسی cancelled و مهلت، هر ثانیه برگرد
+                        }
+                    }
+                    srv.close()
+                    server = null
+                    accepted ?: throw IllegalStateException(
+                        if (cancelled) "لغو شد" else "مهلت انتظار مهمان تمام شد",
+                    )
+                } else {
+                    val s = Socket()
+                    s.tcpNoDelay = true
+                    s.connect(InetSocketAddress(host, port), timeoutMs.coerceAtMost(20_000))
+                    s
+                }
+
             s.tcpNoDelay = true
+            s.keepAlive = true
             socket = s
-            input = s.getInputStream()
-            output = s.getOutputStream()
+            peerLabel = s.inetAddress?.hostAddress ?: ""
+            input = DataInputStream(BufferedInputStream(s.getInputStream(), 64 * 1024))
+            output = DataOutputStream(BufferedOutputStream(s.getOutputStream(), 64 * 1024))
+            connected = true
             true
         } catch (e: Exception) {
-            running.set(false)
+            lastError = friendlyError(e)
+            closeQuietly()
             false
         }
     }
 
-    /** Exchange the handshake (ping measurement) and agree on delay frames. */
-    fun handshake(): Int {
-        val t0 = System.nanoTime()
-        writeInt(0x5E6A_0001)
-        val peer = readInt()             // guest pings host, host pings guest
-        val rttMs = (System.nanoTime() - t0) / 1_000_000.0
-        delayFrames = (rttMs / 16.6).toInt().coerceIn(1, 8)
-        writeInt(delayFrames)
-        readInt()                        // peer's chosen delay
-        return delayFrames
-    }
-
     /**
-     * Called once per emulated frame:
-     * sends local input for frame F and returns remote input for frame F+delay.
+     * تبادل هویت و ROM. میزبان [localRom] را می‌فرستد؛ مهمان آن را
+     * دریافت می‌کند. خروجی برای هر دو طرف یکسان است.
      */
-    fun tick(frame: Long, local: Int): Int {
-        if (socket == null) return 0
-        try {
-            writeShort(local)
-            remoteInput = readUnsignedShort()
-            return remoteInput
+    fun prepare(
+        localRom: ByteArray?,
+        title: String?,
+        catalogId: String?,
+    ): NetSessionInfo? {
+        val out = output ?: return fail("اتصال برقرار نشده است")
+        val inp = input ?: return fail("اتصال برقرار نشده است")
+        return try {
+            synchronized(sendLock) {
+                out.writeInt(MAGIC)
+                out.writeInt(VERSION)
+                out.writeBoolean(isHost)
+                out.flush()
+            }
+            val magic = inp.readInt()
+            val version = inp.readInt()
+            val peerHost = inp.readBoolean()
+            if (magic != MAGIC || version != VERSION) return fail("نسخه‌ی برنامه هماهنگ نیست")
+            if (peerHost == isHost) return fail("نقش دو دستگاه هماهنگ نیست")
+
+            if (isHost) {
+                val rom = localRom ?: return fail("ROM میزبان در دسترس نیست")
+                val safeTitle = title?.takeIf { it.isNotBlank() } ?: "بازی دو نفره"
+                val safeId = catalogId.orEmpty()
+                synchronized(sendLock) {
+                    out.writeInt(DEFAULT_DELAY)
+                    out.writeUTF(safeTitle.take(120))
+                    out.writeUTF(safeId.take(120))
+                    out.writeInt(rom.size)
+                    out.write(rom)
+                    out.flush()
+                }
+                val ack = inp.readInt()
+                if (ack != MAGIC) return fail("مهمان فایل بازی را دریافت نکرد")
+                delayFrames = DEFAULT_DELAY
+                NetSessionInfo(rom, safeTitle, safeId.takeIf { it.isNotBlank() }, delayFrames)
+            } else {
+                delayFrames = inp.readInt().coerceIn(1, 8)
+                val remoteTitle = inp.readUTF()
+                val remoteId = inp.readUTF()
+                val size = inp.readInt()
+                if (size <= 0 || size > MAX_ROM) return fail("حجم فایل بازی نامعتبر است")
+                val rom = ByteArray(size)
+                inp.readFully(rom)
+                synchronized(sendLock) {
+                    out.writeInt(MAGIC)
+                    out.flush()
+                }
+                NetSessionInfo(rom, remoteTitle, remoteId.takeIf { it.isNotBlank() }, delayFrames)
+            }
         } catch (e: Exception) {
-            disconnect()
-            return remoteInput
+            fail(friendlyError(e))
         }
     }
 
-    fun isConnected(): Boolean = socket != null && socket!!.isConnected && running.get()
+    /** پس از prepare صدا زده می‌شود؛ رشته‌ی خواندن ورودی مقصد را شروع می‌کند. */
+    fun start() {
+        if (running.getAndSet(true)) return
+        val inp = input ?: return
+        reader =
+            Thread({
+                try {
+                    while (running.get() && !cancelled) {
+                        val frame = inp.readInt()
+                        val bits = inp.readUnsignedShort()
+                        if (frame >= 0) {
+                            remoteInputs[frame] = bits
+                            if (frame and 0x3FF == 0) {
+                                val cutoff = frame - 2048
+                                remoteInputs.keys.toList().forEach { key ->
+                                    if (key < cutoff) remoteInputs.remove(key)
+                                }
+                            }
+                        }
+                    }
+                } catch (_: EOFException) {
+                    if (running.get()) lastError = "طرف مقابل اتصال را بست"
+                } catch (_: Exception) {
+                    if (running.get()) lastError = "اتصال شبکه قطع شد"
+                } finally {
+                    connected = false
+                    running.set(false)
+                }
+            }, "net-reader").apply {
+                isDaemon = true
+                start()
+            }
+    }
 
-    fun disconnect() {
+    /**
+     * یک فریم ورودی. باید فقط از رشته‌ی هسته صدا زده شود.
+     * خروجی: (ورودی بازیکن ۱، ورودی بازیکن ۲)
+     */
+    fun frameInputs(
+        frame: Long,
+        localBits: Int,
+    ): Pair<Int, Int> {
+        val f = (frame - 1L).toInt().coerceAtLeast(0)
+        localHistory[f and 0xFF] = localBits
+        sendFrame(f, localBits)
+
+        val delayed = f - delayFrames
+        if (delayed < 0) return 0 to 0
+
+        val remote = awaitRemote(delayed)
+        val localDelayed = localHistory[delayed and 0xFF]
+        return if (isHost) {
+            localDelayed to remote
+        } else {
+            remote to localDelayed
+        }
+    }
+
+    fun isConnected(): Boolean = connected && socket?.isConnected == true
+
+    fun cancel() {
+        cancelled = true
+        closeQuietly()
+    }
+
+    fun disconnect() = cancel()
+
+    // ----------------- internals -----------------------------------------
+
+    private fun sendFrame(
+        frame: Int,
+        bits: Int,
+    ) {
+        val out = output ?: return
+        try {
+            synchronized(sendLock) {
+                out.writeInt(frame)
+                out.writeShort(bits)
+                out.flush()
+            }
+        } catch (e: Exception) {
+            lastError = "ارسال ورودی ناموفق بود"
+            connected = false
+        }
+    }
+
+    /**
+     * تا رسیدن ورودی فریم موردنظر صبر می‌کند. اگر اتصال قطع شود یا
+     * ۱۵ ثانیه هیچ ورودی نرسد (طرف مقابل بسته/فریز شده)، صفر برمی‌گردد
+     * و اتصال بسته می‌شود تا بازی به‌جای قفل‌شدن بی‌پایان ادامه دهد.
+     */
+    private fun awaitRemote(frame: Int): Int {
+        val started = System.nanoTime()
+        while (true) {
+            remoteInputs.remove(frame)?.let { return it }
+            if (!connected || !running.get()) {
+                remoteStalled = true
+                return 0
+            }
+            val waitedMs = (System.nanoTime() - started) / 1_000_000L
+            if (waitedMs >= STALL_TIMEOUT_MS) {
+                lastError = "ارتباط با طرف مقابل قطع شد"
+                remoteStalled = true
+                closeQuietly()
+                return 0
+            }
+            try {
+                Thread.sleep(1)
+            } catch (_: InterruptedException) {
+                Thread.currentThread().interrupt()
+                remoteStalled = true
+                return 0
+            }
+        }
+    }
+
+    private fun closeQuietly() {
+        connected = false
         running.set(false)
-        try { socket?.close() } catch (_: Exception) {}
+        try {
+            server?.close()
+        } catch (_: Exception) {
+        }
+        try {
+            socket?.close()
+        } catch (_: Exception) {
+        }
+        server = null
         socket = null
+        input = null
+        output = null
     }
 
-    private fun writeShort(v: Int) {
-        val o = output ?: throw EOFException("not connected")
-        o.write((v shr 8) and 0xFF); o.write(v and 0xFF); o.flush()
+    private fun fail(message: String): NetSessionInfo? {
+        lastError = message
+        closeQuietly()
+        return null
     }
 
-    private fun readUnsignedShort(): Int {
-        val i = input ?: throw EOFException("not connected")
-        val hi = i.read(); val lo = i.read()
-        if (hi < 0 || lo < 0) throw EOFException("peer closed")
-        return (hi shl 8) or lo
-    }
-
-    private fun writeInt(v: Int) {
-        val o = output ?: throw EOFException("not connected")
-        o.write(v ushr 24); o.write(v ushr 16); o.write(v ushr 8); o.write(v); o.flush()
-    }
-
-    private fun readInt(): Int {
-        val i = input ?: throw EOFException("not connected")
-        val a = i.read(); val b = i.read(); val c = i.read(); val d = i.read()
-        if (a < 0 || b < 0 || c < 0 || d < 0) throw EOFException("peer closed")
-        return (a shl 24) or (b shl 16) or (c shl 8) or d
-    }
+    private fun friendlyError(e: Exception): String =
+        when (e) {
+            is java.net.ConnectException -> "اتصال به میزبان برقرار نشد — IP و وای‌فای را بررسی کن"
+            is java.net.SocketTimeoutException -> "مهلت اتصال تمام شد"
+            is java.net.UnknownHostException -> "آدرس میزبان پیدا نشد"
+            else -> e.message ?: "خطای شبکه"
+        }
 }

@@ -1,0 +1,21 @@
+cheats = 5 
+
+cheat0_desc = "سلامتی / جان بی‌نهایت"
+cheat0_code = "FFFD62:06"
+cheat0_enable = false
+
+cheat1_desc = "شروع بازی با ۹۹ جان"
+cheat1_code = "FFFD61:0064"
+cheat1_enable = false
+
+cheat2_desc = "زمان بی‌نهایت"
+cheat2_code = "FFFD71:0059"
+cheat2_enable = false
+
+cheat3_desc = "بدون سلامتی شدن غول‌ها / بوس‌ها (سلامتی صفر)"
+cheat3_code = "FFFDAF:00"
+cheat3_enable = false
+
+cheat4_desc = "تغییر دهنده متن مرحله"
+cheat4_code = "FFFD3B:XX"
+cheat4_enable = false

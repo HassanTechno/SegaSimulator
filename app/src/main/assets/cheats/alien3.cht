@@ -1,0 +1,29 @@
+cheats = 7
+
+cheat0_desc = "دست‌نخورده / ضربه‌ناپذیر (Untouchable)"
+cheat0_code = "RYVA-C6V0"
+cheat0_enable = false
+
+cheat1_desc = "جان بی‌نهایت"
+cheat1_code = "ATEA-AA8R"
+cheat1_enable = false
+
+cheat2_desc = "سلامتی / انرژی بی‌نهایت"
+cheat2_code = "AL8T-CA3A+AMDA-CA8J+AXET-CA4G"
+cheat2_enable = false
+
+cheat3_desc = "مهمات بی‌نهایت برای تمام اسلحه‏‌ها"
+cheat3_code = "AJNT-EA3J+AJMT-EA66+AJKA-EA2C+AJKT-EA8Y"
+cheat3_enable = false
+
+cheat4_desc = "رد کردن مرحله در حالت توقف (Pause) با زدن دکمه‌های C سپس A سپس B و Start"
+cheat4_code = "BJLT-CA7J"
+cheat4_enable = false
+
+cheat5_desc = "پرش ماه (پرش بسیار بلند و معلق)"
+cheat5_code = "EDXT-DA8R+C5XT-CN8Y+ADXT-CA84+SXXT-C0SN+9XXT-D99R+ADXT-CAHT+CXXT-CAHW+BMXT-CA8C"
+cheat5_enable = false
+
+cheat6_desc = "غیرفعال کردن سقوط هنگام پرش بیش از حد بلند"
+cheat6_code = "BMXT-CA8C"
+cheat6_enable = false

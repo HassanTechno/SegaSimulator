@@ -58,12 +58,10 @@ class EmulatorEngine(
     private val coreLock = Any()
     private var coreThread: Thread? = null
     private var frameCounter = 0L
-    private var lastHash = 0L
     private val frame = ShortArray(720 * 576)
     private val audioBuf = ShortArray(2048 * 2)
 
     companion object {
-        const val DESYNC_CHECK_INTERVAL = 600L
     }
 
     /** Loads a ROM. `dir` is used by the core as system/save directory. */
@@ -117,20 +115,24 @@ class EmulatorEngine(
             frameCounter++
 
             // --- مسیریابی ورودی بر اساس حالت بازی ------------------------------
-            when (mode) {
-                PlayerMode.Single -> {
-                    var pad0 = padBits[0]
-                    net?.tick(frameCounter, pad0)?.let { remote ->
-                        if (remote != 0) pad0 = pad0 or remote
+            if (net != null) {
+                // میزبان بازیکن ۱ و مهمان بازیکن ۲ است؛ هر دو دستگاه
+                // همان جفت ورودی تأخیرخورده را به هسته می‌دهند.
+                val (p1, p2) = net.frameInputs(frameCounter, padBits[0])
+                EmulatorCore.nativeSetInput(0, p1)
+                EmulatorCore.nativeSetInput(1, p2)
+            } else {
+                when (mode) {
+                    PlayerMode.Single -> {
+                        EmulatorCore.nativeSetInput(0, padBits[0])
+                        EmulatorCore.nativeSetInput(1, 0)
                     }
-                    EmulatorCore.nativeSetInput(0, pad0)
-                    EmulatorCore.nativeSetInput(1, 0)
-                }
 
-                PlayerMode.HotSeat -> {
-                    // هر دو پد فعال‌اند؛ UI تعیین می‌کند کدام لمس کدام بازیکن است
-                    EmulatorCore.nativeSetInput(0, padBits[0])
-                    EmulatorCore.nativeSetInput(1, padBits[1])
+                    PlayerMode.HotSeat -> {
+                        // هر دو پد فعال‌اند؛ UI تعیین می‌کند کدام لمس کدام بازیکن است
+                        EmulatorCore.nativeSetInput(0, padBits[0])
+                        EmulatorCore.nativeSetInput(1, padBits[1])
+                    }
                 }
             }
 
@@ -148,18 +150,9 @@ class EmulatorEngine(
                 frames = n
             }
 
-            // --- تشخیص دیسنک (فقط نت‌پلی) ----------------------------------------
-            if (net != null && frameCounter % DESYNC_CHECK_INTERVAL == 0L) {
-                val size = EmulatorCore.nativeSerializeSize()
-                if (size > 0) {
-                    val state = ByteArray(size)
-                    if (EmulatorCore.nativeSaveState(state)) {
-                        var hash = 1125899906842597L
-                        for (i in state.indices step 97) hash = hash * 31 + state[i]
-                        if (lastHash != 0L && hash != lastHash) desyncAt = frameCounter
-                        lastHash = hash
-                    }
-                }
+            // --- تشخیص قطع/توقف نت‌پلی ------------------------------------------
+            if (net != null && net.remoteStalled) {
+                desyncAt = frameCounter
             }
         }
 
@@ -190,7 +183,6 @@ class EmulatorEngine(
             val ok = EmulatorCore.nativeLoadState(state)
             if (ok) {
                 frameCounter = 0
-                lastHash = 0
             }
             ok
         }
@@ -217,7 +209,19 @@ class EmulatorEngine(
         synchronized(coreLock) {
             EmulatorCore.nativeReset()
             frameCounter = 0
-            lastHash = 0
+        }
+    }
+
+    /** فقط کدهای معتبر و فعال را به هسته می‌دهد؛ لیست قبلی پاک می‌شود. */
+    fun applyCheats(codes: List<String>) {
+        synchronized(coreLock) {
+            EmulatorCore.nativeApplyCheats(codes.toTypedArray())
+        }
+    }
+
+    fun clearCheats() {
+        synchronized(coreLock) {
+            EmulatorCore.nativeCheatReset()
         }
     }
 }

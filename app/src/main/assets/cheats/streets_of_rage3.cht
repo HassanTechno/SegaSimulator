@@ -1,0 +1,81 @@
+cheats = 20 
+
+cheat0_desc = "حمله ویژه نامحدود"
+cheat0_code = "FFF616:0080"
+cheat0_enable = false
+
+cheat1_desc = "جان نامحدود"
+cheat1_code = "FFDF8A:0009"
+cheat1_enable = false
+
+cheat2_desc = "ادامه دادن (Continue) نامحدود"
+cheat2_code = "FFDFA0:000A"
+cheat2_enable = false
+
+cheat3_desc = "افزایش سریع امتیاز"
+cheat3_code = "FFDF82:FFFF"
+cheat3_enable = false
+
+cheat4_desc = "بازی در نقش اش (Ash)"
+cheat4_code = "FFDF0C:0000"
+cheat4_enable = false
+
+cheat5_desc = "بازی در نقش شیوا (Shiva)"
+cheat5_code = "FFDF0C:0002"
+cheat5_enable = false
+
+cheat6_desc = "بازی در نقش زان (Zan)"
+cheat6_code = "FFDF0C:0004"
+cheat6_enable = false
+
+cheat7_desc = "بازی در نقش اکسل (Axel)"
+cheat7_code = "FFDF0C:0006"
+cheat7_enable = false
+
+cheat8_desc = "بازی در نقش بلیز (Blaze)"
+cheat8_code = "FFDF0C:0008"
+cheat8_enable = false
+
+cheat9_desc = "بازی در نقش اسکیت (Skate)"
+cheat9_code = "FFDF0C:000A"
+cheat9_enable = false
+
+cheat10_desc = "بازی در نقش رو (Roo)"
+cheat10_code = "FFDF0C:000C"
+cheat10_enable = false
+
+cheat11_desc = "اکسل سوپر"
+cheat11_code = "FFFF20:FFFF"
+cheat11_enable = false
+
+cheat12_desc = "اسکیت سوپر"
+cheat12_code = "FFFF1E:FFFF"
+cheat12_enable = false
+
+cheat13_desc = "زان سوپر"
+cheat13_code = "FFFF1C:FFFF"
+cheat13_enable = false
+
+cheat14_desc = "زمان نامحدود در راند ۶"
+cheat14_code = "FF88E2:60"
+cheat14_enable = false
+
+cheat15_desc = "زمان نامحدود برای ربات وای (Robot Y)"
+cheat15_code = "FF8850:59"
+cheat15_enable = false
+
+cheat16_desc = "دشمنان نمی‌توانند به بازیکن ۱ آسیب بزنند"
+cheat16_code = "FFDF5D:06"
+cheat16_enable = false
+
+cheat17_desc = "دشمنان نمی‌توانند به بازیکن ۲ آسیب بزنند"
+cheat17_code = "FFE05D:06"
+cheat17_enable = false
+
+cheat18_desc = "سلامتی نامحدود"
+cheat18_code = "FFDF6C:34"
+cheat18_enable = false
+
+cheat19_desc = "شروع با ۹۹ جان"
+cheat19_code = "FFFF0B:63"
+cheat19_enable = false

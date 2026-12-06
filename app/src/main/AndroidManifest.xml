@@ -11,7 +11,7 @@
         android:label="@string/app_name"
         android:theme="@style/Theme.SegaLak">
 
-        <!-- اسپلش ویدیویی: پخش ویدیوی ورودی و سپس انتقال به برنامه -->
+        <!-- اسپلش تصویری: تصویر ثابت + صدای کوتاه، سپس انتقال به برنامه -->
         <activity
             android:name=".ui.SplashActivity"
             android:exported="true"

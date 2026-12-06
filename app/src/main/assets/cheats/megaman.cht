@@ -1,0 +1,625 @@
+cheats = 156
+
+cheat0_desc = "غیرفعال کردن قفل منطقه‌ای (نسخه اروپایی)"
+cheat0_code = "B32A-CA50"
+cheat0_enable = false
+
+cheat1_desc = "غیرفعال کردن قفل منطقه‌ای (نسخه ژاپنی)"
+cheat1_code = "V2AT-BMEJ+EAAT-BL1T+REBT-A6XL"
+cheat1_enable = false
+
+cheat2_desc = "دسترسی همیشگی به بخش Wily Tower"
+cheat2_code = "ATNA-CAFG"
+cheat2_enable = false
+
+cheat3_desc = "نسوز شدن در برابر دشمنان"
+cheat3_code = "J4CT-AA3E"
+cheat3_enable = false
+
+cheat4_desc = "نسوز شدن در برابر تیغ‌ها (Spikes)"
+cheat4_code = "H51T-EA50"
+cheat4_enable = false
+
+cheat5_desc = "کد فعال‌سازی (Enable Code)"
+cheat5_code = "REBT-A6XL"
+cheat5_enable = false
+
+cheat6_desc = "کد اصلی (Master Code)"
+cheat6_code = "AJBT-AA5J"
+cheat6_enable = false
+
+cheat7_desc = "تغییر دهنده تعداد دشمنان"
+cheat7_code = ""
+cheat7_enable = false
+
+cheat8_desc = "آیتم جان اضافه ارزش ۵ جان دارد"
+cheat8_code = "SEEA-DYWG"
+cheat8_enable = false
+
+cheat9_desc = "۹ جان در Mega Man 3"
+cheat9_code = "BHJT-AAEJ"
+cheat9_enable = false
+
+cheat10_desc = "۵۰ جان در Mega Man 3"
+cheat10_code = "GMJT-AAEJ"
+cheat10_enable = false
+
+cheat11_desc = "آیتم Rush Jet"
+cheat11_code = "FFCBB6:0001+FFCBB4:001C"
+cheat11_enable = false
+
+cheat12_desc = "آیتم Rush Marine"
+cheat12_code = "FFCBB2:0001+FFCBB0:001C"
+cheat12_enable = false
+
+cheat13_desc = "سلاح Shadow Man"
+cheat13_code = "FFCBAA:0001+FFCBA8:001C"
+cheat13_enable = false
+
+cheat14_desc = "سلاح Spark Man"
+cheat14_code = "FFCBA6:0001+FFCBA4:001C"
+cheat14_enable = false
+
+cheat15_desc = "سلاح Snake Man"
+cheat15_code = "FFCBA2:0001+FFCBA0:001C"
+cheat15_enable = false
+
+cheat16_desc = "آیتم Item 3"
+cheat16_code = "FFCB88:001C"
+cheat16_enable = false
+
+cheat17_desc = "سلاح Needle Man"
+cheat17_code = "FFCB8E:0001+FFCB8C:001C"
+cheat17_enable = false
+
+cheat18_desc = "سلاح Magnet Man"
+cheat18_code = "FFCB90:001C+FFCB92:0001"
+cheat18_enable = false
+
+cheat19_desc = "آیتم Rush Coil"
+cheat19_code = "FFCBAE:0001+FFCBAC:001C"
+cheat19_enable = false
+
+cheat20_desc = "سلاح Gemini Man"
+cheat20_code = "FFCB98:0001+FFCB96:001C"
+cheat20_enable = false
+
+cheat21_desc = "سلاح Hard Man"
+cheat21_code = "FFCB9A:0001+FFCB98:001C"
+cheat21_enable = false
+
+cheat22_desc = "سلاح Top Man"
+cheat22_code = "FFCB9E:0001+FFCB9C:001C"
+cheat22_enable = false
+
+cheat23_desc = "آیتم Item 2"
+cheat23_code = "FFCB86:0001+FFCB84:001C"
+cheat23_enable = false
+
+cheat24_desc = "آیتم Item 1"
+cheat24_code = "FFCB82:0001+FFCB80:001C"
+cheat24_enable = false
+
+cheat25_desc = "سلاح CrashMan"
+cheat25_code = "FFCB7E:0001+FFCB7C:001C"
+cheat25_enable = false
+
+cheat26_desc = "سلاح MetalMan"
+cheat26_code = "FFCB7A:0001+FFCB78:001C"
+cheat26_enable = false
+
+cheat27_desc = "سلاح FlashMan"
+cheat27_code = "FFCB76:0001+FFCB74:001C"
+cheat27_enable = false
+
+cheat28_desc = "تانک‌های انرژی (E-Tank) بی‌نهایت"
+cheat28_code = "FFCB70:0001"
+cheat28_enable = false
+
+cheat29_desc = "سلاح QuickMan"
+cheat29_code = "FFCB6E:0001+FFCB6C:001C"
+cheat29_enable = false
+
+cheat30_desc = "سلاح BubbleMan"
+cheat30_code = "FFCB6A:0001+FFCB68:001C"
+cheat30_enable = false
+
+cheat31_desc = "سلاح WoodMan"
+cheat31_code = "FFCB66:0001+FFCB64:001C"
+cheat31_enable = false
+
+cheat32_desc = "سلاح AirMan"
+cheat32_code = "FFCB62:0001+FFCB60:001C"
+cheat32_enable = false
+
+cheat33_desc = "سلاح HeatMan"
+cheat33_code = "FFCB5E:0001+FFCB5C:001C"
+cheat33_enable = false
+
+cheat34_desc = "پرش (کد RAM)"
+cheat34_code = "FFA3F4:0010"
+cheat34_enable = false
+
+cheat35_desc = "دست‌نخورده شدن در برابر دشمنان، تیرها و تیغ‌ها"
+cheat35_code = "FFA436:0062"
+cheat35_enable = false
+
+cheat36_desc = "تعداد جان‌ها (کد RAM)"
+cheat36_code = "FFCB38:0003"
+cheat36_enable = false
+
+cheat37_desc = "انرژی / سلامتی (کد RAM)"
+cheat37_code = "FFAD96:001C+FFA3FE:001C"
+cheat37_enable = false
+
+cheat38_desc = "سلاح FireMan | شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat38_code = "FFCB56:0001+FFCB54:0001"
+cheat38_enable = false
+
+cheat39_desc = "سلاح IceMan | شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat39_code = "FFCB4E:0001+FFCB4C:001C"
+cheat39_enable = false
+
+cheat40_desc = "پرش بلند"
+cheat40_code = "FXXT-EAAG"
+cheat40_enable = false
+
+cheat41_desc = "پرش بسیار بلند"
+cheat41_code = "DDXT-EAAG"
+cheat41_enable = false
+
+cheat42_desc = "جان بی‌نهایت"
+cheat42_code = "AX1A-EA7T"
+cheat42_enable = false
+
+cheat43_desc = "استفاده بی‌نهایت از سلاح‌ها، Rush و آیتم‌ها"
+cheat43_code = "RHJT-E6Z6"
+cheat43_enable = false
+
+cheat44_desc = "کد تکل / سر خوردن (Slide)"
+cheat44_code = "FFCA76:0002"
+cheat44_enable = false
+
+cheat45_desc = "پرش میان آسمان (Double Jump)"
+cheat45_code = "RHTA-E6Z8"
+cheat45_enable = false
+
+cheat46_desc = "ضربه زدن به دشمنان از هر جای صفحه (Hit Anywhere)"
+cheat46_code = "D44A-AA8N+AC4T-AA2J+AW5A-AA3A"
+cheat46_enable = false
+
+cheat47_desc = "حذف اکثر دشمنان از صفحه"
+cheat47_code = "AEPT-AAH8"
+cheat47_enable = false
+
+cheat48_desc = "جان بی‌نهایت (کد RAM)"
+cheat48_code = "FFCB38:0009"
+cheat48_enable = false
+
+cheat49_desc = "انرژی / سلامتی بی‌نهایت (کد RAM)"
+cheat49_code = "FFA3FE:1C00"
+cheat49_enable = false
+
+cheat50_desc = "انرژی / سلامتی بی‌نهایت (نسخه بهبودیافته)"
+cheat50_code = "FFA3FE:001C+FFAD96:1C00"
+cheat50_enable = false
+
+cheat51_desc = "نسوز شدن (عبور از داخل همه چیز)"
+cheat51_code = "FFA436:0500"
+cheat51_enable = false
+
+cheat52_desc = "ترکیب این کد با کد سلاح بی‌نهایت جهت جلوگیری از هنگ کردن بازی هنگام برداشتن کپسول شارژ سلاح"
+cheat52_code = "FFAD98:1C00"
+cheat52_enable = false
+
+cheat53_desc = "پرش بلند (کد RAM)"
+cheat53_code = "FFA3F4:0020"
+cheat53_enable = false
+
+cheat54_desc = "پرش فوق‌العاده بلند (کد RAM)"
+cheat54_code = "FFA3F4:0016"
+cheat54_enable = false
+
+cheat55_desc = "سلاح BombMan - شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat55_code = "FFCB42:0001+FFCB40:001C"
+cheat55_enable = false
+
+cheat56_desc = "سلاح ElecMan - شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat56_code = "FFCB46:0001+FFCB44:001C"
+cheat56_enable = false
+
+cheat57_desc = "سلاح GutsMan - شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat57_code = "FFCB4A:0001+FFCB48:001C"
+cheat57_enable = false
+
+cheat58_desc = "سلاح IceMan - شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat58_code = "FFCB4E:0001+FFCB4C:001C+FFCB52:0001+FFCB50:001C"
+cheat58_enable = false
+
+cheat59_desc = "سلاح FireMan - شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat59_code = "FFCB56:0001+FFCC54:001C"
+cheat59_enable = false
+
+cheat60_desc = "سلاح M Gun - شروع با جان بی‌نهایت (در هر ۳ بازی)"
+cheat60_code = "FFCB5A:0001+FFCB58:001C"
+cheat60_enable = false
+
+cheat61_desc = "سلاح HeatMan (کد RAM)"
+cheat61_code = "FFCB5E:0001+FFCB5C:001C"
+cheat61_enable = false
+
+cheat62_desc = "سلاح AirMan (کد RAM)"
+cheat62_code = "FFCB62:0001+FFCB60:001C"
+cheat62_enable = false
+
+cheat63_desc = "سلاح WoodMan (کد RAM)"
+cheat63_code = "FFCB66:0001+FFCB64:001C"
+cheat63_enable = false
+
+cheat64_desc = "سلاح BubbleMan (کد RAM)"
+cheat64_code = "FFCB6A:0001+FFCB68:001C"
+cheat64_enable = false
+
+cheat65_desc = "سلاح QuickMan (کد RAM)"
+cheat65_code = "FFCB6E:0001+FFCB6C:001C"
+cheat65_enable = false
+
+cheat66_desc = "سلاح FlashMan (کد RAM)"
+cheat66_code = "FFCB76:0001+FFCB74:001C"
+cheat66_enable = false
+
+cheat67_desc = "سلاح MetalMan (کد RAM)"
+cheat67_code = "FFCB7A:0001+FFCB78:001C"
+cheat67_enable = false
+
+cheat68_desc = "سلاح CrashMan (کد RAM)"
+cheat68_code = "FFCB78:0001+FFCB7C:001C"
+cheat68_enable = false
+
+cheat69_desc = "آیتم Item 1 (کد RAM)"
+cheat69_code = "FFCB82:0001+FFCB80:001C"
+cheat69_enable = false
+
+cheat70_desc = "آیتم Item 2 (کد RAM)"
+cheat70_code = "FFCB86:0001+FFCB84:001C"
+cheat70_enable = false
+
+cheat71_desc = "آیتم Item 3 (کد RAM)"
+cheat71_code = "FFCB88:001C"
+cheat71_enable = false
+
+cheat72_desc = "سلاح Needle Man (کد RAM)"
+cheat72_code = "FFCB8E:0001+FFCB8C:001C"
+cheat72_enable = false
+
+cheat73_desc = "سلاح Magnet Man (کد RAM)"
+cheat73_code = "FFCB90:001C+FFCB92:0001"
+cheat73_enable = false
+
+cheat74_desc = "آیتم Rush Coil (کد RAM)"
+cheat74_code = "FFCBAE:0001+FFCBAC:001C"
+cheat74_enable = false
+
+cheat75_desc = "سلاح Gemini Man (کد RAM)"
+cheat75_code = "FFCB98:0001+FFCB96:001C"
+cheat75_enable = false
+
+cheat76_desc = "سلاح Hard Man (کد RAM)"
+cheat76_code = "FFCB9A:0001+FFCB98:001C"
+cheat76_enable = false
+
+cheat77_desc = "سلاح Top Man (کد RAM)"
+cheat77_code = "FFCB9E:0001+FFCB9C:001C"
+cheat77_enable = false
+
+cheat78_desc = "سلاح Snake Man (کد RAM)"
+cheat78_code = "FFCBA2:0001+FFCBA0:001C"
+cheat78_enable = false
+
+cheat79_desc = "سلاح Spark Man (کد RAM)"
+cheat79_code = "FFCBA6:0001+FFCBA4:001C"
+cheat79_enable = false
+
+cheat80_desc = "سلاح Shadow Man (کد RAM)"
+cheat80_code = "FFCBAA:0001+FFCBA8:001C"
+cheat80_enable = false
+
+cheat81_desc = "آیتم Rush Marine (کد RAM)"
+cheat81_code = "FFCBB2:0001+FFCBB:0001C"
+cheat81_enable = false
+
+cheat82_desc = "آیتم Rush Jet (کد RAM)"
+cheat82_code = "FFCBB6:0001+FFCBB4:001C"
+cheat82_enable = false
+
+cheat83_desc = "اسلات ۱"
+cheat83_code = "FFCBBE:0000"
+cheat83_enable = false
+
+cheat84_desc = "اسلات ۲"
+cheat84_code = "FFCBC0:0000"
+cheat84_enable = false
+
+cheat85_desc = "اسلات ۳"
+cheat85_code = "FFCBC2:0000"
+cheat85_enable = false
+
+cheat86_desc = "اسلات ۴"
+cheat86_code = "FFCBC4:0000"
+cheat86_enable = false
+
+cheat87_desc = "اسلات ۵"
+cheat87_code = "FFCBC6:0000"
+cheat87_enable = false
+
+cheat88_desc = "اسلات ۶"
+cheat88_code = "FFCBC8:0000"
+cheat88_enable = false
+
+cheat89_desc = "اسلات ۷"
+cheat89_code = "FFCBCA:0000"
+cheat89_enable = false
+
+cheat90_desc = "اسلات ۸"
+cheat90_code = "FFCBCC:0000"
+cheat90_enable = false
+
+cheat91_desc = "اسلات ۱ (تغییر دهنده حالت)"
+cheat91_code = "FFCBCE:0100"
+cheat91_enable = false
+
+cheat92_desc = "اسلات ۲ (تغییر دهنده حالت)"
+cheat92_code = "FFCBD2:0000"
+cheat92_enable = false
+
+cheat93_desc = "اسلات ۳ (تغییر دهنده حالت)"
+cheat93_code = "FFCBD0:0000"
+cheat93_enable = false
+
+cheat94_desc = "شروع با ۴ تانک انرژی (E-Tank) در Megaman 2"
+cheat94_code = "FFCC4E:0004"
+cheat94_enable = false
+
+cheat95_desc = "شروع با ۳ تانک انرژی (E-Tank) در Megaman 3"
+cheat95_code = "FFCC50:0002"
+cheat95_enable = false
+
+cheat96_desc = "شکست دادن غول‌ها (Bosses) با یک ضربه (در هر ۳ بازی)"
+cheat96_code = "FFB81E:0100"
+cheat96_enable = false
+
+cheat97_desc = "شروع با تمام سلاح‌ها در Megaman 2 همراه با امکان انتخاب Dr. Wily"
+cheat97_code = "FFCC4A:00FF"
+cheat97_enable = false
+
+cheat98_desc = "شروع با شکست دادن تمام غول‌ها در Megaman 2"
+cheat98_code = "FFCC52:00FF"
+cheat98_enable = false
+
+cheat99_desc = "شکست داده شدن ۸ غول اول در Megaman 3"
+cheat99_code = "FFCC4C:00FF"
+cheat99_enable = false
+
+cheat100_desc = "شکست داده شدن ۸ غول اول در Megaman 3 (روش دوم)"
+cheat100_code = "FFCC54:00FF"
+cheat100_enable = false
+
+cheat101_desc = "در دسترس بودن بخش Wily's Tower از ابتدا"
+cheat101_code = "FFCC4C:00FF"
+cheat101_enable = false
+
+cheat102_desc = "شروع با تمام سلاح‌ها در Megaman 1 همراه با امکان انتخاب Dr. Wily"
+cheat102_code = "FFCC4A:00FF"
+cheat102_enable = false
+
+cheat103_desc = "شکست داده شدن تمام غول‌ها در Megaman 1"
+cheat103_code = "FFCC52:00FF"
+cheat103_enable = false
+
+cheat104_desc = "کشتن دشمنان و غول‌ها با یک ضربه"
+cheat104_code = "RG5A-A6TG"
+cheat104_enable = false
+
+cheat105_desc = "از بین رفتن خودکار اکثر دشمنان و غول‌ها به محض ظاهر شدن در صفحه"
+cheat105_code = "AW5T-AA3C"
+cheat105_enable = false
+
+cheat106_desc = "فعال کردن قابلیت تکل / سر خوردن (Slide) در Megaman 1 و Megaman 2"
+cheat106_code = "AMSA-EA4N"
+cheat106_enable = false
+
+cheat107_desc = "طی کردن ۲ برابر مسافت بیشتر هنگام تکل / سر خوردن"
+cheat107_code = "FXSA-EAFR"
+cheat107_enable = false
+
+cheat108_desc = "ادامه یافتن سر خوردن تا زمان برخورد به مانع یا لبه"
+cheat108_code = "AMRT-EA7J"
+cheat108_enable = false
+
+cheat109_desc = "فشردن کلید بالا برای پرواز کردن"
+cheat109_code = "RHTT-E6X0"
+cheat109_enable = false
+
+cheat110_desc = "دور زدن قفل منطقه‌ای (Bypass Regional Lockout)"
+cheat110_code = "EAAT-BL1T"
+cheat110_enable = false
+
+cheat111_desc = "دور زدن قفل منطقه‌ای (روش دوم)"
+cheat111_code = "EAAT-AY1T"
+cheat111_enable = false
+
+cheat112_desc = "افزایش ۳۳ درصدی سرعت تیرهای مگامن"
+cheat112_code = "ADHT-EJGW+ADHT-F384"
+cheat112_enable = false
+
+cheat113_desc = "افزایش ۶۷ درصدی سرعت تیرهای مگامن"
+cheat113_code = "ADHT-ELGW+ADHT-F184"
+cheat113_enable = false
+
+cheat114_desc = "امکان شلیک ۵ تیر هم‌زمان در صفحه (به جای ۳ تیر)"
+cheat114_code = "ACYT-NLH2"
+cheat114_enable = false
+
+cheat115_desc = "تغییر چیدمان پیش‌فرض دسته به حالت میکرو/NES (A = شلیک، B = پرش)"
+cheat115_code = "ADLT-AATA+ADLT-BAAJ+ADLT-AAJT"
+cheat115_enable = false
+
+cheat116_desc = "بدون تاخیر هنگام شروع به حرکت از حالت ایستاده"
+cheat116_code = "AMNA-EA9J"
+cheat116_enable = false
+
+cheat117_desc = "دریافت سلاح Metal Blade"
+cheat117_code = ""
+cheat117_enable = false
+
+cheat118_desc = "توقف بازی (Pause) برای اضافه کردن یک تانک انرژی (E-Tank) به کوله‌پشتی"
+cheat118_code = "AM0A-AA4N+HH0A-BEWT"
+cheat118_enable = false
+
+cheat119_desc = "داشتن همیشگی ۹ تانک انرژی (فقط در Megaman 3)"
+cheat119_code = "RH0A-A6WN+9X0A-BGCR+BH0A-AACT"
+cheat119_enable = false
+
+cheat120_desc = "داشتن همیشگی تمام سلاح‌ها و آیتم‌های Rush (فقط در Megaman 3)"
+cheat120_code = "A51T-AA50+RH2T-A6ZN"
+cheat120_enable = false
+
+cheat121_desc = "داشتن همیشگی تمام سلاح‌ها و آیتم‌ها (فقط در Megaman 2)"
+cheat121_code = "A5YA-AA6T+B5YT-AA62"
+cheat121_enable = false
+
+cheat122_desc = "داشتن همیشگی تمام سلاح‌ها (فقط در Megaman 1)"
+cheat122_code = "RHVT-A6TY+RHWA-A6VR"
+cheat122_enable = false
+
+cheat123_desc = "پر شدن کامل سلامتی با دریافت آیتم‌های سلامتی کوچک"
+cheat123_code = "WJDT-CCDW"
+cheat123_enable = false
+
+cheat124_desc = "پر شدن کامل سلامتی با دریافت آیتم‌های سلامتی بزرگ"
+cheat124_code = "WJDT-CCDY"
+cheat124_enable = false
+
+cheat125_desc = "بازیابی ۳ برابری سلامتی با دریافت آیتم‌های سلامتی کوچک"
+cheat125_code = "FEDT-D2ZG"
+cheat125_enable = false
+
+cheat126_desc = "بازیابی ۳ برابری مهمات سلاح با دریافت آیتم‌های مهمات کوچک"
+cheat126_code = "GNDT-D206"
+cheat126_enable = false
+
+cheat127_desc = "پر شدن کامل مهمات سلاح با دریافت کپسول‌های مهمات بزرگ"
+cheat127_code = "DTEA-CAA2"
+cheat127_enable = false
+
+cheat128_desc = "دریافت یک جان اضافه با برداشتن آیتم‌های سلامتی کوچک"
+cheat128_code = "2TDT-CADW"
+cheat128_enable = false
+
+cheat129_desc = "دریافت یک تانک انرژی (E-Tank) با برداشتن آیتم‌های سلامتی کوچک"
+cheat129_code = "8TDT-CADW"
+cheat129_enable = false
+
+cheat130_desc = "پایان فوری مرحله و دریافت سلاح آن مرحله با برداشتن آیتم سلامتی کوچک"
+cheat130_code = "L2DT-CCDW"
+cheat130_enable = false
+
+cheat131_desc = "دریافت سلاح Magnet Beam (M) در Megaman 1 با برداشتن آیتم سلامتی کوچک"
+cheat131_code = "RADT-CCDW"
+cheat131_enable = false
+
+cheat132_desc = "دو برابر شدن دوام و ماندگاری سلاح Magnet Beam"
+cheat132_code = "PAJA-GCHL"
+cheat132_enable = false
+
+cheat133_desc = "عبور از داخل دیوارها"
+cheat133_code = "RG1T-E6Y4+RG1A-E61A"
+cheat133_enable = false
+
+cheat134_desc = "پرش و عبور از سقف‌ها"
+cheat134_code = "9G0A-FHV6"
+cheat134_enable = false
+
+cheat135_desc = "حالت پرواز اشکال‌زدایی (Debug Fly Mode)"
+cheat135_code = "RHVA-E6YJ+RHVT-E61T"
+cheat135_enable = false
+
+cheat136_desc = "تغییر دهنده رهاسازی همیشگی آیتم از دشمنان"
+cheat136_code = "96GT-DJ4J+ATGT-CA4C"
+cheat136_enable = false
+
+cheat137_desc = "تغییر دهنده رهاسازی همیشگی آیتم (روش دوم)"
+cheat137_code = "AAGT-DJ4J+ATGT-CA4C"
+cheat137_enable = false
+
+cheat138_desc = "تغییر دهنده رهاسازی همیشگی آیتم (روش سوم)"
+cheat138_code = "AAGT-DJ4J+ATGT-CA4C"
+cheat138_enable = false
+
+cheat139_desc = "۱.۵ برابر زمان چشمک‌زدن (بی‌آسیبی) بیشتر پس از ضربه خوردن"
+cheat139_code = "W5ZT-EAG0+SDYT-EABC"
+cheat139_enable = false
+
+cheat140_desc = "۲ برابر زمان چشمک‌زدن (بی‌آسیبی) بیشتر پس از ضربه خوردن"
+cheat140_code = "0XZT-EAG0+W5YT-EABC"
+cheat140_enable = false
+
+cheat141_desc = "۳ برابر زمان چشمک‌زدن (بی‌آسیبی) بیشتر پس از ضربه خوردن"
+cheat141_code = "99ZT-EAG0+6HYT-EABC"
+cheat141_enable = false
+
+cheat142_desc = "دریافت آسیب کمتر"
+cheat142_code = "FRCT-BLVY"
+cheat142_enable = false
+
+cheat143_desc = "دریافت آسیب بسیار کمتر"
+cheat143_code = "FRCT-BGVY"
+cheat143_enable = false
+
+cheat144_desc = "بازیابی ۲ برابری سلامتی با دریافت گلوله‌های انرژی کوچک"
+cheat144_code = "FEDT-DTZG"
+cheat144_enable = false
+
+cheat145_desc = "بازیابی ۳ برابری سلامتی با دریافت گلوله‌های انرژی کوچک"
+cheat145_code = "FEDT-D2ZG"
+cheat145_enable = false
+
+cheat146_desc = "بازیابی ۴ برابری سلامتی با دریافت گلوله‌های انرژی کوچک"
+cheat146_code = "FEDT-DAZG"
+cheat146_enable = false
+
+cheat147_desc = "بازیابی ۱.۵ برابری سلامتی با دریافت گلوله‌های انرژی بزرگ"
+cheat147_code = "B6DT-CAGA"
+cheat147_enable = false
+
+cheat148_desc = "بازیابی ۲ برابری سلامتی با دریافت گلوله‌های انرژی بزرگ"
+cheat148_code = "CTDT-CAGA"
+cheat148_enable = false
+
+cheat149_desc = "پر شدن کامل سلامتی با دریافت گلوله‌های انرژی بزرگ"
+cheat149_code = "DTDT-CAGA"
+cheat149_enable = false
+
+cheat150_desc = "بازیابی ۲ برابری مهمات سلاح با دریافت کپسول‌های کوچک سلاح"
+cheat150_code = "GNDT-DT06"
+cheat150_enable = false
+
+cheat151_desc = "بازیابی ۳ برابری مهمات سلاح با دریافت کپسول‌های کوچک سلاح"
+cheat151_code = "GNDT-D206"
+cheat151_enable = false
+
+cheat152_desc = "بازیابی ۴ برابری مهمات سلاح با دریافت کپسول‌های کوچک سلاح"
+cheat152_code = "GNDT-DA06"
+cheat152_enable = false
+
+cheat153_desc = "بازیابی ۱.۵ برابری مهمات سلاح با دریافت کپسول‌های بزرگ سلاح"
+cheat153_code = "B6EA-CAA2"
+cheat153_enable = false
+
+cheat154_desc = "بازیابی ۲ برابری مهمات سلاح با دریافت کپسول‌های بزرگ سلاح"
+cheat154_code = "CTEA-CAA2"
+cheat154_enable = false
+
+cheat155_desc = "پر شدن کامل مهمات سلاح با دریافت کپسول‌های بزرگ سلاح"
+cheat155_code = "DTEA-CAA2"
+cheat155_enable = false

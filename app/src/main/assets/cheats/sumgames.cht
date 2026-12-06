@@ -1,0 +1,13 @@
+cheats = 3
+
+cheat0_desc = "حداکثر شدن امتیاز تیراندازی با کمان"
+cheat0_code = "FFF7DA:00FF"
+cheat0_enable = false
+
+cheat1_desc = "تیر نامحدود (تیراندازی با کمان)"
+cheat1_code = "FFF812:0009"
+cheat1_enable = false
+
+cheat2_desc = "همیشه داشتن امتیاز ۹ (اسکیت/تیراندازی به هدف پروازی)"
+cheat2_code = "FFF7DA:0009"
+cheat2_enable = false

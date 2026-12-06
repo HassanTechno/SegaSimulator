@@ -48,6 +48,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import ir.segasim.ui.theme.LocalAppColors
 import kotlin.math.abs
+import kotlin.math.atan2
+import kotlin.math.hypot
 import kotlin.math.min
 import kotlin.math.roundToInt
 
@@ -85,6 +87,8 @@ class GamepadLayoutState(
         ) {
             return
         }
+        // اگر جهت عوض شده، تغییرهای ذخیره‌نشده‌ی چیدمان قبلی را نگه دار.
+        if (loaded && slot != name) save()
         screenLayout = context.resources.configuration.screenLayout and 0xF
         profile = GamepadStore.loadOrCreate(context, name, size.width, size.height, screenLayout)
         viewport = size
@@ -116,6 +120,8 @@ class GamepadLayoutState(
  *
  * @param interactive وقتی false باشد (منو باز است) لمس‌ها نادیده گرفته می‌شوند.
  * @param editMode حالت چیدمان: کشیدن = جابه‌جایی، گوشه‌ی پایین‌راست = اندازه.
+ * @param joystick به‌جای تصویر دی‌پد، یک جوی‌استیک آنالوگ نشان می‌دهد و
+ *   حرکت انگشت را به همان هشت ناحیه‌ی دی‌پد نگاشت می‌کند.
  */
 @Composable
 fun GamepadPad(
@@ -125,6 +131,7 @@ fun GamepadPad(
     haptics: Boolean = true,
     interactive: Boolean = true,
     editMode: Boolean = false,
+    joystick: Boolean = false,
     label: String? = null,
 ) {
     val context = LocalContext.current
@@ -164,7 +171,7 @@ fun GamepadPad(
         Canvas(
             Modifier
                 .fillMaxSize()
-                .pointerInput(profile, interactive, editMode, haptics, widthPx, heightPx) {
+                .pointerInput(profile, interactive, editMode, haptics, joystick, widthPx, heightPx) {
                     val p = profile ?: return@pointerInput
                     when {
                         editMode -> {
@@ -185,6 +192,7 @@ fun GamepadPad(
                             playLoop(
                                 profile = p,
                                 haptics = haptics,
+                                joystick = joystick,
                                 haptic = haptic,
                                 onBits = onBits,
                                 onPressed = { pressedIds = it },
@@ -202,6 +210,7 @@ fun GamepadPad(
                 textures = textures,
                 editMode = editMode,
                 selectedId = selectedId,
+                joystick = joystick,
                 accent = colors.accent,
                 line = colors.line,
             )
@@ -212,7 +221,7 @@ fun GamepadPad(
                 label,
                 color = Color.White.copy(alpha = 0.55f),
                 fontSize = 10.sp,
-                modifier = Modifier.align(Alignment.TopStart).padding(start = 8.dp, top = 4.dp),
+                modifier = Modifier.align(Alignment.TopStart).padding(start = 8.dp, top = 48.dp),
             )
         }
     }
@@ -221,6 +230,7 @@ fun GamepadPad(
 private suspend fun PointerInputScope.playLoop(
     profile: GamepadProfile,
     haptics: Boolean,
+    joystick: Boolean,
     haptic: HapticFeedback,
     onBits: (Int) -> Unit,
     onPressed: (Set<String>) -> Unit,
@@ -228,6 +238,7 @@ private suspend fun PointerInputScope.playLoop(
     try {
         awaitPointerEventScope {
             val active = HashMap<PointerId, GamepadButton>()
+            val joystickPointers = HashSet<PointerId>()
 
             fun emit() {
                 onPressed(active.values.mapTo(mutableSetOf()) { it.id })
@@ -240,26 +251,51 @@ private suspend fun PointerInputScope.playLoop(
                 onBits(bits)
             }
 
+            fun updateJoystick(
+                id: PointerId,
+                x: Float,
+                y: Float,
+            ): Boolean {
+                val zone = joystickZone(profile, x, y)
+                val previous = active[id]
+                if (zone === previous) return false
+                if (zone != null) {
+                    active[id] = zone
+                    if (haptics) haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                } else {
+                    active.remove(id)
+                }
+                return true
+            }
+
             while (true) {
                 val event = awaitPointerEvent()
                 var changed = false
                 for (change in event.changes) {
                     val previous = active[change.id]
                     if (change.pressed) {
-                        val hit = hitTest(profile, change.position.x, change.position.y)
-                        if (hit !== previous) {
-                            if (hit != null) {
-                                active[change.id] = hit
-                                if (haptics) {
-                                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                        if (joystick && joystickPointers.contains(change.id)) {
+                            if (updateJoystick(change.id, change.position.x, change.position.y)) changed = true
+                        } else if (joystick && isInsideJoystick(profile, change.position.x, change.position.y)) {
+                            joystickPointers += change.id
+                            if (updateJoystick(change.id, change.position.x, change.position.y)) changed = true
+                        } else {
+                            val hit = hitTest(profile, change.position.x, change.position.y)
+                            if (hit !== previous) {
+                                if (hit != null) {
+                                    active[change.id] = hit
+                                    if (haptics) {
+                                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                    }
+                                } else {
+                                    active.remove(change.id)
                                 }
-                            } else {
-                                active.remove(change.id)
+                                changed = true
                             }
-                            changed = true
                         }
                         change.consume()
                     } else {
+                        joystickPointers.remove(change.id)
                         if (previous != null) {
                             active.remove(change.id)
                             changed = true
@@ -274,6 +310,43 @@ private suspend fun PointerInputScope.playLoop(
         // اگر ژست با باز شدن منو/چیدمان قطع شد، دکمه‌ها گیر نکنند.
         onPressed(emptySet())
         onBits(0)
+    }
+}
+
+private fun dpadRect(profile: GamepadProfile): RectF? = profile.buttons.firstOrNull { it.icon?.contains("DirectionalPad") == true }?.rect
+
+private fun isInsideJoystick(
+    profile: GamepadProfile,
+    x: Float,
+    y: Float,
+): Boolean {
+    val rect = dpadRect(profile) ?: return false
+    val radius = min(rect.width(), rect.height()) / 2f
+    return hypot(x - rect.centerX(), y - rect.centerY()) <= radius * 1.45f
+}
+
+/**
+ * حرکت انگشت را به یکی از هشت ناحیه‌ی دی‌پد نگاشت می‌کند.
+ * دایره‌ی مرده‌ی مرکزی مانع لرزش هنگام برگشت به وسط می‌شود.
+ */
+private fun joystickZone(
+    profile: GamepadProfile,
+    x: Float,
+    y: Float,
+): GamepadButton? {
+    val rect = dpadRect(profile) ?: return null
+    val radius = min(rect.width(), rect.height()) / 2f
+    if (radius <= 0f) return null
+    val dx = x - rect.centerX()
+    val dy = y - rect.centerY()
+    val distance = hypot(dx, dy)
+    if (distance > radius * 1.45f || distance < radius * 0.16f) return null
+    var degrees = Math.toDegrees(atan2(-dy.toDouble(), dx.toDouble())).toFloat()
+    if (degrees < 0f) degrees += 360f
+    val sector = ((degrees + 22.5f) / 45f).toInt() % 8
+    val keys = GamepadDefaults.dpadKeysForSector(sector)
+    return profile.buttons.firstOrNull {
+        it.icon == null && it.keys.contentEquals(keys)
     }
 }
 
@@ -394,11 +467,18 @@ private fun DrawScope.drawGamepad(
     textures: Map<String, ImageBitmap>,
     editMode: Boolean,
     selectedId: String?,
+    joystick: Boolean,
     accent: Color,
     line: Color,
 ) {
     for (button in profile.buttons) {
         val icon = button.icon ?: continue
+
+        if (joystick && icon.contains("DirectionalPad")) {
+            drawJoystick(profile, button, pressed, accent, line)
+            continue
+        }
+
         val isPressed = button.id in pressed
         val image = textures[icon]
 
@@ -474,6 +554,60 @@ private fun DrawScope.drawGamepad(
             )
         }
     }
+}
+
+/** جوی‌استیک آنالوگ: پایه‌ی گرد + دسته‌ای که در جهت فعال حرکت می‌کند. */
+private fun DrawScope.drawJoystick(
+    profile: GamepadProfile,
+    dpad: GamepadButton,
+    pressed: Set<String>,
+    accent: Color,
+    line: Color,
+) {
+    val rect = dpad.rect
+    val baseRadius = min(rect.width(), rect.height()) / 2f
+    if (baseRadius <= 0f) return
+    val center = Offset(rect.centerX(), rect.centerY())
+    val zone = profile.buttons.firstOrNull { it.icon == null && it.id in pressed }
+    var dx = 0f
+    var dy = 0f
+    if (zone != null) {
+        dx = zone.rect.centerX() - center.x
+        dy = zone.rect.centerY() - center.y
+        val len = hypot(dx, dy)
+        if (len > 0.001f) {
+            dx /= len
+            dy /= len
+        }
+    }
+    val knobOffset = baseRadius * 0.40f
+    drawCircle(
+        color = Color(0xFF0B111A).copy(alpha = 0.85f),
+        radius = baseRadius,
+        center = center,
+    )
+    drawCircle(
+        color = line.copy(alpha = 0.85f),
+        radius = baseRadius,
+        center = center,
+        style = Stroke(width = 2.dp.toPx()),
+    )
+    drawCircle(
+        color = line.copy(alpha = 0.28f),
+        radius = baseRadius * 0.62f,
+        center = center,
+        style = Stroke(width = 1.dp.toPx()),
+    )
+    drawCircle(
+        color = if (zone != null) accent else line.copy(alpha = 0.65f),
+        radius = baseRadius * 0.36f,
+        center = Offset(center.x + dx * knobOffset, center.y + dy * knobOffset),
+    )
+    drawCircle(
+        color = Color.White.copy(alpha = 0.72f),
+        radius = baseRadius * 0.075f,
+        center = Offset(center.x + dx * knobOffset, center.y + dy * knobOffset),
+    )
 }
 
 /** اگر تکسچر پیدا نشد، دکمه‌ی جایگزین با برچسب بکش. */

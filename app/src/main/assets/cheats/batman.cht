@@ -1,0 +1,25 @@
+cheats = 6 
+
+cheat0_desc = "جان بی‌نهایت"
+cheat0_code = "004B54:6002"
+cheat0_enable = false
+
+cheat1_desc = "نسوز شدن (Invincibility)"
+cheat1_code = "010162:6008"
+cheat1_enable = false
+
+cheat2_desc = "گلوله و راکت اضافی"
+cheat2_code = "0068E6:6002"
+cheat2_enable = false
+
+cheat3_desc = "راکت بی ‌نهایت برای ماشین بتمن (Batmobile)"
+cheat3_code = "00696A:6002"
+cheat3_enable = false
+
+cheat4_desc = "راکت بی‌ نهایت برای هواپیمای بتمن (Batplane)"
+cheat4_code = "0069AE:6002"
+cheat4_enable = false
+
+cheat5_desc = "رد کردن مراحل"
+cheat5_code = "000BB6:4E71"
+cheat5_enable = false

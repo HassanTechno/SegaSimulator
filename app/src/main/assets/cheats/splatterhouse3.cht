@@ -1,0 +1,153 @@
+cheats = 38
+
+cheat0_desc = "شکست‌ناپذیری"
+cheat0_code = "AJ5T-EJDW"
+cheat0_enable = false
+
+cheat1_desc = "جان نامحدود"
+cheat1_code = "DDBA-AA6A"
+cheat1_enable = false
+
+cheat2_desc = "شروع با ۰ جان"
+cheat2_code = "AAZA-AAFR"
+cheat2_enable = false
+
+cheat3_desc = "شروع با ۱ جان"
+cheat3_code = "AEZA-AAFR"
+cheat3_enable = false
+
+cheat4_desc = "شروع با ۴ جان"
+cheat4_code = "ATZA-AAFR"
+cheat4_enable = false
+
+cheat5_desc = "شروع با ۹ جان"
+cheat5_code = "BEZA-AAFR"
+cheat5_enable = false
+
+cheat6_desc = "تقریباً شکست‌ناپذیر"
+cheat6_code = "AT8T-EA4Y+AT8T-EA5A"
+cheat6_enable = false
+
+cheat7_desc = "شروع با سلامتی تقریباً صفر"
+cheat7_code = "CACT-AAA2"
+cheat7_enable = false
+
+cheat8_desc = "شروع با ۲۵ درصد سلامتی"
+cheat8_code = "JACT-AAA2"
+cheat8_enable = false
+
+cheat9_desc = "شروع با ۵۰ درصد سلامتی"
+cheat9_code = "TACT-AAA2"
+cheat9_enable = false
+
+cheat10_desc = "شروع با ۷۵ درصد سلامتی"
+cheat10_code = "2ACT-AAA2"
+cheat10_enable = false
+
+cheat11_desc = "قلب تپنده ارزشی ندارد"
+cheat11_code = "ADCA-AAG8"
+cheat11_enable = false
+
+cheat12_desc = "قلب تپنده نصف مقدار عادی است"
+cheat12_code = "GDCA-AAG8"
+cheat12_enable = false
+
+cheat13_desc = "قلب تپنده ۲ برابر مقدار عادی است"
+cheat13_code = "2DCA-AAG8"
+cheat13_enable = false
+
+cheat14_desc = "قلب تپنده سلامتی کامل است"
+cheat14_code = "ADCA-ACG8"
+cheat14_enable = false
+
+cheat15_desc = "گوی‌ها ارزشی ندارند"
+cheat15_code = "AXCA-AA3R"
+cheat15_enable = false
+
+cheat16_desc = "گوی‌ها ۲ برابر مقدار عادی ارزش دارند"
+cheat16_code = "HHCA-BJVR"
+cheat16_enable = false
+
+cheat17_desc = "گوی‌ها ۳ برابر مقدار عادی ارزش دارند"
+cheat17_code = "HHCA-BNVR"
+cheat17_enable = false
+
+cheat18_desc = "گوی‌ها ۴ برابر مقدار عادی ارزش دارند"
+cheat18_code = "HHCA-BTVR"
+cheat18_enable = false
+
+cheat19_desc = "شروع با ۲۵ درصد قدرت"
+cheat19_code = "AE2A-AACY+CT2A-AAC6"
+cheat19_enable = false
+
+cheat20_desc = "شروع با ۵۰ درصد قدرت"
+cheat20_code = "AJ2A-AACY+FA2A-AAC6"
+cheat20_enable = false
+
+cheat21_desc = "شروع با ۷۵ درصد قدرت"
+cheat21_code = "AN2A-AACY+HT2A-AAC6"
+cheat21_enable = false
+
+cheat22_desc = "شروع با ۱۰۰ درصد قدرت"
+cheat22_code = "AT2A-AACY+LA2A-AAC6"
+cheat22_enable = false
+
+cheat23_desc = "هنگام جهش‌یافتگی (Mutated) قدرت کاهش نمی‌یابد"
+cheat23_code = "AW5T-AA5G"
+cheat23_enable = false
+
+cheat24_desc = "هنگام جهش‌یافتگی و پاکسازی اتاق از دشمنان، قدرت از دست نمی‌رود"
+cheat24_code = "B45A-AA8C+B5ET-AA2L"
+cheat24_enable = false
+
+cheat25_desc = "ساعت کار نمی‌کند (زمان متوقف است)"
+cheat25_code = "C4XT-EA7W"
+cheat25_enable = false
+
+cheat26_desc = "حملات شما آسیب فوق‌العاده‌ای وارد می‌کنند"
+cheat26_code = "HWAA-DAC4+3CAA-CAC6"
+cheat26_enable = false
+
+cheat27_desc = "پرتاب‌های شما آسیب فوق‌العاده‌ای وارد می‌کنند"
+cheat27_code = "HWMA-DAFG+3CMA-CAFJ"
+cheat27_enable = false
+
+cheat28_desc = "روح نمی‌تواند حرکت کند"
+cheat28_code = "A2ST-CA8J"
+cheat28_enable = false
+
+cheat29_desc = "جان نامحدود"
+cheat29_code = "FF00B4:0300"
+cheat29_enable = false
+
+cheat30_desc = "سلامتی نامحدود"
+cheat30_code = "FF00B2:0100"
+cheat30_enable = false
+
+cheat31_desc = "زمان نامحدود"
+cheat31_code = "FF00B6:0168"
+cheat31_enable = false
+
+cheat32_desc = "قدرت نامحدود"
+cheat32_code = "FF00BA:0050+FF00BC:0901"
+cheat32_enable = false
+
+cheat33_desc = "غیرقابل لمس (Untouchable)"
+cheat33_code = "RY5T-E6ZG"
+cheat33_enable = false
+
+cheat34_desc = "جان/انرژی نامحدود"
+cheat34_code = "AT8T-EA4Y"
+cheat34_enable = false
+
+cheat35_desc = "ساعت ۲۰ درصد کندتر کار می‌کند"
+cheat35_code = "KCXT-EAF4"
+cheat35_enable = false
+
+cheat36_desc = "ساعت ۵۰ درصد کندتر کار می‌کند"
+cheat36_code = "MLXT-EAF4"
+cheat36_enable = false
+
+cheat37_desc = "ساعت دو برابر کندتر کار می‌کند"
+cheat37_code = "SCXT-EAF4"
+cheat37_enable = false

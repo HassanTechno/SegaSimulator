@@ -1,0 +1,93 @@
+cheats = 23
+
+cheat0_desc = "جان نامحدود"
+cheat0_code = "ALLA-6A5A"
+cheat0_enable = false
+
+cheat1_desc = "انرژی نامحدود"
+cheat1_code = "ALMT-6A8N"
+cheat1_enable = false
+
+cheat2_desc = "بمب‌های نامحدود"
+cheat2_code = "AL2T-6A3C"
+cheat2_enable = false
+
+cheat3_desc = "جان نامحدود"
+cheat3_code = "FF0662:0063"
+cheat3_enable = false
+
+cheat4_desc = "بمب‌های هوشمند نامحدود"
+cheat4_code = "FF066C:0063"
+cheat4_enable = false
+
+cheat5_desc = "شروع به عنوان گرگ (قدرت‌های جان را جمع‌آوری نکنید)"
+cheat5_code = "FF02B4:00FF"
+cheat5_enable = false
+
+cheat6_desc = "انرژی نامحدود (قدرت‌های جان شما را به گرگ تبدیل نمی‌کنند، قبل از استفاده از این کد به گرگ تبدیل شوید)"
+cheat6_code = "FF0674:0012"
+cheat6_enable = false
+
+cheat7_desc = "حداکثر انرژی"
+cheat7_code = "FF0672:0012"
+cheat7_enable = false
+
+cheat8_desc = "سلاح ویژه نامحدود"
+cheat8_code = "ALWT-6A3L"
+cheat8_enable = false
+
+cheat9_desc = "عبور از دیوارها، سنگ‌ها، درختان، تیغ‌ها و غیره. به یادداشت‌ها مراجعه کنید."
+cheat9_code = "GWEA-6A3G"
+cheat9_enable = false
+
+cheat10_desc = "شروع در مرحله ۲"
+cheat10_code = "AF4T-8AF4"
+cheat10_enable = false
+
+cheat11_desc = "شروع در مرحله ۳"
+cheat11_code = "AK4T-8AF4"
+cheat11_enable = false
+
+cheat12_desc = "شروع در مرحله ۴"
+cheat12_code = "AP4T-8AF4"
+cheat12_enable = false
+
+cheat13_desc = "شروع در مرحله ۶"
+cheat13_code = "AV4T-8AF4"
+cheat13_enable = false
+
+cheat14_desc = "پرش در میان هوا (پرش چندگانه)"
+cheat14_code = "RGET-6618"
+cheat14_enable = false
+
+cheat15_desc = "پرش بلندتر"
+cheat15_code = "TCFA-7X2J"
+cheat15_enable = false
+
+cheat16_desc = "پرش بسیار بلندتر"
+cheat16_code = "ACFA-7S2J"
+cheat16_enable = false
+
+cheat17_desc = "شکست‌ناپذیری (امکان عبور از میان دشمنان و آتش دشمن). به یادداشت‌ها مراجعه کنید."
+cheat17_code = "A5BA-6A5Y"
+cheat17_enable = false
+
+cheat18_desc = "امکان انتخاب حداکثر ۵۰ جان در صفحه تنظیمات (Options)"
+cheat18_code = "GBYT-8AGL"
+cheat18_enable = false
+
+cheat19_desc = "سلاح‌های ویژه نامحدود"
+cheat19_code = "FF0671:001E"
+cheat19_enable = false
+
+cheat20_desc = "شکست‌ناپذیری (غیرفعال کردن تشخیص ضربه)"
+cheat20_code = "RZ2T-66V2+R0ET-66VT"
+cheat20_enable = false
+
+cheat21_desc = "شروع بازی جدید با میدان نیرو (غیرقابل لمس)"
+cheat21_code = ""
+cheat21_enable = false
+
+cheat22_desc = "شروع بازی جدید با میدان نیرو (غیرقابل لمس)"
+cheat22_code = "RGPA-66V4"
+cheat22_enable = false

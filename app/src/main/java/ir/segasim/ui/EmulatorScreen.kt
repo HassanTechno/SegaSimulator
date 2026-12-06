@@ -7,6 +7,7 @@ import android.media.AudioManager
 import android.media.AudioTrack
 import android.view.WindowManager
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -23,9 +24,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.HorizontalDivider
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -41,7 +40,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
@@ -58,6 +60,9 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
+import ir.segasim.catalog.Cheat
+import ir.segasim.catalog.CheatRepository
+import ir.segasim.catalog.GameRegistry
 import ir.segasim.catalog.PlayerMode
 import ir.segasim.data.SaveStore
 import ir.segasim.data.SettingsStore
@@ -69,16 +74,13 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.nio.ShortBuffer
 
-/* ------------------------------------------------------------------ *
- * این صفحه از بیت‌های استاندارد libretro (RETRO_DEVICE_ID_JOYPAD_*)
- * استفاده می‌کند؛ دسته‌ی لمسی خودش آن‌ها را در gamepad می‌سازد.
- * ------------------------------------------------------------------ */
-
 /**
  * صفحه‌ی اجرای بازی:
- *  • ویدیو در بالا
- *  • دسته‌ی لمسی ۶ دکمه‌ای با چیدمان قابل ویرایش و قابل ذخیره در پایین
- *  • منوی توقف: ذخیره/بارگذاری State، ریست، صدا، لرزش و خروج
+ *  • ویدیو در بالا (با نرم‌سازی/کشیدگی/خطوط اسکن اختیاری)
+ *  • دسته‌ی لمسی ۶ دکمه‌ای یا جوی‌استیک در پایین
+ *  • منوی کامل داخل بازی: ادامه، ذخیره، بارگذاری، تقلب، رازها، تنظیمات،
+ *    ریست و خروج به صفحه‌ی اصلی
+ *  • در نت‌پلی یک دسته (بازیکن ۱ برای میزبان، بازیکن ۲ برای مهمان)
  */
 @Composable
 fun EmulatorScreen(
@@ -89,8 +91,13 @@ fun EmulatorScreen(
     val settings = remember { SettingsStore(context) }
     val saveStore = remember { SaveStore(context) }
     val saveKey = remember(session) { saveStore.keyFor(session.title, session.rom.size) }
-    val gamepadSlot = if (session.mode == PlayerMode.HotSeat) "hotseat" else "single"
+    val isNet = session.net != null
+    val hotSeat = session.mode == PlayerMode.HotSeat && !isNet
+    val gamepadSlot = if (hotSeat) "hotseat" else "single"
     val gamepad = remember(gamepadSlot) { GamepadLayoutState(context, gamepadSlot) }
+
+    val catalogGame = remember(session.catalogId) { GameRegistry.find(session.catalogId) }
+    val cheats = remember(catalogGame?.id) { CheatRepository.load(context, catalogGame) }
 
     val frameTick = remember { mutableIntStateOf(0) }
     var desync by remember { mutableStateOf(false) }
@@ -98,15 +105,24 @@ fun EmulatorScreen(
     var loadFailed by remember { mutableStateOf(false) }
     var resumed by remember { mutableStateOf(false) }
     var menu by remember { mutableStateOf(false) }
+    var secretsOpen by remember { mutableStateOf(false) }
     var editMode by remember { mutableStateOf(false) }
     var menuMessage by remember { mutableStateOf("") }
+    var enabledCheats by remember(catalogGame?.id) {
+        mutableStateOf(cheats.filter { it.valid && it.enabledByDefault }.map { it.index }.toSet())
+    }
+
     var muted by remember { mutableStateOf(settings.isMuted()) }
     var haptics by remember { mutableStateOf(settings.isHaptics()) }
     var stretch by remember { mutableStateOf(settings.isStretch()) }
     var autoSave by remember { mutableStateOf(settings.isAutoSave()) }
+    var joystick by remember { mutableStateOf(settings.isJoystick()) }
+    var showGamepad by remember { mutableStateOf(settings.isGamepadVisible()) }
+    var smoothing by remember { mutableStateOf(settings.isSmoothing()) }
+    var scanlines by remember { mutableStateOf(settings.isScanlines()) }
 
     /** در بازی شبکه‌ای Save State معنا ندارد؛ دو دستگاه باید هم‌گام بمانند. */
-    val canSave = session.net == null
+    val canSave = !isNet
 
     // در حین بازی: تمام‌صفحه‌ی واقعی (نوار وضعیت/ناوبری پنهان) و
     // روشن ماندن صفحه. هنگام خروج هر دو به حالت عادی برمی‌گردند.
@@ -148,6 +164,12 @@ fun EmulatorScreen(
             )
         }
 
+    fun applyCheatCodes() {
+        if (isNet) return
+        val codes = cheats.filter { it.valid && it.index in enabledCheats }.map { it.code }
+        engine.applyCheats(codes)
+    }
+
     fun saveNow(): Boolean {
         if (!engine.running || !canSave) return false
         val state = engine.saveState() ?: return false
@@ -174,6 +196,13 @@ fun EmulatorScreen(
                     saveStore.loadSram(saveKey)?.let { engine.writeSram(it) }
                     val state = saveStore.load(saveKey)
                     didResume = state != null && engine.loadState(state)
+                }
+                if (romLoaded && !isNet) {
+                    val initial =
+                        cheats
+                            .filter { it.valid && it.enabledByDefault }
+                            .map { it.code }
+                    engine.applyCheats(initial)
                 }
                 romLoaded to didResume
             }
@@ -215,9 +244,12 @@ fun EmulatorScreen(
         }
     }
 
+    // در نت‌پلی هسته را متوقف نمی‌کنیم؛ اگر یک طرف منو را باز کند و
+    // ورودی نفرستد، طرف مقابل پشت قفل‌گام معطل می‌ماند. فقط ورودی محلی
+    // صفر می‌شود تا بازیکن بدون کنترل نماند.
     LaunchedEffect(menu, editMode) {
-        engine.paused = menu || editMode
-        if (menu || editMode) {
+        if (!isNet) engine.paused = menu || editMode
+        if (menu || editMode || secretsOpen) {
             engine.padBits[0] = 0
             engine.padBits[1] = 0
         }
@@ -228,17 +260,13 @@ fun EmulatorScreen(
         settings.setMuted(muted)
     }
 
-    LaunchedEffect(haptics) {
-        settings.setHaptics(haptics)
-    }
-
-    LaunchedEffect(stretch) {
-        settings.setStretch(stretch)
-    }
-
-    LaunchedEffect(autoSave) {
-        settings.setAutoSave(autoSave)
-    }
+    LaunchedEffect(haptics) { settings.setHaptics(haptics) }
+    LaunchedEffect(stretch) { settings.setStretch(stretch) }
+    LaunchedEffect(autoSave) { settings.setAutoSave(autoSave) }
+    LaunchedEffect(joystick) { settings.setJoystick(joystick) }
+    LaunchedEffect(showGamepad) { settings.setGamepadVisible(showGamepad) }
+    LaunchedEffect(smoothing) { settings.setSmoothing(smoothing) }
+    LaunchedEffect(scanlines) { settings.setScanlines(scanlines) }
 
     // وقتی برنامه به پس‌زمینه می‌رود: توقف + ذخیره‌ی خودکار.
     val lifecycleOwner = LocalLifecycleOwner.current
@@ -253,7 +281,7 @@ fun EmulatorScreen(
                         editMode = false
                     }
                     menu = true
-                    if (engine.running && autoSaveNow.value) saveNow()
+                    if (engine.running && autoSaveNow.value && !isNet) saveNow()
                 }
             }
         lifecycleOwner.lifecycle.addObserver(observer)
@@ -262,20 +290,17 @@ fun EmulatorScreen(
 
     DisposableEffect(Unit) {
         onDispose {
-            if (engine.running && autoSaveNow.value) saveNow()
-            engine.stop()
+            if (engine.running && autoSaveNow.value && !isNet) saveNow()
+            // اول شبکه را قطع کن تا اگر موتور بازی داخل انتظار ورودی
+            // طرف مقابل است، بلافاصله آزاد شود و stop() معطل نماند.
             session.net?.disconnect()
+            engine.stop()
         }
     }
 
     // دکمه‌ی بازگشت سیستم: منو/چیدمان را ببندد، نه این‌که بازی را بکشد.
     BackHandler {
         when {
-            menu -> {
-                menu = false
-                menuMessage = ""
-            }
-
             editMode -> {
                 gamepad.save()
                 editMode = false
@@ -287,12 +312,9 @@ fun EmulatorScreen(
         }
     }
 
-    Column(Modifier.fillMaxSize().background(Color.Black)) {
-        // ── ویدیو ───────────────────────────────────────────────
-        Box(
-            Modifier.fillMaxWidth().weight(0.56f).background(Color.Black),
-            contentAlignment = Alignment.Center,
-        ) {
+    Box(Modifier.fillMaxSize().background(Color.Black)) {
+        // ── ویدیو تمام‌صفحه؛ دسته روی همان تصویر می‌آید ─────────────
+        Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
             if (loaded) {
                 frameTick.intValue
                 val src = engine.lastFrame
@@ -315,6 +337,7 @@ fun EmulatorScreen(
                         contentDescription = "نمایش بازی",
                         modifier = Modifier.fillMaxSize(),
                         contentScale = if (stretch) ContentScale.FillBounds else ContentScale.Fit,
+                        filterQuality = if (smoothing) FilterQuality.Medium else FilterQuality.None,
                     )
                 }
             } else {
@@ -325,25 +348,94 @@ fun EmulatorScreen(
                 )
             }
 
-            if (desync) {
-                Text(
-                    "ناهماهنگی — اتصال را دوباره برقرار کن",
-                    color = Color(0xFFFF6B6B),
-                    fontSize = 12.sp,
-                    modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 6.dp),
-                )
+            if (scanlines && loaded) {
+                Canvas(Modifier.fillMaxSize()) {
+                    val gap = 3.dp.toPx()
+                    var y = 0f
+                    while (y < size.height) {
+                        drawLine(
+                            color = Color.Black.copy(alpha = 0.16f),
+                            start = Offset(0f, y),
+                            end = Offset(size.width, y),
+                            strokeWidth = 1f,
+                        )
+                        y += gap
+                    }
+                }
             }
 
-            Row(
-                Modifier.fillMaxWidth().align(Alignment.TopCenter).padding(8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                OverlayChip("بازگشت") {
-                    // ذخیره‌ی خودکار هنگام خروج در onDispose انجام می‌شود.
-                    onExit()
+            // سایه‌ی بالای صفحه تا نوار منو روی هر تصویری خوانا بماند.
+            Box(
+                Modifier
+                    .fillMaxWidth()
+                    .height(84.dp)
+                    .align(Alignment.TopCenter)
+                    .background(
+                        Brush.verticalGradient(
+                            listOf(Color.Black.copy(alpha = 0.60f), Color.Transparent),
+                        ),
+                    ),
+            )
+        }
+
+        // ── دسته‌ی لمسی روی تصویر ───────────────────────────────────
+        // Canvas تمام صفحه است تا کاربر بتواند دکمه‌ها را در ویرایشگر
+        // روی هر جای تصویر ببرد؛ چیدمان LTR می‌ماند تا در برنامه‌ی
+        // راست‌به‌چپ آینه نشود (دسته‌ی واقعی سگا هم همین شکل است).
+        if (showGamepad) {
+            CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
+                val padInteractive = !menu && !editMode && !secretsOpen
+                val useJoystick = joystick && !editMode
+                val padModifier = Modifier.fillMaxSize()
+                when {
+                    isNet -> {
+                        GamepadPad(
+                            state = gamepad,
+                            onBits = { engine.padBits[0] = it },
+                            modifier = padModifier,
+                            haptics = haptics,
+                            interactive = padInteractive,
+                            editMode = editMode,
+                            joystick = useJoystick,
+                            label = if (session.netHost) "بازیکن ۱" else "بازیکن ۲",
+                        )
+                    }
+
+                    hotSeat -> {
+                        HotSeatPads(
+                            state = gamepad,
+                            haptics = haptics,
+                            joystick = useJoystick,
+                            interactive = padInteractive,
+                            editMode = editMode,
+                            onBitsP1 = { engine.padBits[0] = it },
+                            onBitsP2 = { engine.padBits[1] = it },
+                            modifier = padModifier,
+                        )
+                    }
+
+                    else -> {
+                        GamepadPad(
+                            state = gamepad,
+                            onBits = { engine.padBits[0] = it },
+                            modifier = padModifier,
+                            haptics = haptics,
+                            interactive = padInteractive,
+                            editMode = editMode,
+                            joystick = useJoystick,
+                        )
+                    }
                 }
-                Spacer(Modifier.width(6.dp))
-                OverlayChip("منو") { menu = true }
+            }
+        }
+
+        // ── نوار بالای صفحه ─────────────────────────────────────────
+        Row(
+            Modifier.fillMaxWidth().align(Alignment.TopCenter).padding(8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            OverlayChip("منو") { menu = true }
+            if (showGamepad) {
                 Spacer(Modifier.width(6.dp))
                 OverlayChip(if (editMode) "پایان چیدمان" else "چیدمان") {
                     if (editMode) {
@@ -354,127 +446,155 @@ fun EmulatorScreen(
                         editMode = true
                     }
                 }
-                if (editMode) {
-                    Spacer(Modifier.width(6.dp))
-                    OverlayChip("بازنشانی") { gamepad.reset() }
-                }
-                Spacer(Modifier.weight(1f))
-                if (!editMode) {
-                    Column(horizontalAlignment = Alignment.End) {
+            }
+            if (editMode) {
+                Spacer(Modifier.width(6.dp))
+                OverlayChip("بازنشانی") { gamepad.reset() }
+            }
+            Spacer(Modifier.weight(1f))
+            if (!editMode) {
+                Column(horizontalAlignment = Alignment.End) {
+                    Text(
+                        session.title,
+                        color = Color.White.copy(alpha = 0.78f),
+                        fontSize = 11.5.sp,
+                        maxLines = 1,
+                    )
+                    val hint =
+                        when {
+                            isNet && session.netHost -> "میزبان · بازیکن ۱"
+                            isNet -> "مهمان · بازیکن ۲"
+                            resumed -> "ادامه از ذخیره‌ی قبلی"
+                            else -> ""
+                        }
+                    if (hint.isNotEmpty()) {
                         Text(
-                            session.title,
-                            color = Color.White.copy(alpha = 0.78f),
-                            fontSize = 11.5.sp,
+                            hint,
+                            color = Color.White.copy(alpha = 0.45f),
+                            fontSize = 9.5.sp,
                             maxLines = 1,
                         )
-                        if (resumed) {
-                            Text(
-                                "ادامه از ذخیره‌ی قبلی",
-                                color = Color.White.copy(alpha = 0.45f),
-                                fontSize = 9.5.sp,
-                                maxLines = 1,
-                            )
+                    }
+                }
+            }
+        }
+
+        if (desync) {
+            Text(
+                if (isNet) "اتصال طرف مقابل قطع یا متوقف شد" else "ناهماهنگی در اجرا",
+                color = Color(0xFFFF6B6B),
+                fontSize = 11.5.sp,
+                modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 8.dp),
+            )
+        }
+
+        if (editMode) {
+            Box(
+                Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(6.dp)
+                    .background(Color.Black.copy(alpha = 0.55f), RoundedCornerShape(8.dp))
+                    .padding(horizontal = 8.dp, vertical = 3.dp),
+            ) {
+                Text(
+                    "بکش = جابه‌جایی · گوشه‌ی پایین‌راست = تغییر اندازه",
+                    color = Color.White.copy(alpha = 0.8f),
+                    fontSize = 10.sp,
+                )
+            }
+        }
+
+        if (menu) {
+            GameMenuOverlay(
+                title = session.title,
+                canSave = canSave,
+                isNet = isNet,
+                hasSecrets = catalogGame?.secretsAsset != null,
+                cheats = cheats,
+                enabledCheats = enabledCheats,
+                settings =
+                    GameMenuSettings(
+                        muted = muted,
+                        haptics = haptics,
+                        stretch = stretch,
+                        smoothing = smoothing,
+                        scanlines = scanlines,
+                        autoSave = autoSave,
+                        joystick = joystick,
+                        showGamepad = showGamepad,
+                    ),
+                message = menuMessage,
+                onResume = {
+                    menu = false
+                    menuMessage = ""
+                },
+                onSave = { menuMessage = if (saveNow()) "ذخیره شد" else "ذخیره ناموفق" },
+                onLoad = {
+                    val state = saveStore.load(saveKey)
+                    val ok =
+                        if (state != null) {
+                            // مثل شروع مجدد: اول SRAM، بعد کل وضعیت.
+                            saveStore.loadSram(saveKey)?.let { engine.writeSram(it) }
+                            engine.loadState(state).also { if (it) applyCheatCodes() }
+                        } else {
+                            false
                         }
-                    }
-                }
-            }
-
-            if (editMode) {
-                Box(
-                    Modifier
-                        .align(Alignment.BottomCenter)
-                        .padding(6.dp)
-                        .background(Color.Black.copy(alpha = 0.55f), RoundedCornerShape(8.dp))
-                        .padding(horizontal = 8.dp, vertical = 3.dp),
-                ) {
-                    Text(
-                        "بکش = جابه‌جایی · گوشه‌ی پایین‌راست = تغییر اندازه",
-                        color = Color.White.copy(alpha = 0.8f),
-                        fontSize = 10.sp,
-                    )
-                }
-            }
-        }
-
-        // ── دسته ────────────────────────────────────────────────
-        // چیدمان دسته همیشه LTR است تا در برنامه‌ی راست‌به‌چپ آینه نشود؛
-        // دسته‌ی واقعی سگا هم همین شکل است.
-        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
-            val padInteractive = !menu && !editMode
-            when (session.mode) {
-                PlayerMode.Single -> {
-                    GamepadPad(
-                        state = gamepad,
-                        onBits = { engine.padBits[0] = it },
-                        modifier = Modifier.weight(0.44f).fillMaxWidth(),
-                        haptics = haptics,
-                        interactive = padInteractive,
-                        editMode = editMode,
-                    )
-                }
-
-                PlayerMode.HotSeat -> {
-                    HotSeatPads(
-                        state = gamepad,
-                        haptics = haptics,
-                        interactive = padInteractive,
-                        editMode = editMode,
-                        onBitsP1 = { engine.padBits[0] = it },
-                        onBitsP2 = { engine.padBits[1] = it },
-                        modifier = Modifier.weight(0.44f).fillMaxWidth(),
-                    )
-                }
-            }
-        }
-    }
-
-    if (menu) {
-        GameMenuDialog(
-            canSave = canSave,
-            muted = muted,
-            haptics = haptics,
-            stretch = stretch,
-            autoSave = autoSave,
-            message = menuMessage,
-            onResume = {
-                menu = false
-                menuMessage = ""
-            },
-            onSave = {
-                menuMessage = if (saveNow()) "ذخیره شد" else "ذخیره ناموفق"
-            },
-            onLoad = {
-                val state = saveStore.load(saveKey)
-                val ok =
-                    if (state != null) {
-                        // مثل شروع مجدد: اول SRAM، بعد کل وضعیت.
-                        saveStore.loadSram(saveKey)?.let { engine.writeSram(it) }
-                        engine.loadState(state)
+                    menuMessage = if (ok) "بارگذاری شد" else "ذخیره‌ی معتبری پیدا نشد"
+                    if (ok) resumed = true
+                },
+                onReset = {
+                    engine.reset()
+                    resumed = false
+                    applyCheatCodes()
+                    menuMessage = "بازی از نو شروع شد"
+                },
+                onExit = {
+                    if (engine.running) saveNow()
+                    onExit()
+                },
+                onCheatToggle = { cheat, enabled ->
+                    enabledCheats =
+                        if (enabled) enabledCheats + cheat.index else enabledCheats - cheat.index
+                    applyCheatCodes()
+                    menuMessage =
+                        if (enabled) "تقلب «${cheat.description}» فعال شد" else "تقلب غیرفعال شد"
+                },
+                onCheatApply = {
+                    applyCheatCodes()
+                    menuMessage = "کدهای فعال دوباره اعمال شدند"
+                },
+                onCheatClear = {
+                    enabledCheats = emptySet()
+                    engine.clearCheats()
+                    menuMessage = "همه‌ی تقلب‌ها پاک شدند"
+                },
+                onSecrets = { secretsOpen = true },
+                onEditLayout = {
+                    if (showGamepad) {
+                        menu = false
+                        menuMessage = ""
+                        editMode = true
                     } else {
-                        false
+                        menuMessage = "اول «نمایش دسته» را در تنظیمات روشن کن"
                     }
-                menuMessage = if (ok) "بارگذاری شد" else "ذخیره‌ی معتبری پیدا نشد"
-                if (ok) resumed = true
-            },
-            onReset = {
-                engine.reset()
-                resumed = false
-                menuMessage = "بازی از نو شروع شد"
-            },
-            onToggleMute = { muted = !muted },
-            onToggleHaptics = { haptics = !haptics },
-            onToggleStretch = { stretch = !stretch },
-            onToggleAutoSave = { autoSave = !autoSave },
-            onEditLayout = {
-                menu = false
-                menuMessage = ""
-                editMode = true
-            },
-            onExit = {
-                if (engine.running) saveNow()
-                onExit()
-            },
-        )
+                },
+                onToggleMuted = { muted = !muted },
+                onToggleHaptics = { haptics = !haptics },
+                onToggleStretch = { stretch = !stretch },
+                onToggleSmoothing = { smoothing = !smoothing },
+                onToggleScanlines = { scanlines = !scanlines },
+                onToggleAutoSave = { autoSave = !autoSave },
+                onToggleJoystick = { joystick = !joystick },
+                onToggleGamepad = { showGamepad = !showGamepad },
+            )
+        }
+
+        if (secretsOpen && catalogGame != null) {
+            SecretsDialog(
+                game = catalogGame,
+                onDismiss = { secretsOpen = false },
+            )
+        }
     }
 }
 
@@ -489,6 +609,7 @@ fun EmulatorScreen(
 private fun HotSeatPads(
     state: GamepadLayoutState,
     haptics: Boolean,
+    joystick: Boolean,
     interactive: Boolean,
     editMode: Boolean,
     onBitsP1: (Int) -> Unit,
@@ -504,6 +625,7 @@ private fun HotSeatPads(
                     state = state,
                     onBits = onBitsP1,
                     haptics = haptics,
+                    joystick = joystick,
                     interactive = interactive,
                     editMode = editMode,
                     label = "بازیکن ۱",
@@ -514,6 +636,7 @@ private fun HotSeatPads(
                     state = state,
                     onBits = onBitsP2,
                     haptics = haptics,
+                    joystick = joystick,
                     interactive = interactive,
                     editMode = editMode,
                     label = "بازیکن ۲",
@@ -526,6 +649,7 @@ private fun HotSeatPads(
                     state = state,
                     onBits = onBitsP2,
                     haptics = haptics,
+                    joystick = joystick,
                     interactive = interactive,
                     editMode = editMode,
                     label = "بازیکن ۲",
@@ -536,6 +660,7 @@ private fun HotSeatPads(
                     state = state,
                     onBits = onBitsP1,
                     haptics = haptics,
+                    joystick = joystick,
                     interactive = interactive,
                     editMode = editMode,
                     label = "بازیکن ۱",
@@ -551,6 +676,7 @@ private fun HotSeatPad(
     state: GamepadLayoutState,
     onBits: (Int) -> Unit,
     haptics: Boolean,
+    joystick: Boolean,
     interactive: Boolean,
     editMode: Boolean,
     label: String,
@@ -563,11 +689,10 @@ private fun HotSeatPad(
         haptics = haptics,
         interactive = interactive,
         editMode = editMode,
+        joystick = joystick,
         label = label,
     )
 }
-
-// ===================== اجزای منو و نوار بالا =====================
 
 @Composable
 private fun OverlayChip(
@@ -588,146 +713,4 @@ private fun OverlayChip(
             Text(text, color = Color.White, fontSize = 12.sp, maxLines = 1)
         }
     }
-}
-
-@Composable
-private fun GameMenuDialog(
-    canSave: Boolean,
-    muted: Boolean,
-    haptics: Boolean,
-    stretch: Boolean,
-    autoSave: Boolean,
-    message: String,
-    onResume: () -> Unit,
-    onSave: () -> Unit,
-    onLoad: () -> Unit,
-    onReset: () -> Unit,
-    onToggleMute: () -> Unit,
-    onToggleHaptics: () -> Unit,
-    onToggleStretch: () -> Unit,
-    onToggleAutoSave: () -> Unit,
-    onEditLayout: () -> Unit,
-    onExit: () -> Unit,
-) {
-    val c = LocalAppColors.current
-    AlertDialog(
-        onDismissRequest = onResume,
-        containerColor = c.card,
-        title = { Text("منوی بازی", color = c.txt, fontSize = 17.sp, fontWeight = FontWeight.Bold) },
-        text = {
-            Column(Modifier.fillMaxWidth()) {
-                MenuItem("ذخیره‌ی سریع", enabled = canSave, color = c.txt, onClick = onSave)
-                MenuItem("بارگذاری ذخیره", enabled = canSave, color = c.txt, onClick = onLoad)
-                MenuItem("شروع دوباره‌ی بازی", color = c.warn, onClick = onReset)
-                HorizontalDivider(color = c.line, modifier = Modifier.padding(vertical = 2.dp))
-                MenuItem(
-                    if (muted) "صدا: خاموش  ←  روشن کن" else "صدا: روشن  ←  خاموش کن",
-                    color = c.txt,
-                    onClick = onToggleMute,
-                )
-                MenuItem(
-                    if (haptics) "لرزش دسته: روشن  ←  خاموش کن" else "لرزش دسته: خاموش  ←  روشن کن",
-                    color = c.txt,
-                    onClick = onToggleHaptics,
-                )
-                MenuItem(
-                    if (stretch) "نسبت تصویر: کشیده  ←  اصلی" else "نسبت تصویر: اصلی  ←  کشیده",
-                    color = c.txt,
-                    onClick = onToggleStretch,
-                )
-                MenuItem(
-                    if (autoSave) "ذخیره‌ی خودکار: روشن  ←  خاموش کن" else "ذخیره‌ی خودکار: خاموش  ←  روشن کن",
-                    color = c.txt,
-                    onClick = onToggleAutoSave,
-                )
-                MenuItem("ویرایش چیدمان دسته", color = c.second, onClick = onEditLayout)
-                if (!canSave) {
-                    Text(
-                        "در بازی شبکه‌ای، ذخیره و بارگذاری غیرفعال است تا دو دستگاه هماهنگ بمانند.",
-                        color = c.sub,
-                        fontSize = 10.5.sp,
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
-                    )
-                }
-                if (message.isNotEmpty()) {
-                    Text(
-                        message,
-                        color = c.good,
-                        fontSize = 12.sp,
-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp),
-                    )
-                }
-            }
-        },
-        confirmButton = {
-            TextButton(onClick = onResume) { Text("ادامه", color = c.accent) }
-        },
-        dismissButton = {
-            TextButton(onClick = onExit) {
-                Text(if (canSave) "ذخیره و خروج" else "خروج", color = c.sub)
-            }
-        },
-    )
-}
-
-@Composable
-private fun MenuItem(
-    label: String,
-    color: Color,
-    enabled: Boolean = true,
-    onClick: () -> Unit,
-) {
-    TextButton(
-        onClick = onClick,
-        enabled = enabled,
-        modifier = Modifier.fillMaxWidth(),
-        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 2.dp),
-    ) {
-        Text(
-            label,
-            color = if (enabled) color else color.copy(alpha = 0.35f),
-            fontSize = 13.sp,
-            textAlign = TextAlign.Start,
-            modifier = Modifier.fillMaxWidth(),
-        )
-    }
-}
-
-/** دیالوگ اتصال شبکه‌ای LAN. */
-@Composable
-fun NetDialog(
-    onConnect: (Boolean, String) -> Unit,
-    onDismiss: () -> Unit,
-) {
-    val c = LocalAppColors.current
-    var ip by remember { mutableStateOf("192.168.1.100") }
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        containerColor = c.card,
-        title = { Text("بازی شبکه‌ای (LAN)", color = c.txt, fontSize = 16.sp) },
-        text = {
-            Column {
-                Text(
-                    "هر دو گوشی روی یک وای‌فای باشند و ROM یکسان داشته باشند. " +
-                        "میزبان منتظر می‌ماند و مهمان IP میزبان را وارد می‌کند.",
-                    color = c.sub,
-                    fontSize = 12.5.sp,
-                )
-                Spacer(Modifier.height(12.dp))
-                OutlinedTextField(
-                    value = ip,
-                    onValueChange = { ip = it },
-                    label = { Text("IP میزبان") },
-                    singleLine = true,
-                )
-            }
-        },
-        confirmButton = {
-            Row {
-                TextButton(onClick = { onConnect(true, "") }) { Text("میزبان", color = c.good) }
-                TextButton(onClick = { onConnect(false, ip) }) { Text("مهمان", color = c.second) }
-                TextButton(onClick = onDismiss) { Text("بستن", color = c.sub) }
-            }
-        },
-    )
 }

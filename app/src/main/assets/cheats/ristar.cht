@@ -1,0 +1,101 @@
+cheats = 25
+
+cheat0_desc = "انرژی/سلامتی بی‌نهایت"
+cheat0_code = "AJRA-JA60+AKRA-CA2A+AKWA-CA5N"
+cheat0_enable = false
+
+cheat1_desc = "نسوز شدن / آسیب‌ناپذیری"
+cheat1_code = "RYRA-J6Y0+RZRA-C6TA+RZWA-C6XN"
+cheat1_enable = false
+
+cheat2_desc = "جان بی‌نهایت"
+cheat2_code = "ALCT-AA9W"
+cheat2_enable = false
+
+cheat3_desc = "یادداشت مهم"
+cheat3_code = ""
+cheat3_enable = false
+
+cheat4_desc = "کد اصلی / مستر کد (Master Code)"
+cheat4_code = "ATBT-AA5G"
+cheat4_enable = false
+
+cheat5_desc = "نسوز شدن / آسیب‌ناپذیری"
+cheat5_code = "AABT-AEG4"
+cheat5_enable = false
+
+cheat6_desc = "نسوز شدن و انتخاب مرحله"
+cheat6_code = "AABT-ANG4"
+cheat6_enable = false
+
+cheat7_desc = "نسوز شدن، انتخاب مرحله و نمایش تمام آیتم‌های مخفی با ستاره آبی"
+cheat7_code = "AABT-B8G4"
+cheat7_enable = false
+
+cheat8_desc = "بازگشت دقیق به همان نقطه قبلی پس از مرحله ویژه (Special Stage)"
+cheat8_code = "BK8A-AA96"
+cheat8_enable = false
+
+cheat9_desc = "سلامتی بی‌نهایت (کد RAM)"
+cheat9_code = "FFC038:0004"
+cheat9_enable = false
+
+cheat10_desc = "جان بی‌نهایت (کد RAM)"
+cheat10_code = "FFE578:0063"
+cheat10_enable = false
+
+cheat11_desc = "تغییر دهنده وضعیت فعال‌سازی کدهای تقلب"
+cheat11_code = "FFFE04:0004"
+cheat11_enable = false
+
+cheat12_desc = "پرش ماه بلند با فرود کند"
+cheat12_code = "CBSA-CAA8"
+cheat12_enable = false
+
+cheat13_desc = "پرش ماه فوق‌العاده بلند با فرود کند"
+cheat13_code = "BKSA-CAA8"
+cheat13_enable = false
+
+cheat14_desc = "کد اصلی / مستر کد (بهبود یافته)"
+cheat14_code = "CABT-AA44"
+cheat14_enable = false
+
+cheat15_desc = "شروع بازی با تعداد مشخصی جان (قابل تغییر)"
+cheat15_code = "AZ5T-BA9E"
+cheat15_enable = false
+
+cheat16_desc = "ادامه بازی (Continue) با تعداد مشخصی جان (قابل تغییر)"
+cheat16_code = "AZFT-MA2C"
+cheat16_enable = false
+
+cheat17_desc = "شروع بازی با ۹ ادامه به جای ۵ (مشابه نسخه ژاپنی)"
+cheat17_code = "9V5T-BCAG+BF5T-AAAJ"
+cheat17_enable = false
+
+cheat18_desc = "نسوز شدن / آسیب‌ناپذیری (کد دوم)"
+cheat18_code = "RH0A-C6ZR"
+cheat18_enable = false
+
+cheat19_desc = "زمان بی‌نهایت (اتاق‌های بونوس/امتیازی)"
+cheat19_code = "AX7T-AA22+AX7T-AA4G"
+cheat19_enable = false
+
+cheat20_desc = "ادامه بازی (Continue) بی‌نهایت"
+cheat20_code = "AM9A-LA4E"
+cheat20_enable = false
+
+cheat21_desc = "فعال‌سازی حالت نسوز دیباگ (Debug Invincibility)"
+cheat21_code = "FFAEF1:00FF"
+cheat21_enable = false
+
+cheat22_desc = "غیرفعال‌سازی حالت نسوز دیباگ"
+cheat22_code = "FFAEF1:0000"
+cheat22_enable = false
+
+cheat23_desc = "فعال‌سازی حالت نسوز دیباگ (کد دوم)"
+cheat23_code = "F50A-CA4C"
+cheat23_enable = false
+
+cheat24_desc = "پریدن در میان آسمان (پرش چندباره)"
+cheat24_code = "AB0T-CC6N+8B0T-CCER+RF0T-C6YT"
+cheat24_enable = false

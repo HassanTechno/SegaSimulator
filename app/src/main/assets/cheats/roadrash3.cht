@@ -1,0 +1,485 @@
+cheats = 121
+
+cheat0_desc = "رد شدن از همه چیز (عبور از موانع)"
+cheat0_code = "R13A-C6ZY"
+cheat0_enable = false
+
+cheat1_desc = "رد شدن از همه چیز به جز دشمنان"
+cheat1_code = "AM4A-CA9A+AM4T-CA40+AM4T-CA62+AM4T-CA7G+AM5A-CA2J"
+cheat1_enable = false
+
+cheat2_desc = "پیست‌ها کاملاً مستقیم می‌شوند"
+cheat2_code = "AD8T-AR2T"
+cheat2_enable = false
+
+cheat3_desc = "کند کردن شدید سرعت بازی"
+cheat3_code = "AJ0T-CA6L"
+cheat3_enable = false
+
+cheat4_desc = "کند کردن اندک سرعت بازی"
+cheat4_code = "AJ0T-CA6L+AN0T-CAET"
+cheat4_enable = false
+
+cheat5_desc = "شروع بازی جدید با چماق"
+cheat5_code = "AE2A-AAC4"
+cheat5_enable = false
+
+cheat6_desc = "شتاب‌گیری بسیار سریع‌تر موتور اولیه (Perro 125) از حالت توقف کامل"
+cheat6_code = "N3MA-GABJ"
+cheat6_enable = false
+
+cheat7_desc = "شتاب‌گیری بسیار سریع‌تر موتور اولیه در دنده آخر (دنده ۶)"
+cheat7_code = "LKMA-GABW"
+cheat7_enable = false
+
+cheat8_desc = "افزایش حداکثر سرعت موتور اولیه به ۱۵۰ مایل بر ساعت (به جای ۱۲۱)"
+cheat8_code = "XBMA-HYK8"
+cheat8_enable = false
+
+cheat9_desc = "افزایش حداکثر سرعت موتور اولیه به ۲۰۰ مایل بر ساعت"
+cheat9_code = "EBMA-G6V8"
+cheat9_enable = false
+
+cheat10_desc = "افزایش عملکرد موتور بیش از حد معمول هنگام خرید ارتقای فنی"
+cheat10_code = "32XT-CT1N"
+cheat10_enable = false
+
+cheat11_desc = "افزایش عملکرد موتور بسیار بیشتر از حد معمول هنگام خرید ارتقای فنی"
+cheat11_code = "ZTXT-DFHN"
+cheat11_enable = false
+
+cheat12_desc = "افزایش عملکرد موتور فوق‌العاده بیشتر از حد معمول هنگام خرید ارتقای فنی"
+cheat12_code = "8JXT-CV9N"
+cheat12_enable = false
+
+cheat13_desc = "شروع موتور اولیه با ۸ نیترو (به جای صفر)"
+cheat13_code = "BBLA-GAGJ"
+cheat13_enable = false
+
+cheat14_desc = "فرمان‌پذیری بسیار سریع‌تر موتور اولیه (دور زدن تیزتر)"
+cheat14_code = "LBLA-GAGA"
+cheat14_enable = false
+
+cheat15_desc = "شروع بازی جدید با موتور مخفی (Wild Thing 2000)"
+cheat15_code = "B62A-AAAL"
+cheat15_enable = false
+
+cheat16_desc = "شروع بازی جدید با زنجیر"
+cheat16_code = "AJ2A-AAC4"
+cheat16_enable = false
+
+cheat17_desc = "شروع بازی جدید با دیلم (Crowbar)"
+cheat17_code = "AN2A-AAC4"
+cheat17_enable = false
+
+cheat18_desc = "شروع بازی جدید با گرز (Mace)"
+cheat18_code = "AT2A-AAC4"
+cheat18_enable = false
+
+cheat19_desc = "شروع بازی جدید با نانچیکو"
+cheat19_code = "AY2A-AAC4"
+cheat19_enable = false
+
+cheat20_desc = "شروع بازی جدید با قوطی‌های روغن"
+cheat20_code = "A22A-AAC4"
+cheat20_enable = false
+
+cheat21_desc = "شروع بازی جدید با شوکر برقی (Cattle Prod)"
+cheat21_code = "A62A-AAC4"
+cheat21_enable = false
+
+cheat22_desc = "شروع بازی جدید از مرحله ۲"
+cheat22_code = "AJ2A-AADL"
+cheat22_enable = false
+
+cheat23_desc = "شروع بازی جدید از مرحله ۳"
+cheat23_code = "AN2A-AADL"
+cheat23_enable = false
+
+cheat24_desc = "شروع بازی جدید از مرحله ۴"
+cheat24_code = "AT2A-AADL"
+cheat24_enable = false
+
+cheat25_desc = "شروع بازی جدید از مرحله ۵"
+cheat25_code = "AY2A-AADL"
+cheat25_enable = false
+
+cheat26_desc = "شروع بازی جدید از مرحله مخفی ۶"
+cheat26_code = "A22A-AADL"
+cheat26_enable = false
+
+cheat27_desc = "کد اصلی / مستر کد (Must Be Entered)"
+cheat27_code = "R0TB-86XJ"
+cheat27_enable = false
+
+cheat28_desc = "عدم دریافت آسیب هنگام برخورد با ماشین‌ها"
+cheat28_code = "ATXT-EA6N"
+cheat28_enable = false
+
+cheat29_desc = "نسوز شدن / آسیب‌ناپذیری بازیکن"
+cheat29_code = "PVAA-EA2R"
+cheat29_enable = false
+
+cheat30_desc = "نیترو بی‌نهایت"
+cheat30_code = "BA4A-CA6C"
+cheat30_enable = false
+
+cheat31_desc = "غیرفعال شدن نیترو"
+cheat31_code = "AA4A-CA6C"
+cheat31_enable = false
+
+cheat32_desc = "شروع بدون پول (۰ دلار)"
+cheat32_code = "AA2A-AAAC"
+cheat32_enable = false
+
+cheat33_desc = "شروع با ۵۰۰ دلار"
+cheat33_code = "GJ2A-AAAC"
+cheat33_enable = false
+
+cheat34_desc = "شروع با ۲,۰۰۰ دلار"
+cheat34_code = "3A2A-AAAC"
+cheat34_enable = false
+
+cheat35_desc = "شروع با ۵,۰۰۰ دلار"
+cheat35_code = "8T2A-ACAC"
+cheat35_enable = false
+
+cheat36_desc = "شروع با ۱۰,۰۰۰ دلار"
+cheat36_code = "7A2A-AGAC"
+cheat36_enable = false
+
+cheat37_desc = "شروع با ۵۰,۰۰۰ دلار"
+cheat37_code = "VA2A-BGAC"
+cheat37_enable = false
+
+cheat38_desc = "رایگان شدن تمام موتورها"
+cheat38_code = "A5TT-AA40"
+cheat38_enable = false
+
+cheat39_desc = "رایگان شدن تمام ارتقاها"
+cheat39_code = "AXVA-AA6J"
+cheat39_enable = false
+
+cheat40_desc = "عدم کسر پول بابت جریمه‌های پلیس"
+cheat40_code = "RFHT-C612"
+cheat40_enable = false
+
+cheat41_desc = "عدم کسر پول بابت تعمیرات موتور"
+cheat41_code = "RFJA-C6W6"
+cheat41_enable = false
+
+cheat42_desc = "قفل کردن حرکت تمام رانندگان هوش مصنوعی (CPU)"
+cheat42_code = "1HRT-C6TL+D9RT-CAAN+ADRT-CDJR+9WTV-9HJA+98TV-8AAC+0LTV-8WAE+AWTV-8R2G+JCTV-8ETJ+ALTV-8A2L+JGTV-9BTN+JCTV-9GJR+CLTV-8AAT+R0TV-86TW"
+cheat42_enable = false
+
+cheat43_desc = "کد اصلی / مستر کد (نسخه دوم)"
+cheat43_code = "R0TB-86YE"
+cheat43_enable = false
+
+cheat44_desc = "افتادن حریفان از موتور تنها با یک ضربه"
+cheat44_code = "AKAA-EA8C"
+cheat44_enable = false
+
+cheat45_desc = "کند شدن بقیه رانندگان برای برد آسان‌تر در مقام اول"
+cheat45_code = "WKRA-CEVJ"
+cheat45_enable = false
+
+cheat46_desc = "برد همیشگی در مقام اول + حذف پلیس‌های موتورسوار"
+cheat46_code = "WKRA-CEVJ+BJCA-EAC6"
+cheat46_enable = false
+
+cheat47_desc = "راه رفتن سریع‌تر راننده"
+cheat47_code = "4DTT-D8BW"
+cheat47_enable = false
+
+cheat48_desc = "راه رفتن (دویدن) بسیار سریع‌تر راننده"
+cheat48_code = "4DTT-DTKW"
+cheat48_enable = false
+
+cheat49_desc = "حذف کامل ترافیک (بدون ماشین) + حذف اکثر پلیس‌ها"
+cheat49_code = "A2KT-EA92"
+cheat49_enable = false
+
+cheat50_desc = "پول بی‌نهایت و بسیار زیاد (فقط جهت خرید ارتقاها)"
+cheat50_code = "FF746E:00FF+FF746E:00FF"
+cheat50_enable = false
+
+cheat51_desc = "عدم آسیب دیدن موتور"
+cheat51_code = "FF05D6:0000"
+cheat51_enable = false
+
+cheat52_desc = "سلامتی/جان بی‌نهایت"
+cheat52_code = "FF005C:0064"
+cheat52_enable = false
+
+cheat53_desc = "نیترو بی‌نهایت"
+cheat53_code = "FF0502:0003"
+cheat53_enable = false
+
+cheat54_desc = "هرگز از روی موتور پرت نمی‌شوید"
+cheat54_code = "FF0A23:00FF"
+cheat54_enable = false
+
+cheat55_desc = "حرکت خودکار با سرعت ۳۲۵ مایل بر ساعت"
+cheat55_code = "FF09C4:007F"
+cheat55_enable = false
+
+cheat56_desc = "فعال‌سازی کد تقلب دسته‌بازی ABRACADABRA"
+cheat56_code = "CJ3A-AA20"
+cheat56_enable = false
+
+cheat57_desc = "دریافت دیلم (Crowbar) با متوقف کردن بازی (Pause)"
+cheat57_code = "AR8A-CAE0+YL8A-CGE4"
+cheat57_enable = false
+
+cheat58_desc = "دریافت نانچیکو با متوقف کردن بازی (Pause)"
+cheat58_code = "A08A-CAE0+YL8A-CGE4"
+cheat58_enable = false
+
+cheat59_desc = "داشتن دائمی دیلم"
+cheat59_code = "AN8T-DA6N+AJ8T-CA6R"
+cheat59_enable = false
+
+cheat60_desc = "داشتن دائمی نانچیکو"
+cheat60_code = "AY8T-DA6N+AJ8T-CA6R"
+cheat60_enable = false
+
+cheat61_desc = "تغییر رنگ بازیکن به رنگ سایر حریفان"
+cheat61_code = "FF0A28:0002"
+cheat61_enable = false
+
+cheat62_desc = "تغییر دهنده پیست"
+cheat62_code = ""
+cheat62_enable = false
+
+cheat63_desc = "تغییر دهنده جهت حرکت ترافیک"
+cheat63_code = ""
+cheat63_enable = false
+
+cheat64_desc = "داشتن ۲۰ نیترو برای موتور Corsair 400"
+cheat64_code = "CVLA-GAG2"
+cheat64_enable = false
+
+cheat65_desc = "داشتن ۲۰ نیترو برای موتور Kamakazi 250"
+cheat65_code = "CVLA-GAHJ"
+cheat65_enable = false
+
+cheat66_desc = "داشتن ۲۰ نیترو برای موتور Banzai 450"
+cheat66_code = "CVLA-GAH2"
+cheat66_enable = false
+
+cheat67_desc = "داشتن ۲۰ نیترو برای موتور Ratzo 500"
+cheat67_code = "CVLT-GAAJ"
+cheat67_enable = false
+
+cheat68_desc = "داشتن ۲۰ نیترو برای موتور Stiletto 600"
+cheat68_code = "CVLT-GAA2"
+cheat68_enable = false
+
+cheat69_desc = "داشتن ۲۰ نیترو برای موتور Perro 250"
+cheat69_code = "CVLT-GABJ"
+cheat69_enable = false
+
+cheat70_desc = "داشتن ۲۰ نیترو برای موتور Kamakazi 750"
+cheat70_code = "CVLT-GAB2"
+cheat70_enable = false
+
+cheat71_desc = "داشتن ۲۰ نیترو برای موتور Diablo 750"
+cheat71_code = "CVLT-GACJ"
+cheat71_enable = false
+
+cheat72_desc = "داشتن ۲۰ نیترو برای موتور Corsair 600 N"
+cheat72_code = "CVLT-GADJ"
+cheat72_enable = false
+
+cheat73_desc = "داشتن ۲۰ نیترو برای موتور Kamakazi 750 N"
+cheat73_code = "CVLT-GAD2"
+cheat73_enable = false
+
+cheat74_desc = "داشتن ۲۰ نیترو برای موتور Banzai 750 N"
+cheat74_code = "CVLT-GAEJ"
+cheat74_enable = false
+
+cheat75_desc = "داشتن ۲۰ نیترو برای موتور Stiletto 900 N"
+cheat75_code = "CVLT-GAE2"
+cheat75_enable = false
+
+cheat76_desc = "داشتن ۲۰ نیترو برای موتور Diablo 1000 N"
+cheat76_code = "CVLT-GAFJ"
+cheat76_enable = false
+
+cheat77_desc = "داشتن ۲۰ نیترو برای موتور Wild Thing 2000"
+cheat77_code = "CVLT-GAF2"
+cheat77_enable = false
+
+cheat78_desc = "هیچ‌کس نمی‌تواند از شما سبقت بگیرد"
+cheat78_code = "FF09910001"
+cheat78_enable = false
+
+cheat79_desc = "حرکت بسیار کند تمام رانندگان و پلیس‌ها"
+cheat79_code = "FF0A44:0000+FF0B44:0000+FF0C44:0000+FF0D44:0000+FF0E44:0000+FF0F44:0000+FF1044:0000+FF1144:0000+FF0AC4:0000+FF0BC4:0000+FF0CC4:0000+FF0DC4:0000+FF0EC4:0000+FF0FC4:0000+FF10C4:0000+FF11C4:0000"
+cheat79_enable = false
+
+cheat80_desc = "همیشه مقام اول شدن در مسابقه"
+cheat80_code = "ABGA-DJ4A+AC1A-AA8T"
+cheat80_enable = false
+
+cheat81_desc = "ارتقای سطح (Level-up) همیشگی پس از هر مسابقه"
+cheat81_code = "AMDT-AA6A"
+cheat81_enable = false
+
+cheat82_desc = "بازیکن ۱ هرگز تصادف نمی‌کند"
+cheat82_code = "FF0A23:00FF"
+cheat82_enable = false
+
+cheat83_desc = "سلامتی بی‌نهایت موتور بازیکن ۱"
+cheat83_code = "FF05D7:0000"
+cheat83_enable = false
+
+cheat84_desc = "سلامتی/جان بی‌نهایت بازیکن ۱"
+cheat84_code = "FF0A0E:000A"
+cheat84_enable = false
+
+cheat85_desc = "نیترو بی‌نهایت بازیکن ۱"
+cheat85_code = "FF0503:0008"
+cheat85_enable = false
+
+cheat86_desc = "پول بی‌نهایت بازیکن ۱"
+cheat86_code = "FF746E:270F"
+cheat86_enable = false
+
+cheat87_desc = "بازیکن ۱ صاحب تمام ارتقاها می‌شود"
+cheat87_code = "FF0206:000F"
+cheat87_enable = false
+
+cheat88_desc = "گرز بی‌نهایت بازیکن ۱"
+cheat88_code = "FF03A7:000A"
+cheat88_enable = false
+
+cheat89_desc = "شوکر برقی بی‌نهایت بازیکن ۱"
+cheat89_code = "FF03A8:000A"
+cheat89_enable = false
+
+cheat90_desc = "قوطی روغن بی‌نهایت بازیکن ۱"
+cheat90_code = "FF03A9:000A"
+cheat90_enable = false
+
+cheat91_desc = "تغییر دهنده سلاح بازیکن ۱"
+cheat91_code = "FF03A3:0000"
+cheat91_enable = false
+
+cheat92_desc = "بازیکن ۲ هرگز تصادف نمی‌کند"
+cheat92_code = "FF0EA3:00FF"
+cheat92_enable = false
+
+cheat93_desc = "سلامتی بی‌نهایت موتور بازیکن ۲"
+cheat93_code = "FF05DB:0000"
+cheat93_enable = false
+
+cheat94_desc = "سلامتی/جان بی‌نهایت بازیکن ۲"
+cheat94_code = "FF0E8E:000A"
+cheat94_enable = false
+
+cheat95_desc = "نیترو بی‌نهایت بازیکن ۲"
+cheat95_code = "FF0513:0008"
+cheat95_enable = false
+
+cheat96_desc = "پول بی‌نهایت بازیکن ۲"
+cheat96_code = "FF7470:270F"
+cheat96_enable = false
+
+cheat97_desc = "بازیکن ۲ صاحب تمام ارتقاها می‌شود"
+cheat97_code = "FF0207:000F"
+cheat97_enable = false
+
+cheat98_desc = "گرز بی‌نهایت بازیکن ۲"
+cheat98_code = "FF03AB:000A"
+cheat98_enable = false
+
+cheat99_desc = "قوطی روغن بی‌نهایت بازیکن ۲"
+cheat99_code = "FF03AC:000A"
+cheat99_enable = false
+
+cheat100_desc = "شوکر برقی بی‌نهایت بازیکن ۲"
+cheat100_code = "FF03AD:000A"
+cheat100_enable = false
+
+cheat101_desc = "تغییر دهنده سلاح بازیکن ۲"
+cheat101_code = "FF03A5:0000"
+cheat101_enable = false
+
+cheat102_desc = "تغییر دهنده مرحله بازیکن ۱"
+cheat102_code = "FF7463:0001"
+cheat102_enable = false
+
+cheat103_desc = "تغییر دهنده مرحله بازیکن ۲"
+cheat103_code = "FF7465:0001"
+cheat103_enable = false
+
+cheat104_desc = "موتور بازیکن ۱ می‌تواند به حداکثر سرعت ممکن برسد"
+cheat104_code = "FF09CB:0001"
+cheat104_enable = false
+
+cheat105_desc = "موتور بازیکن ۲ می‌تواند به حداکثر سرعت ممکن برسد"
+cheat105_code = "FF0E4B:0001"
+cheat105_enable = false
+
+cheat106_desc = "متوقف کردن تایمر"
+cheat106_code = "FF09A1:0000"
+cheat106_enable = false
+
+cheat107_desc = "زمان بی‌نهایت"
+cheat107_code = "AA0A-CA90"
+cheat107_enable = false
+
+cheat108_desc = "استفاده بی‌نهایت از گرز"
+cheat108_code = "AWAA-EA7G+ACAA-EA7N"
+cheat108_enable = false
+
+cheat109_desc = "استفاده بی‌نهایت از شوکر برقی"
+cheat109_code = "AWAT-EA2E+ACAT-EA2L"
+cheat109_enable = false
+
+cheat110_desc = "استفاده بی‌نهایت از قوطی روغن"
+cheat110_code = "AWAT-EA5C+ACAT-EA5J"
+cheat110_enable = false
+
+cheat111_desc = "داشتن دائمی چماق"
+cheat111_code = "AE8T-DA6N+AJ8T-CA6R"
+cheat111_enable = false
+
+cheat112_desc = "داشتن دائمی زنجیر"
+cheat112_code = "AJ8T-DA6N+AJ8T-CA6R"
+cheat112_enable = false
+
+cheat113_desc = "داشتن دائمی گرز همراه با استفاده بی‌نهایت"
+cheat113_code = "AT8T-DA6N+AJ8T-CA6R+AWAA-EA7G+ACAA-EA7N"
+cheat113_enable = false
+
+cheat114_desc = "داشتن دائمی قوطی روغن همراه با استفاده بی‌نهایت"
+cheat114_code = "A28T-DA6N+AJ8T-CA6R+AWAT-EA5C+ACAT-EA5J"
+cheat114_enable = false
+
+cheat115_desc = "داشتن دائمی شوکر برقی همراه با استفاده بی‌نهایت"
+cheat115_code = "A68T-DA6N+AJ8T-CA6R+AWAT-EA2E+ACAT-EA2L"
+cheat115_enable = false
+
+cheat116_desc = "تغییر دهنده موتور بازیکن ۱"
+cheat116_code = "FF749D:0000"
+cheat116_enable = false
+
+cheat117_desc = "تغییر دهنده موتور بازیکن ۲"
+cheat117_code = "FF749F:0000"
+cheat117_enable = false
+
+cheat118_desc = "عدم توانایی پلیس در دستگیری شما"
+cheat118_code = "AD1T-CA84"
+cheat118_enable = false
+
+cheat119_desc = "کاهش آسیب دیدن موتور"
+cheat119_code = "KAXA-EV9E"
+cheat119_enable = false
+
+cheat120_desc = "عدم آسیب دیدن موتور"
+cheat120_code = "AAXA-FA9E"
+cheat120_enable = false

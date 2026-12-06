@@ -1,0 +1,373 @@
+cheats = 93
+
+cheat0_desc = "زمان هر راند ۱ دقیقه"
+cheat0_code = "BJ6A-ACD6"
+cheat0_enable = false
+
+cheat1_desc = "زمان هر راند ۲ دقیقه"
+cheat1_code = "BJ6A-AED6"
+cheat1_enable = false
+
+cheat2_desc = "زمان هر راند ۴ دقیقه"
+cheat2_code = "BJ6A-AJD6"
+cheat2_enable = false
+
+cheat3_desc = "زمان هر راند ۶ دقیقه"
+cheat3_code = "BJ6A-AND6"
+cheat3_enable = false
+
+cheat4_desc = "زمان هر راند ۹ دقیقه"
+cheat4_code = "BJ6A-AWD6"
+cheat4_enable = false
+
+cheat5_desc = "زمان راند بی‌نهایت (پیروزی فقط با ناک‌اوت)"
+cheat5_code = "CTXT-AA46"
+cheat5_enable = false
+
+cheat6_desc = "تعداد راند بی‌نهایت (پیروزی فقط با ناک‌اوت)"
+cheat6_code = "AJ4T-AA2A"
+cheat6_enable = false
+
+cheat7_desc = "تنظیم دلخواه ویژگی‌ها / قدرت‌ها هنگام ساخت بوکسور جدید"
+cheat7_code = "RH7A-A6YA"
+cheat7_enable = false
+
+cheat8_desc = "عدم کاهش ویژگی‌ها / قدر‌ت‌ها پس از مسابقه"
+cheat8_code = "RH9A-A6TE"
+cheat8_enable = false
+
+cheat9_desc = "انتخاب نامحدود آیتم‌های تمرینی"
+cheat9_code = "RH9T-A6VN+BM9T-AA9W"
+cheat9_enable = false
+
+cheat10_desc = "زمان بی‌نهایت"
+cheat10_code = "ANXT-AACN"
+cheat10_enable = false
+
+cheat11_desc = "طراحی‌شده فقط برای کنسول‌های NTSC Genesis"
+cheat11_code = "AEBT-AATW"
+cheat11_enable = false
+
+cheat12_desc = "حذف صورت بازیکن دوم (هنگام مبارزه)"
+cheat12_code = "BBAA-BALT"
+cheat12_enable = false
+
+cheat13_desc = "رد کردن خودکار معرفی «Ready to Rumble»"
+cheat13_code = "BADT-AAMT"
+cheat13_enable = false
+
+cheat14_desc = "حذف آخرین حرف از نام هر دو بوکسور"
+cheat14_code = "TBAT-AAER"
+cheat14_enable = false
+
+cheat15_desc = "گلیچ شدن طناب‌های رینگ هنگام کری‌خوانی بوکسورهای جثه‌کوچک"
+cheat15_code = ""
+cheat15_enable = false
+
+cheat16_desc = "تغییر دهنده حریف رتبه‌بندی‌شده در حالت Career"
+cheat16_code = ""
+cheat16_enable = false
+
+cheat17_desc = "تغییر دهنده حریف رتبه‌بندی‌شده در حالت تورنمنت"
+cheat17_code = ""
+cheat17_enable = false
+
+cheat18_desc = "تغییر دهنده تعداد راندهای مسابقه"
+cheat18_code = ""
+cheat18_enable = false
+
+cheat19_desc = "تغییر دهنده دقیقه زمان بی‌نهایت راند"
+cheat19_code = ""
+cheat19_enable = false
+
+cheat20_desc = "تغییر دهنده ثانیه زمان بی‌نهایت راند"
+cheat20_code = ""
+cheat20_enable = false
+
+cheat21_desc = "تغییر دهنده اندام / بدن هنگام ساخت Career جدید"
+cheat21_code = ""
+cheat21_enable = false
+
+cheat22_desc = "تغییر دهنده چهره / سر هنگام ساخت Career جدید"
+cheat22_code = ""
+cheat22_enable = false
+
+cheat23_desc = "تغییر دهنده رنگ پوست هنگام ساخت Career جدید"
+cheat23_code = ""
+cheat23_enable = false
+
+cheat24_desc = "تغییر دهنده رنگ شورت ورزشی هنگام ساخت Career جدید"
+cheat24_code = ""
+cheat24_enable = false
+
+cheat25_desc = "تغییر دهنده رنگ مو هنگام ساخت Career جدید"
+cheat25_code = ""
+cheat25_enable = false
+
+cheat26_desc = "قدرت بسیار فراتر از حد مجاز"
+cheat26_code = ""
+cheat26_enable = false
+
+cheat27_desc = "سرعت بسیار فراتر از حد مجاز"
+cheat27_code = ""
+cheat27_enable = false
+
+cheat28_desc = "استقامت بسیار فراتر از حد مجاز"
+cheat28_code = ""
+cheat28_enable = false
+
+cheat29_desc = "حالت سرعت بالا (Fast Mode)"
+cheat29_code = "KFKA-AACC"
+cheat29_enable = false
+
+cheat30_desc = "ضربه زدن به کامپیوتر / CPU از هر نقطه صفحه"
+cheat30_code = "JVJA-AAXA"
+cheat30_enable = false
+
+cheat31_desc = "بازیکن اول نسوز است و از هر جایی ضربه می‌زند"
+cheat31_code = "3ZCT-B3LC"
+cheat31_enable = false
+
+cheat32_desc = "بازیکن دوم نسوز است و از هر جایی ضربه می‌زند"
+cheat32_code = "33CT-BZLC"
+cheat32_enable = false
+
+cheat33_desc = "از کار افتادن دفاع / بلاک"
+cheat33_code = "E3CT-AA74"
+cheat33_enable = false
+
+cheat34_desc = "قدرت بی‌نهایت (کد RAM)"
+cheat34_code = "FFF1A0:0D80"
+cheat34_enable = false
+
+cheat35_desc = "سرعت بی‌نهایت (کد RAM)"
+cheat35_code = "FFF1A2:0D80"
+cheat35_enable = false
+
+cheat36_desc = "استقامت بی‌نهایت (کد RAM)"
+cheat36_code = "FFF1A4:0D80"
+cheat36_enable = false
+
+cheat37_desc = "دور زدن قفل منطقه‌ای (Regional Lockout)"
+cheat37_code = "EAAT-AL1T"
+cheat37_enable = false
+
+cheat38_desc = "دور زدن قفل منطقه‌ای (روش دوم)"
+cheat38_code = "EAAT-AY1T"
+cheat38_enable = false
+
+cheat39_desc = "غیرقابل ناک‌اوت یا گیج شدن (Stun) هنگام ضربه خوردن"
+cheat39_code = "AVJA-AA2J"
+cheat39_enable = false
+
+cheat40_desc = "حذف صحنه معرفی ابتدای بازی"
+cheat40_code = "AATA-AA1N"
+cheat40_enable = false
+
+cheat41_desc = "کد رنگ ۱"
+cheat41_code = "8JXA-AASJ"
+cheat41_enable = false
+
+cheat42_desc = "مشت‌های فوق‌العاده قوی برای هر دو بازیکن"
+cheat42_code = "AASA-AAA2"
+cheat42_enable = false
+
+cheat43_desc = "پیروزی همیشگی در مبارزه"
+cheat43_code = "AAYA-AA3R"
+cheat43_enable = false
+
+cheat44_desc = "مبارزه سریع فقط برای بوکسورهای ساخته‌شده"
+cheat44_code = "AART-AAT0"
+cheat44_enable = false
+
+cheat45_desc = "تغییر دهنده رتبه ۱"
+cheat45_code = ""
+cheat45_enable = false
+
+cheat46_desc = "تغییر دهنده رتبه ۲"
+cheat46_code = ""
+cheat46_enable = false
+
+cheat47_desc = "تغییر دهنده رتبه ۳"
+cheat47_code = ""
+cheat47_enable = false
+
+cheat48_desc = "تغییر دهنده رتبه ۴"
+cheat48_code = ""
+cheat48_enable = false
+
+cheat49_desc = "تغییر دهنده رتبه ۵"
+cheat49_code = ""
+cheat49_enable = false
+
+cheat50_desc = "تغییر دهنده رتبه ۶"
+cheat50_code = ""
+cheat50_enable = false
+
+cheat51_desc = "تغییر دهنده رتبه ۷"
+cheat51_code = ""
+cheat51_enable = false
+
+cheat52_desc = "تغییر دهنده رتبه ۸"
+cheat52_code = ""
+cheat52_enable = false
+
+cheat53_desc = "تغییر دهنده رتبه ۹"
+cheat53_code = ""
+cheat53_enable = false
+
+cheat54_desc = "تغییر دهنده رتبه ۱۰"
+cheat54_code = ""
+cheat54_enable = false
+
+cheat55_desc = "تغییر دهنده رتبه ۱۱"
+cheat55_code = ""
+cheat55_enable = false
+
+cheat56_desc = "تغییر دهنده رتبه ۱۲"
+cheat56_code = ""
+cheat56_enable = false
+
+cheat57_desc = "تغییر دهنده رتبه ۱۳"
+cheat57_code = ""
+cheat57_enable = false
+
+cheat58_desc = "تغییر دهنده رتبه ۱۴"
+cheat58_code = ""
+cheat58_enable = false
+
+cheat59_desc = "تغییر دهنده رتبه ۱۵"
+cheat59_code = ""
+cheat59_enable = false
+
+cheat60_desc = "تغییر دهنده رتبه ۱۶"
+cheat60_code = ""
+cheat60_enable = false
+
+cheat61_desc = "تغییر دهنده رتبه ۱۷"
+cheat61_code = ""
+cheat61_enable = false
+
+cheat62_desc = "تغییر دهنده رتبه ۱۸"
+cheat62_code = ""
+cheat62_enable = false
+
+cheat63_desc = "تغییر دهنده رتبه ۱۹"
+cheat63_code = ""
+cheat63_enable = false
+
+cheat64_desc = "تغییر دهنده رتبه ۲۰"
+cheat64_code = ""
+cheat64_enable = false
+
+cheat65_desc = "تغییر دهنده رتبه ۲۱"
+cheat65_code = ""
+cheat65_enable = false
+
+cheat66_desc = "تغییر دهنده رتبه ۲۲"
+cheat66_code = ""
+cheat66_enable = false
+
+cheat67_desc = "تغییر دهنده رتبه ۲۳"
+cheat67_code = ""
+cheat67_enable = false
+
+cheat68_desc = "تغییر دهنده رتبه ۲۴"
+cheat68_code = ""
+cheat68_enable = false
+
+cheat69_desc = "تغییر دهنده رتبه ۲۵"
+cheat69_code = ""
+cheat69_enable = false
+
+cheat70_desc = "تغییر دهنده رتبه ۲۶"
+cheat70_code = ""
+cheat70_enable = false
+
+cheat71_desc = "تغییر دهنده رتبه ۲۷"
+cheat71_code = ""
+cheat71_enable = false
+
+cheat72_desc = "تغییر دهنده رتبه ۲۸"
+cheat72_code = ""
+cheat72_enable = false
+
+cheat73_desc = "تغییر دهنده رتبه ۲۹"
+cheat73_code = ""
+cheat73_enable = false
+
+cheat74_desc = "تغییر دهنده رتبه ۳۰"
+cheat74_code = ""
+cheat74_enable = false
+
+cheat75_desc = "تغییر دهنده چهره / سر بازیکن اول"
+cheat75_code = ""
+cheat75_enable = false
+
+cheat76_desc = "دو نفره شدن تمام حالت‌های بازی (کد RAM)"
+cheat76_code = "FFFDE7:0001"
+cheat76_enable = false
+
+cheat77_desc = "تغییر دهنده نوع اندام / بدن بازیکن دوم"
+cheat77_code = ""
+cheat77_enable = false
+
+cheat78_desc = "تغییر دهنده حداکثر تعداد راندها در تنظیمات"
+cheat78_code = ""
+cheat78_enable = false
+
+cheat79_desc = "مبارزه همیشگی با حریف رتبه‌بندی‌شده انتخاب‌شده"
+cheat79_code = ""
+cheat79_enable = false
+
+cheat80_desc = "تغییر دهنده چهره / سر بازیکن دوم"
+cheat80_code = ""
+cheat80_enable = false
+
+cheat81_desc = "فعال‌سازی انتخاب تمام آیتم‌های تمرینی (کد RAM)"
+cheat81_code = "FFF951:0008"
+cheat81_enable = false
+
+cheat82_desc = "پایان راندها تنها در چند ثانیه (کد RAM)"
+cheat82_code = "FFF039:0000"
+cheat82_enable = false
+
+cheat83_desc = "زمین نخوردن بازیکن اول و تحمل آسیب بسیار زیاد (کد RAM)"
+cheat83_code = "FFF112:0001"
+cheat83_enable = false
+
+cheat84_desc = "زمین نخوردن بازیکن دوم و تحمل آسیب بسیار زیاد (کد RAM)"
+cheat84_code = "FFF1F2:0001"
+cheat84_enable = false
+
+cheat85_desc = "عدم بازیابی سلامتی بازیکن اول (کد RAM)"
+cheat85_code = "FFF118:0000"
+cheat85_enable = false
+
+cheat86_desc = "عدم بازیابی سلامتی بازیکن دوم (کد RAM)"
+cheat86_code = "FFF1F8:0000"
+cheat86_enable = false
+
+cheat87_desc = "مبارزه با هر حریف رتبه‌بندی‌شده در حالت Career (کد RAM)"
+cheat87_code = "FFF1AA:001E"
+cheat87_enable = false
+
+cheat88_desc = "سلامتی بی‌نهایت بازیکن اول (کد RAM)"
+cheat88_code = "FFF112:0999"
+cheat88_enable = false
+
+cheat89_desc = "سلامتی بی‌نهایت بازیکن دوم (کد RAM)"
+cheat89_code = "FFF1F2:0999"
+cheat89_enable = false
+
+cheat90_desc = "قفل کردن / متوقف کردن تایمر (کد RAM)"
+cheat90_code = "FFF03A:0024"
+cheat90_enable = false
+
+cheat91_desc = "ورود به منوی مخفی چیت قبل از هر مبارزه"
+cheat91_code = "ATJA-CA58"
+cheat91_enable = false
+
+cheat92_desc = "مشکی شدن پس‌زمینه صفحه عنوان (Title Screen)"
+cheat92_code = ""
+cheat92_enable = false

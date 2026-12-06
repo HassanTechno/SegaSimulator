@@ -1,0 +1,153 @@
+cheats = 38
+
+cheat0_desc = "کد اصلی / مستر کد (Master Code) -- حتماً باید وارد شود"
+cheat0_code = "DAGT-AA8C"
+cheat0_enable = false
+
+cheat1_desc = "جان بی‌نهایت در طول مراحل (ماموریت‌ها)"
+cheat1_code = "CKET-AA44"
+cheat1_enable = false
+
+cheat2_desc = "جان بی‌نهایت در نبردهای بونوس (امتیازی)"
+cheat2_code = "CJ1A-AA22"
+cheat2_enable = false
+
+cheat3_desc = "شروع بازی با ۷ جان"
+cheat3_code = "A2GT-AAH4"
+cheat3_enable = false
+
+cheat4_desc = "شروع بازی با ۹ جان"
+cheat4_code = "BAGT-AAH4"
+cheat4_enable = false
+
+cheat5_desc = "شروع بازی با ۱۰ جان"
+cheat5_code = "BEGT-AAH4"
+cheat5_enable = false
+
+cheat6_desc = "تیر تیرکمان بی‌نهایت"
+cheat6_code = "ABEA-BE4A"
+cheat6_enable = false
+
+cheat7_desc = "هر آیتم A برابر با ۱ تیر کمان"
+cheat7_code = "AGNA-AAHG"
+cheat7_enable = false
+
+cheat8_desc = "هر آیتم A برابر با ۳ تیر کمان"
+cheat8_code = "ARNA-AAHG"
+cheat8_enable = false
+
+cheat9_desc = "هر آیتم A برابر با ۷ تیر کمان"
+cheat9_code = "A8NA-AAHG"
+cheat9_enable = false
+
+cheat10_desc = "هر آیتم A برابر با ۱۰ تیر کمان"
+cheat10_code = "CCNA-AAHG"
+cheat10_enable = false
+
+cheat11_desc = "بمب‌های زمانی بی‌نهایت"
+cheat11_code = "ABEA-BE84"
+cheat11_enable = false
+
+cheat12_desc = "هر آیتم B برابر با ۱ بمب زمانی"
+cheat12_code = "AGNA-AAGW"
+cheat12_enable = false
+
+cheat13_desc = "هر آیتم B برابر با ۵ بمب زمانی"
+cheat13_code = "A0NA-AAGW"
+cheat13_enable = false
+
+cheat14_desc = "هر آیتم B برابر با ۷ بمب زمانی"
+cheat14_code = "A8NA-AAGW"
+cheat14_enable = false
+
+cheat15_desc = "هر آیتم B برابر با ۱۰ بمب زمانی"
+cheat15_code = "CCNA-AAGW"
+cheat15_enable = false
+
+cheat16_desc = "۳۰ ثانیه زمان برای فرار از زندان (ماموریت ۲)"
+cheat16_code = "GCCT-AAGC"
+cheat16_enable = false
+
+cheat17_desc = "۶۰ ثانیه زمان برای فرار از زندان (ماموریت ۲)"
+cheat17_code = "NCCT-AAGC"
+cheat17_enable = false
+
+cheat18_desc = "۹۰ ثانیه زمان برای فرار از زندان (ماموریت ۲)"
+cheat18_code = "WCCT-AAGC"
+cheat18_enable = false
+
+cheat19_desc = "جان بی‌نهایت (کد ترکیبی)"
+cheat19_code = "CKET-AA42+CJ1A-AA22"
+cheat19_enable = false
+
+cheat20_desc = "مهمات بی‌نهایت برای تمامی سلاح‌ها"
+cheat20_code = "AKEA-AA44+AKEA-AA9R"
+cheat20_enable = false
+
+cheat21_desc = "۱۵۰ ثانیه زمان برای فرار از زندان (ماموریت ۲)"
+cheat21_code = "LCCT-ACGC+LCCT-ACG8"
+cheat21_enable = false
+
+cheat22_desc = "۱۸۰ ثانیه زمان برای فرار از زندان (ماموریت ۲)"
+cheat22_code = "TCCT-ACGC+TCCT-ACG8"
+cheat22_enable = false
+
+cheat23_desc = "۲۴۰ ثانیه زمان برای فرار از زندان (ماموریت ۲)"
+cheat23_code = "JCCT-AEGC+JCCT-AEG8"
+cheat23_enable = false
+
+cheat24_desc = "۳۰۰ ثانیه زمان برای فرار از زندان (ماموریت ۲)"
+cheat24_code = "ACCT-AGGC+ACCT-AGG8"
+cheat24_enable = false
+
+cheat25_desc = "تعداد بسیار زیاد جان"
+cheat25_code = "2AVA-B2NA"
+cheat25_enable = false
+
+cheat26_desc = "جان بی‌نهایت (کد RAM)"
+cheat26_code = "FFC102:000A"
+cheat26_enable = false
+
+cheat27_desc = "آیتم‌ها و تجهیزات بی‌نهایت"
+cheat27_code = "FFC108:FFFF"
+cheat27_enable = false
+
+cheat28_desc = "نسوز شدن / آسیب‌ناپذیری"
+cheat28_code = "FFD02C:00FF"
+cheat28_enable = false
+
+cheat29_desc = "نسوز شدن (غیرفعال‌سازی تشخیص برخورد و آسیب)"
+cheat29_code = "RZRA-A612"
+cheat29_enable = false
+
+cheat30_desc = "جان بی‌نهایت برای غول‌ها / باس‌ها"
+cheat30_code = "AA1A-AAA0"
+cheat30_enable = false
+
+cheat31_desc = "جان بی‌نهایت (کد دوم)"
+cheat31_code = "ABET-AAC4"
+cheat31_enable = false
+
+cheat32_desc = "عبور از دیوارها، صخره‌ها، کامیون‌ها و موانع"
+cheat32_code = "RZBT-A6W2+RZBA-A6ZL"
+cheat32_enable = false
+
+cheat33_desc = "عبور تیرهای مسلسل از دیوارها، صخره‌ها و موانع"
+cheat33_code = "J35T-AA4T"
+cheat33_enable = false
+
+cheat34_desc = "عبور تیرهای تیرکمان از دیوارها، صخره‌ها و موانع"
+cheat34_code = "AB6A-AA8L"
+cheat34_enable = false
+
+cheat35_desc = "متوقف کردن زمان"
+cheat35_code = "FFC1C1:0119"
+cheat35_enable = false
+
+cheat36_desc = "تیرکمان همیشه شارژ شده (تیر پرقدرت دائمی)"
+cheat36_code = "FFC02F:0017"
+cheat36_enable = false
+
+cheat37_desc = "انفجار فوری بمب‌ها (بمب‌های ۱ ثانیه‌ای)"
+cheat37_code = "FFD064:0000+FFD0A4:0000+FFD0E4:0000"
+cheat37_enable = false

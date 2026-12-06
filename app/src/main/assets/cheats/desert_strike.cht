@@ -1,0 +1,325 @@
+cheats = 81
+
+cheat0_desc = "کد اصلی (Master Code) -- حتماً باید وارد شود"
+cheat0_code = "RH9T-860E"
+cheat0_enable = false
+
+cheat1_desc = "شروع با ۱ جان به جای ۳ جان"
+cheat1_code = "AE1A-AADC"
+cheat1_enable = false
+
+cheat2_desc = "شروع با ۲ جان"
+cheat2_code = "AJ1A-AADC"
+cheat2_enable = false
+
+cheat3_desc = "شروع با ۵ جان"
+cheat3_code = "AY1A-AADC"
+cheat3_enable = false
+
+cheat4_desc = "شروع با ۹ جان"
+cheat4_code = "BE1A-AADC"
+cheat4_enable = false
+
+cheat5_desc = "جان بی‌نهایت"
+cheat5_code = "D3ZA-AA7E"
+cheat5_enable = false
+
+cheat6_desc = "ظرفیت مسلسل ۶۰۰ تیر به جای ۱۱۷۸ تیر"
+cheat6_code = "MBST-WEEN"
+cheat6_enable = false
+
+cheat7_desc = "ظرفیت مسلسل ۲۰۰۰ تیر"
+cheat7_code = "4BST-WREN"
+cheat7_enable = false
+
+cheat8_desc = "ظرفیت مسلسل ۵۰۰۰ تیر"
+cheat8_code = "VBST-XGEN"
+cheat8_enable = false
+
+cheat9_desc = "قدرت آسیب مسلسل ۲ واحد به جای ۳ واحد"
+cheat9_code = "AKST-WAER"
+cheat9_enable = false
+
+cheat10_desc = "قدرت آسیب مسلسل ۶ واحد"
+cheat10_code = "A3ST-WAER"
+cheat10_enable = false
+
+cheat11_desc = "قدرت آسیب مسلسل ۱۲ واحد"
+cheat11_code = "BVST-WAER"
+cheat11_enable = false
+
+cheat12_desc = "ظرفیت راکت هایدرا ۲۰ عدد به جای ۳۸ عدد"
+cheat12_code = "CVST-WAFL"
+cheat12_enable = false
+
+cheat13_desc = "ظرفیت راکت هایدرا ۱۰۰ عدد"
+cheat13_code = "NVST-WAFL"
+cheat13_enable = false
+
+cheat14_desc = "ظرفیت راکت هایدرا ۳۰۰ عدد"
+cheat14_code = "FVST-WCFL"
+cheat14_enable = false
+
+cheat15_desc = "قدرت آسیب راکت هایدرا ۱۰ واحد به جای ۲۵ واحد"
+cheat15_code = "BKST-WAFN"
+cheat15_enable = false
+
+cheat16_desc = "قدرت آسیب راکت هایدرا ۵۰ واحد"
+cheat16_code = "GKST-WAFN"
+cheat16_enable = false
+
+cheat17_desc = "قدرت آسیب راکت هایدرا ۱۰۰ واحد"
+cheat17_code = "NVST-WAFN"
+cheat17_enable = false
+
+cheat18_desc = "ظرفیت موشک هل‌فایر ۴ عدد به جای ۸ عدد"
+cheat18_code = "AVST-WAGJ"
+cheat18_enable = false
+
+cheat19_desc = "ظرفیت موشک هل‌فایر ۲۵ عدد"
+cheat19_code = "DFST-WAGJ"
+cheat19_enable = false
+
+cheat20_desc = "ظرفیت موشک هل‌فایر ۹۹ عدد"
+cheat20_code = "NPST-WAGJ"
+cheat20_enable = false
+
+cheat21_desc = "قدرت آسیب موشک هل‌فایر ۵۰ واحد به جای ۱۰۰ واحد"
+cheat21_code = "GKST-WAGL"
+cheat21_enable = false
+
+cheat22_desc = "قدرت آسیب موشک هل‌فایر ۲۰۰ واحد"
+cheat22_code = "3BST-WAGL"
+cheat22_enable = false
+
+cheat23_desc = "قدرت آسیب موشک هل‌فایر ۴۰۰ واحد"
+cheat23_code = "WBST-WCGL"
+cheat23_enable = false
+
+cheat24_desc = "ظرفیت بی‌نهایت برای تمامی سلاح‌ها"
+cheat24_code = "AMLT-AA44"
+cheat24_enable = false
+
+cheat25_desc = "ظرفیت سوخت ۵۰ واحد به جای ۱۰۰ واحد"
+cheat25_code = "GKET-AAAC"
+cheat25_enable = false
+
+cheat26_desc = "ظرفیت سوخت ۲۰۰ واحد"
+cheat26_code = "3BET-AAAC"
+cheat26_enable = false
+
+cheat27_desc = "ظرفیت سوخت ۵۰۰ واحد"
+cheat27_code = "8VET-ACAC"
+cheat27_enable = false
+
+cheat28_desc = "مصرف سوخت سریع‌تر بالگرد"
+cheat28_code = "AVET-AAF8"
+cheat28_enable = false
+
+cheat29_desc = "مصرف سوخت کندتر بالگرد"
+cheat29_code = "AFET-AAF8"
+cheat29_enable = false
+
+cheat30_desc = "مصرف سوخت صفر (سوخت تمام نمی‌شود)"
+cheat30_code = "ABET-AAF8"
+cheat30_enable = false
+
+cheat31_desc = "حداکثر زره ۳۰۰ واحد به جای ۶۰۰ واحد"
+cheat31_code = "FVET-ACGT"
+cheat31_enable = false
+
+cheat32_desc = "حداکثر زره ۱۲۰۰ واحد"
+cheat32_code = "0BET-AJGT"
+cheat32_enable = false
+
+cheat33_desc = "حداکثر زره ۲۵۰۰ واحد"
+cheat33_code = "2VET-AWGT"
+cheat33_enable = false
+
+cheat34_desc = "ظرفیت حمل مسافر ۱ نفر به جای ۶ نفر"
+cheat34_code = "AHSA-AAFR"
+cheat34_enable = false
+
+cheat35_desc = "ظرفیت حمل مسافر ۳ نفر"
+cheat35_code = "ASSA-AAFR"
+cheat35_enable = false
+
+cheat36_desc = "ظرفیت حمل مسافر ۱۰ نفر"
+cheat36_code = "BMSA-AAFR"
+cheat36_enable = false
+
+cheat37_desc = "جعبه صلیب سرخ حاوی ۲ جان اضافی به جای ۱ جان"
+cheat37_code = "SHRA-BJYR"
+cheat37_enable = false
+
+cheat38_desc = "جعبه صلیب سرخ حاوی ۴ جان اضافی"
+cheat38_code = "SHRA-BTYR"
+cheat38_enable = false
+
+cheat39_desc = "جعبه صلیب سرخ بدون جان اضافی (پوچ)"
+cheat39_code = "AXRA-AA6R"
+cheat39_enable = false
+
+cheat40_desc = "شروع از عملیات (کمپین) ۲"
+cheat40_code = "AE1A-AAGG"
+cheat40_enable = false
+
+cheat41_desc = "شروع از عملیات (کمپین) ۳"
+cheat41_code = "AJ1A-AAGG"
+cheat41_enable = false
+
+cheat42_desc = "شروع از عملیات (کمپین) ۴"
+cheat42_code = "AN1A-AAGG"
+cheat42_enable = false
+
+cheat43_desc = "زره بی‌نهایت"
+cheat43_code = "BLXT-AA2N+R0RT-A6TT"
+cheat43_enable = false
+
+cheat44_desc = "نسوز شدن (Invincibility)"
+cheat44_code = "R0XT-A6TN"
+cheat44_enable = false
+
+cheat45_desc = "سلامتی / زره بی‌نهایت [عملیات ۱: Air Superiority]"
+cheat45_code = "FFACDD:0058"
+cheat45_enable = false
+
+cheat46_desc = "سلامتی / زره بی‌نهایت [عملیات ۲: Scud Buster]"
+cheat46_code = "FFAE15:0058"
+cheat46_enable = false
+
+cheat47_desc = "سلامتی / زره بی‌نهایت [عملیات ۳: Embassy City]"
+cheat47_code = "FFB925:0058"
+cheat47_enable = false
+
+cheat48_desc = "سلامتی / زره بی‌نهایت [عملیات ۴: Nuclear Storm]"
+cheat48_code = "FFB61D:0058"
+cheat48_enable = false
+
+cheat49_desc = "ظرفیت بی‌نهایت حمل مسافر (کد RAM)"
+cheat49_code = "FF10B3:0000"
+cheat49_enable = false
+
+cheat50_desc = "محافظت شما و دشمنان در برابر تیرها (تقریباً بی‌کاربرد)"
+cheat50_code = "BWXT-AA2N"
+cheat50_enable = false
+
+cheat51_desc = "محافظت در برابر شلیک تیرها"
+cheat51_code = "ALXA-AA98"
+cheat51_enable = false
+
+cheat52_desc = "شلیک نکردن دشمنان به سمت شما"
+cheat52_code = "JXMT-AABN"
+cheat52_enable = false
+
+cheat53_desc = "جان بی‌نهایت (کد Game Genie)"
+cheat53_code = "SFZA-AYZE"
+cheat53_enable = false
+
+cheat54_desc = "سوخت بی‌نهایت (کد Game Genie)"
+cheat54_code = "SFYA-AYY6"
+cheat54_enable = false
+
+cheat55_desc = "زره بونوس / اضافی"
+cheat55_code = "97ET-B88T"
+cheat55_enable = false
+
+cheat56_desc = "پرواز و عبور از میان ساختمان‌ها، صخره‌ها و..."
+cheat56_code = "ADAA-AA22"
+cheat56_enable = false
+
+cheat57_desc = "جان بی‌نهایت (کد RAM)"
+cheat57_code = "FF10B7:0063"
+cheat57_enable = false
+
+cheat58_desc = "سوخت بی‌نهایت (کد RAM)"
+cheat58_code = "FF10AA:270F"
+cheat58_enable = false
+
+cheat59_desc = "حمل بی‌نهایت مسافر (کد RAM)"
+cheat59_code = "FF10B3:0000"
+cheat59_enable = false
+
+cheat60_desc = "عملیات ۱ - زره بی‌نهایت"
+cheat60_code = "FFACDC:270F"
+cheat60_enable = false
+
+cheat61_desc = "عملیات ۱ - تیر مسلسل بی‌نهایت"
+cheat61_code = "FFAE9C:270F"
+cheat61_enable = false
+
+cheat62_desc = "عملیات ۱ - راکت هایدرا بی‌نهایت"
+cheat62_code = "FFAEDD:0063"
+cheat62_enable = false
+
+cheat63_desc = "عملیات ۱ - موشک هل‌فایر بی‌نهایت"
+cheat63_code = "FFAF1D:0009"
+cheat63_enable = false
+
+cheat64_desc = "عملیات ۲ - زره بی‌نهایت"
+cheat64_code = "FFAE14:270F"
+cheat64_enable = false
+
+cheat65_desc = "عملیات ۲ - تیر مسلسل بی‌نهایت"
+cheat65_code = "FFAFD4:270F"
+cheat65_enable = false
+
+cheat66_desc = "عملیات ۲ - راکت هایدرا بی‌نهایت"
+cheat66_code = "FFB015:0063"
+cheat66_enable = false
+
+cheat67_desc = "عملیات ۲ - موشک هل‌فایر بی‌نهایت"
+cheat67_code = "FFB055:0009"
+cheat67_enable = false
+
+cheat68_desc = "عملیات ۳ - زره بی‌نهایت"
+cheat68_code = "FFB924:270F"
+cheat68_enable = false
+
+cheat69_desc = "عملیات ۳ - تیر مسلسل بی‌نهایت"
+cheat69_code = "FFBAE4:270F"
+cheat69_enable = false
+
+cheat70_desc = "عملیات ۳ - راکت هایدرا بی‌نهایت"
+cheat70_code = "FFBB25:0063"
+cheat70_enable = false
+
+cheat71_desc = "عملیات ۳ - موشک هل‌فایر بی‌نهایت"
+cheat71_code = "FFBB65:0009"
+cheat71_enable = false
+
+cheat72_desc = "عملیات ۴ - زره بی‌نهایت"
+cheat72_code = "FFB61C:270F"
+cheat72_enable = false
+
+cheat73_desc = "عملیات ۴ - تیر مسلسل بی‌نهایت"
+cheat73_code = "FFB7DC:270F"
+cheat73_enable = false
+
+cheat74_desc = "عملیات ۴ - راکت هایدرا بی‌نهایت"
+cheat74_code = "FFB81D:0063"
+cheat74_enable = false
+
+cheat75_desc = "عملیات ۴ - موشک هل‌فایر بی‌نهایت"
+cheat75_code = "FFB85D:0009"
+cheat75_enable = false
+
+cheat76_desc = "زره بی‌نهایت (کد ترکیبی Game Genie)"
+cheat76_code = "ALXA-AA98+ALRT-AA2C"
+cheat76_enable = false
+
+cheat77_desc = "امکان انتخاب کمک‌خلبان جیک (Jake) برای عملیات‌های ۱ و ۲"
+cheat77_code = "AA3A-AA90"
+cheat77_enable = false
+
+cheat78_desc = "منوی انتخاب کمک‌خلبان (کد RAM)"
+cheat78_code = "FF107E:0000"
+cheat78_enable = false
+
+cheat79_desc = "منوی انتخاب عملیات / کمپین (کد RAM)"
+cheat79_code = "FF109B:0000"
+cheat79_enable = false
+
+cheat80_desc = "حمل بی‌نهایت مسافر (کد Game Genie)"
+cheat80_code = "ADSA-AA7Y"
+cheat80_enable = false

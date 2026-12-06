@@ -1,0 +1,145 @@
+cheats = 36
+
+cheat0_desc = "نسوز شدن / آسیب‌ناپذیری"
+cheat0_code = "AKMA-AA9Y"
+cheat0_enable = false
+
+cheat1_desc = "حفظ وضعیت سلاح اصلی پس از مردن"
+cheat1_code = "BKRT-AA8E"
+cheat1_enable = false
+
+cheat2_desc = "جان بی‌نهایت"
+cheat2_code = "AKRT-AA6G"
+cheat2_enable = false
+
+cheat3_desc = "شروع بازی با ۴ جان"
+cheat3_code = "ATNT-AAEY"
+cheat3_enable = false
+
+cheat4_desc = "شروع بازی با ۵ جان"
+cheat4_code = "AYNT-AAEY"
+cheat4_enable = false
+
+cheat5_desc = "شروع بازی با ۶ جان"
+cheat5_code = "A2NT-AAEY"
+cheat5_enable = false
+
+cheat6_desc = "شروع بازی با ۱۰ جان"
+cheat6_code = "BJNT-AAEY"
+cheat6_enable = false
+
+cheat7_desc = "شروع بازی با ۵۰ جان"
+cheat7_code = "GJNT-AAEY"
+cheat7_enable = false
+
+cheat8_desc = "شروع بازی با ۱۰۰ جان"
+cheat8_code = "NTNT-AAEY"
+cheat8_enable = false
+
+cheat9_desc = "ارزش تراشه‌های قدرت ۲ برابر حالت عادی"
+cheat9_code = "SBZT-BJ08"
+cheat9_enable = false
+
+cheat10_desc = "ارزش تراشه‌های قدرت ۳ برابر حالت عادی"
+cheat10_code = "SBZT-BN08"
+cheat10_enable = false
+
+cheat11_desc = "ارزش تراشه‌های قدرت ۴ برابر حالت عادی"
+cheat11_code = "SBZT-BT08"
+cheat11_enable = false
+
+cheat12_desc = "نسوز شدن / آسیب‌ناپذیری (کد دوم)"
+cheat12_code = "ABMA-AAHT"
+cheat12_enable = false
+
+cheat13_desc = "نسوز شدن / آسیب‌ناپذیری (کد سوم)"
+cheat13_code = "FFMA-BG1Y"
+cheat13_enable = false
+
+cheat14_desc = "نسوز شدن / آسیب‌ناپذیری (کد چهارم)"
+cheat14_code = "AKNA-AA3L"
+cheat14_enable = false
+
+cheat15_desc = "غیرفعال کردن افکت قرمز شدن صفحه"
+cheat15_code = "AABT-AR4C"
+cheat15_enable = false
+
+cheat16_desc = "جان بی‌نهایت (کد RAM)"
+cheat16_code = "FFD113:0003"
+cheat16_enable = false
+
+cheat17_desc = "کد اصلی / مستر کد (Master Code)"
+cheat17_code = "REBT-A6WC"
+cheat17_enable = false
+
+cheat18_desc = "فعال‌سازی انتخاب مرحلّه در بخش تنظیمات (Options)"
+cheat18_code = ""
+cheat18_enable = false
+
+cheat19_desc = "فعال‌سازی انتخاب مرحلّه در بخش تنظیمات (روش دوم)"
+cheat19_code = "REXA-A6XL+REYT-A6V4+REXT-A6TW"
+cheat19_enable = false
+
+cheat20_desc = "قدرت ویژه بی‌نهایت برای سلاح"
+cheat20_code = "AKWT-AA5G"
+cheat20_enable = false
+
+cheat21_desc = "توقف بازی و فشردن A برای حداکثر قدرت سلاح اصلی و ۲۰ آپشن"
+cheat21_code = "SATT-AC38+D2TT-AC8E+RYTT-A60G+RETT-A60J+9TTT-BCSE"
+cheat21_enable = false
+
+cheat22_desc = "آپشن‌های بی‌نهایت (پهپادهای همراه)"
+cheat22_code = "AKWT-AA5G"
+cheat22_enable = false
+
+cheat23_desc = "۲ برابر شدن زمان آسیب‌ناپذیری موقت پس از مردن"
+cheat23_code = "97MA-AAGC"
+cheat23_enable = false
+
+cheat24_desc = "۱.۵ برابر شدن زمان آسیب‌ناپذیری موقت پس از مردن"
+cheat24_code = "0VMA-AAGC"
+cheat24_enable = false
+
+cheat25_desc = "کد اصلی / مستر کد (نسخه بهبود یافته)"
+cheat25_code = "F2BT-AA20"
+cheat25_enable = false
+
+cheat26_desc = "روشن کردن حالت نسوز"
+cheat26_code = "FFD128:0040"
+cheat26_enable = false
+
+cheat27_desc = "خاموش کردن حالت نسوز"
+cheat27_code = "FFD128:0000"
+cheat27_enable = false
+
+cheat28_desc = "نسوز شدن (حالت چشمک‌زن)"
+cheat28_code = "FFE01E:0078"
+cheat28_enable = false
+
+cheat29_desc = "جان بی‌نهایت (مقدار ۹۹)"
+cheat29_code = "FFD113:0064"
+cheat29_enable = false
+
+cheat30_desc = "آپشن‌های بی‌نهایت (مقدار ۹۹)"
+cheat30_code = "FFD11F:0064"
+cheat30_enable = false
+
+cheat31_desc = "حداکثر قدرت سلاح اصلی"
+cheat31_code = "FFD100:0008+FFD105:00F5+FFD107:0005+FFD109:0058+FFD10B:0002"
+cheat31_enable = false
+
+cheat32_desc = "حداکثر قدرت سلاح ثانویه"
+cheat32_code = "FFD110:0004"
+cheat32_enable = false
+
+cheat33_desc = "توقف بازی و فشردن A برای حداکثر قدرت سلاح اصلی (کد RAM)"
+cheat33_code = "FFD164:1010+FFD166:2010+FFD168:1020+FFD16A:0102+FFFE12:0000"
+cheat33_enable = false
+
+cheat34_desc = "نسوز شدن / آسیب‌ناپذیری (نسخه بهتر)"
+cheat34_code = "HVMT-AA9L"
+cheat34_enable = false
+
+cheat35_desc = "توقف بازی و فشردن A برای حداکثر قدرت سلاح اصلی (کد دوم)"
+cheat35_code = "SATT-AC38"
+cheat35_enable = false

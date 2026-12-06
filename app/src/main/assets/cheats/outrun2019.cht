@@ -1,0 +1,81 @@
+cheats = 20
+
+cheat0_desc = "بدون موسیقی"
+cheat0_code = "AADA-AA8R"
+cheat0_enable = false
+
+cheat1_desc = "بدون خودرو (خلوت شدن جاده)"
+cheat1_code = "TCDA-ATCC"
+cheat1_enable = false
+
+cheat2_desc = "آبی شدن رنگ آب"
+cheat2_code = "AZYA-AEA4"
+cheat2_enable = false
+
+cheat3_desc = "بازی جدید (بدون امکان بازی کردن)"
+cheat3_code = "DZYA-AJEG"
+cheat3_enable = false
+
+cheat4_desc = "متوقف کردن زمان"
+cheat4_code = "AL5A-AA2T"
+cheat4_enable = false
+
+cheat5_desc = "متوقف کردن زمان (کد RAM)"
+cheat5_code = "FFF350:0009+FFF350:0009"
+cheat5_enable = false
+
+cheat6_desc = "تغییر رنگ جاده"
+cheat6_code = "AZYA-AEAG"
+cheat6_enable = false
+
+cheat7_desc = "تغییر رنگ جاده (حالت دوم)"
+cheat7_code = "AZYA-AJAG"
+cheat7_enable = false
+
+cheat8_desc = "تغییر رنگ جاده (حالت سوم)"
+cheat8_code = "DZYA-AJAG"
+cheat8_enable = false
+
+cheat9_desc = "زمان بی‌نهایت (رقم دهگان)"
+cheat9_code = "FFF350:0009"
+cheat9_enable = false
+
+cheat10_desc = "زمان بی‌نهایت (رقم یکان)"
+cheat10_code = "FFF350:0009"
+cheat10_enable = false
+
+cheat11_desc = "زمان ثبت دورِ کم (ثانیه‌ها)"
+cheat11_code = "FFF3E2:0001"
+cheat11_enable = false
+
+cheat12_desc = "زمان ثبت دورِ کم (میکرو ثانیه‌ها)"
+cheat12_code = "FFF3E4:0001"
+cheat12_enable = false
+
+cheat13_desc = "حداکثر شتاب و شتاب‌گیری"
+cheat13_code = "FFF308:00FF"
+cheat13_enable = false
+
+cheat14_desc = "کد اصلی / مستر کد (Master Code)"
+cheat14_code = "RYBT-A618"
+cheat14_enable = false
+
+cheat15_desc = "فعال‌سازی منوی چیت (Cheat Menu)"
+cheat15_code = "AAET-CA8L"
+cheat15_enable = false
+
+cheat16_desc = "انتقال خودکار به صفحه انتخاب موسیقی پس از انتخاب پیست"
+cheat16_code = "AK1T-AA4A"
+cheat16_enable = false
+
+cheat17_desc = "تبدیل تمام پیاده‌روها به آب"
+cheat17_code = "ABYA-AAA4"
+cheat17_enable = false
+
+cheat18_desc = "صورتی شدن جاده و پیاده‌رو"
+cheat18_code = "ABYA-AAAA"
+cheat18_enable = false
+
+cheat19_desc = "سبز شدن جاده و پیاده‌رو"
+cheat19_code = "ABYA-AAAC"
+cheat19_enable = false

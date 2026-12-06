@@ -1,0 +1,125 @@
+cheats = 31
+
+cheat0_desc = "غیرفعال‌سازی لوبیای پناهنده / شفاف (Refugee Beans)"
+cheat0_code = "ALNT-AA66"
+cheat0_enable = false
+
+cheat1_desc = "ظاهر شدن لوبیای پناهنده به تعداد کمتر"
+cheat1_code = "VWNT-AAHE"
+cheat1_enable = false
+
+cheat2_desc = "ظاهر شدن لوبیای پناهنده به تعداد بیشتر"
+cheat2_code = "ERNT-AAHE"
+cheat2_enable = false
+
+cheat3_desc = "شروع از مرحله ۲"
+cheat3_code = "AW9A-AAH8"
+cheat3_enable = false
+
+cheat4_desc = "شروع از مرحله ۳"
+cheat4_code = "A09A-AAH8"
+cheat4_enable = false
+
+cheat5_desc = "شروع از مرحله ۴"
+cheat5_code = "A49A-AAH8"
+cheat5_enable = false
+
+cheat6_desc = "شروع از مرحله ۵"
+cheat6_code = "A89A-AAH8"
+cheat6_enable = false
+
+cheat7_desc = "شروع از مرحله ۶"
+cheat7_code = "BC9A-AAH8"
+cheat7_enable = false
+
+cheat8_desc = "شروع از مرحله ۷"
+cheat8_code = "BG9A-AAH8"
+cheat8_enable = false
+
+cheat9_desc = "شروع از مرحله ۸"
+cheat9_code = "BL9A-AAH8"
+cheat9_enable = false
+
+cheat10_desc = "شروع از مرحله ۹"
+cheat10_code = "BR9A-AAH8"
+cheat10_enable = false
+
+cheat11_desc = "شروع از مرحله ۱۰"
+cheat11_code = "BW9A-AAH8"
+cheat11_enable = false
+
+cheat12_desc = "شروع از مرحله ۱۱"
+cheat12_code = "B09A-AAH8"
+cheat12_enable = false
+
+cheat13_desc = "شروع از مرحله ۱۲"
+cheat13_code = "B49A-AAH8"
+cheat13_enable = false
+
+cheat14_desc = "شروع از مرحله ۱۳"
+cheat14_code = "B89A-AAH8"
+cheat14_enable = false
+
+cheat15_desc = "امکان ریختن لوبیای پناهنده روی کامپیوتر (حریف نمی‌تواند روی شما لوبیا بریزد)"
+cheat15_code = "9WDA-BCJW+ACDA-AAAY+CWDA-AB20"
+cheat15_enable = false
+
+cheat16_desc = "امکان ریختن لوبیای پناهنده / شفاف روی کامپیوتر (کد RAM)"
+cheat16_code = "FFE014:0000"
+cheat16_enable = false
+
+cheat17_desc = "حالت داستانی: ریخته شدن مداوم ۲ لوبیای پناهنده روی حریف در هر چند ثانیه"
+cheat17_code = "9WDA-BCLR+ALDA-AACT+LWDA-AB4W"
+cheat17_enable = false
+
+cheat18_desc = "حالت داستانی: ریخته شدن مداوم ۴ لوبیای پناهنده روی حریف در هر چند ثانیه"
+cheat18_code = "9WDA-BCLR+AWDA-AACT+LWDA-AB4W"
+cheat18_enable = false
+
+cheat19_desc = "باز کردن بخش تست صدا (Sound Test)"
+cheat19_code = "ADTT-AAAE"
+cheat19_enable = false
+
+cheat20_desc = "ظاهر شدن لوبیای پناهنده به تعداد فوق‌العاده زیاد"
+cheat20_code = "CBNT-AAHE"
+cheat20_enable = false
+
+cheat21_desc = "بازیکن اول - تغییر دهنده رنگ لوبیای در حال سقوط (لوبیای بالایی)"
+cheat21_code = "FFE166:0000"
+cheat21_enable = false
+
+cheat22_desc = "بازیکن اول - تغییر دهنده رنگ لوبیای در حال سقوط (لوبیای پایینی)"
+cheat22_code = "FFE166:0000"
+cheat22_enable = false
+
+cheat23_desc = "بازیکن دوم - تغییر دهنده رنگ لوبیای در حال سقوط (لوبیای بالایی)"
+cheat23_code = "FFE226:0000"
+cheat23_enable = false
+
+cheat24_desc = "بازیکن دوم - تغییر دهنده رنگ لوبیای در حال سقوط (لوبیای پایینی)"
+cheat24_code = "FFE226:0000"
+cheat24_enable = false
+
+cheat25_desc = "ثابت ماندن رنگ دو لوبیای بعدی تا پایان مرحله"
+cheat25_code = "AVBT-AA8J"
+cheat25_enable = false
+
+cheat26_desc = "استفاده از ۴ رنگ به جای ۵ رنگ (حذف رنگ بنفش)"
+cheat26_code = "AN7T-AGB2"
+cheat26_enable = false
+
+cheat27_desc = "استفاده از ۳ رنگ به جای ۵ رنگ (حذف رنگ‌های قرمز و زرد)"
+cheat27_code = "AY7T-AGB0"
+cheat27_enable = false
+
+cheat28_desc = "آسان‌تر کردن بازی برای افراد کوررنگ"
+cheat28_code = "AAYA-AABJ+AAYA-AABL+AAYA-AABN+96XT-A8H6+96XT-A8H8"
+cheat28_enable = false
+
+cheat29_desc = "ظاهر شدن لوبیای پناهنده به تعداد بیشتر (نسخه دوم)"
+cheat29_code = "C8NT-AAHE"
+cheat29_enable = false
+
+cheat30_desc = "حذف ارور Warning, Checksum is Wrong در ابتدای بازی"
+cheat30_code = "E24A-EA9T"
+cheat30_enable = false

@@ -1,0 +1,85 @@
+cheats = 21
+
+cheat0_desc = "شارژ / قدرت بی‌نهایت"
+cheat0_code = "AL1A-AA8Y"
+cheat0_enable = false
+
+cheat1_desc = "تیر / مهمات بی‌نهایت"
+cheat1_code = "RFVA-C6TT"
+cheat1_enable = false
+
+cheat2_desc = "متوقف کردن / قفل زمان"
+cheat2_code = "ALVA-AA44"
+cheat2_enable = false
+
+cheat3_desc = "شارژ / قدرت بی‌نهایت (کد RAM)"
+cheat3_code = "FFF54C:0030"
+cheat3_enable = false
+
+cheat4_desc = "تیر / مهمات بی‌نهایت (کد RAM)"
+cheat4_code = "FFF884:0030"
+cheat4_enable = false
+
+cheat5_desc = "متوقف کردن / قفل زمان (کد RAM)"
+cheat5_code = "FFF582:003B"
+cheat5_enable = false
+
+cheat6_desc = "عدم افزایش میزان سرقت / غارت دزدها"
+cheat6_code = "FFF548:0000"
+cheat6_enable = false
+
+cheat7_desc = "کد اصلی (Master Code)"
+cheat7_code = "EARA-AA8Y"
+cheat7_enable = false
+
+cheat8_desc = "لاستیک / تایرهای بی‌نهایت (برای ماشین حساب/وسیله نقلیه)"
+cheat8_code = "AKLT-CA5L"
+cheat8_enable = false
+
+cheat9_desc = "قفل کردن میزان غارت دزدها"
+cheat9_code = "R1FA-A6XE"
+cheat9_enable = false
+
+cheat10_desc = "شروع بازی جدید با ۶ عدد مشعل، یخ، قیر، اسباب‌بازی و تیله (به جای ۳ عدد)"
+cheat10_code = "AB7A-CEFG"
+cheat10_enable = false
+
+cheat11_desc = "شروع بازی جدید با ۹ عدد مشعل، یخ، قیر، اسباب‌بازی و تیله (به جای ۳ عدد)"
+cheat11_code = "AB7A-CGFG"
+cheat11_enable = false
+
+cheat12_desc = "۵ برابر آسیب بیشتر مشعل به دزدها (درجه درد)"
+cheat12_code = "APXT-A2BC"
+cheat12_enable = false
+
+cheat13_desc = "۱۰ برابر آسیب بیشتر مشعل به دزدها (درجه درد)"
+cheat13_code = "A3XT-BTBC"
+cheat13_enable = false
+
+cheat14_desc = "پرش بلندتر"
+cheat14_code = "9J4T-B94R"
+cheat14_enable = false
+
+cheat15_desc = "پرش بسیار بلندتر (تا سقف)"
+cheat15_code = "9A4T-B94R"
+cheat15_enable = false
+
+cheat16_desc = "پرش بلندتر (روش دوم)"
+cheat16_code = "ABRA-CALW"
+cheat16_enable = false
+
+cheat17_desc = "پرش بسیار بلندتر (تا سقف - روش دوم)"
+cheat17_code = "ABRA-DACW"
+cheat17_enable = false
+
+cheat18_desc = "۱۰ برابر آسیب بیشتر تفنگ ساچمه‌ای (BB Gun) به دزدها"
+cheat18_code = "33YA-AJEW"
+cheat18_enable = false
+
+cheat19_desc = "تیر بی‌نهایت تفنگ ساچمه‌ای (BB Gun)"
+cheat19_code = "ABYA-AAE2"
+cheat19_enable = false
+
+cheat20_desc = "خانه هرگز غرق در آب / آب‌گرفته نمی‌شود (ناشی از غارت دزدها)"
+cheat20_code = "A5HT-AA6Y+BA8A-CA2R+BAYA-CA4C"
+cheat20_enable = false

@@ -1,0 +1,37 @@
+cheats = 9
+
+cheat0_desc = "کد اصلی (Master Code)"
+cheat0_code = "RH9T-860T"
+cheat0_enable = false
+
+cheat1_desc = "حرکت خودکار ماشین با حداکثر سرعت"
+cheat1_code = "AJDT-CAGL"
+cheat1_enable = false
+
+cheat2_desc = "شروع با ۹ جان در بازی مخفی POD"
+cheat2_code = "BHSA-CADY"
+cheat2_enable = false
+
+cheat3_desc = "جان بی‌نهایت در بازی مخفی POD"
+cheat3_code = "AMRT-CA22"
+cheat3_enable = false
+
+cheat4_desc = "زمان بی‌نهایت (کد RAM)"
+cheat4_code = "FF2BC6:00FF"
+cheat4_enable = false
+
+cheat5_desc = "افزایش مداوم و پیوسته امتیاز (کد RAM)"
+cheat5_code = "FF2BB4:00FF"
+cheat5_enable = false
+
+cheat6_desc = "شتاب‌گیری مناسب (کد RAM)"
+cheat6_code = "FF2BB4:0010"
+cheat6_enable = false
+
+cheat7_desc = "حداکثر شتاب‌گیری (کد RAM)"
+cheat7_code = "FF2BB4:0025"
+cheat7_enable = false
+
+cheat8_desc = "سوخت بی‌نهایت"
+cheat8_code = "AJHT-CA9T"
+cheat8_enable = false

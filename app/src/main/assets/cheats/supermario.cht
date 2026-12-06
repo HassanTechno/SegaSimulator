@@ -1,0 +1,29 @@
+cheats = 7 
+
+cheat0_desc = "سلامتی نامحدود بازیکن ۱"
+cheat0_code = "FF715A:05"
+cheat0_enable = false
+
+cheat1_desc = "جان نامحدود بازیکن ۱"
+cheat1_code = "FF254F:09"
+cheat1_enable = false
+
+cheat2_desc = "گلوله‌های آتشین نامحدود بازیکن ۱"
+cheat2_code = "FF250D:09"
+cheat2_enable = false
+
+cheat3_desc = "سلامتی نامحدود بازیکن ۲"
+cheat3_code = "FF717A:05"
+cheat3_enable = false
+
+cheat4_desc = "جان نامحدود بازیکن ۲"
+cheat4_code = "FF717B:09"
+cheat4_enable = false
+
+cheat5_desc = "گلوله‌های آتشین نامحدود بازیکن ۲"
+cheat5_code = "FF2521:09"
+cheat5_enable = false
+
+cheat6_desc = "تغییردهنده منطقه (Area Modifier)"
+cheat6_code = "FF0045:??"
+cheat6_enable = false

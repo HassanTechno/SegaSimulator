@@ -1,0 +1,225 @@
+cheats = 56
+
+cheat0_desc = "کردیت / کانتینیو بی‌نهایت"
+cheat0_code = "ATTT-CA4Y"
+cheat0_enable = false
+
+cheat1_desc = "شروع سلامتی بازیکن اول با ۱٪ (حالت تک‌نفره و دو‌نفره)"
+cheat1_code = "AG3A-AAD2"
+cheat1_enable = false
+
+cheat2_desc = "شروع سلامتی بازیکن اول با ۲۵٪ (حالت تک‌نفره و دو‌نفره)"
+cheat2_code = "DC3A-AAD2"
+cheat2_enable = false
+
+cheat3_desc = "شروع سلامتی بازیکن اول با ۵۰٪ (حالت تک‌نفره و دو‌نفره)"
+cheat3_code = "GC3A-AAD2"
+cheat3_enable = false
+
+cheat4_desc = "شروع سلامتی بازیکن اول با ۷۵٪ (حالت تک‌نفره و دو‌نفره)"
+cheat4_code = "KC3A-AAD2"
+cheat4_enable = false
+
+cheat5_desc = "شروع سلامتی بازیکن اول با ۱۳۲٪ (حالت تک‌نفره و دو‌نفره)"
+cheat5_code = "S83A-AAD2"
+cheat5_enable = false
+
+cheat6_desc = "شروع سلامتی بازیکن دوم با ۱٪ (حالت تک‌نفره و دو‌نفره)"
+cheat6_code = "AG3A-AAEJ"
+cheat6_enable = false
+
+cheat7_desc = "شروع سلامتی بازیکن دوم با ۲۵٪ (حالت تک‌نفره و دو‌نفره)"
+cheat7_code = "DC3A-AAEJ"
+cheat7_enable = false
+
+cheat8_desc = "شروع سلامتی بازیکن دوم با ۵۰٪ (حالت تک‌نفره و دو‌نفره)"
+cheat8_code = "GC3A-AAEJ"
+cheat8_enable = false
+
+cheat9_desc = "شروع سلامتی بازیکن دوم با ۷۵٪ (حالت تک‌نفره و دو‌نفره)"
+cheat9_code = "KC3A-AAEJ"
+cheat9_enable = false
+
+cheat10_desc = "شروع سلامتی بازیکن دوم با ۱۳۲٪ (حالت تک‌نفره و دو‌نفره)"
+cheat10_code = "S83A-AAEJ"
+cheat10_enable = false
+
+cheat11_desc = "شروع سلامتی بازیکن اول با ۱٪ (حالت بقا / Survival)"
+cheat11_code = "AG3A-AABL+AG2T-AAGN"
+cheat11_enable = false
+
+cheat12_desc = "شروع سلامتی بازیکن اول با ۲۵٪ (حالت بقا / Survival)"
+cheat12_code = "DC3A-AABL+DC2T-AAGN"
+cheat12_enable = false
+
+cheat13_desc = "شروع سلامتی بازیکن اول با ۵۰٪ (حالت بقا / Survival)"
+cheat13_code = "GC3A-AABL+GC2T-AAGN"
+cheat13_enable = false
+
+cheat14_desc = "شروع سلامتی بازیکن اول با ۷۵٪ (حالت بقا / Survival)"
+cheat14_code = "KC3A-AABL+KC2T-AAGN"
+cheat14_enable = false
+
+cheat15_desc = "شروع سلامتی بازیکن اول با ۱۳۲٪ (حالت بقا / Survival)"
+cheat15_code = "S83A-AABL+S82T-AAGN"
+cheat15_enable = false
+
+cheat16_desc = "شروع سلامتی بازیکن دوم با ۱٪ (حالت بقا / Survival)"
+cheat16_code = "AG3A-AACY+AG2T-AAG6"
+cheat16_enable = false
+
+cheat17_desc = "شروع سلامتی بازیکن دوم با ۲۵٪ (حالت بقا / Survival)"
+cheat17_code = "DC3A-AACY+DC2T-AAG6"
+cheat17_enable = false
+
+cheat18_desc = "شروع سلامتی بازیکن دوم با ۵۰٪ (حالت بقا / Survival)"
+cheat18_code = "GC3A-AACY+GC2T-AAG6"
+cheat18_enable = false
+
+cheat19_desc = "شروع سلامتی بازیکن دوم با ۷۵٪ (حالت بقا / Survival)"
+cheat19_code = "KC3A-AACY+KC2T-AAG6"
+cheat19_enable = false
+
+cheat20_desc = "شروع سلامتی بازیکن دوم با ۱۳۲٪ (حالت بقا / Survival)"
+cheat20_code = "S83A-AACY+S82T-AAG6"
+cheat20_enable = false
+
+cheat21_desc = "بازیکن اول فقط نیاز به ۱ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat21_code = "AG3A-AAGA"
+cheat21_enable = false
+
+cheat22_desc = "بازیکن اول نیاز به ۳ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat22_code = "AR3A-AAGA"
+cheat22_enable = false
+
+cheat23_desc = "بازیکن اول نیاز به ۴ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat23_code = "AW3A-AAGA"
+cheat23_enable = false
+
+cheat24_desc = "بازیکن اول نیاز به ۵ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat24_code = "A03A-AAGA"
+cheat24_enable = false
+
+cheat25_desc = "بازیکن دوم فقط نیاز به ۱ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat25_code = "AG3A-AAGE"
+cheat25_enable = false
+
+cheat26_desc = "بازیکن دوم نیاز به ۳ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat26_code = "AR3A-AAGE"
+cheat26_enable = false
+
+cheat27_desc = "بازیکن دوم نیاز به ۴ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat27_code = "AW3A-AAGE"
+cheat27_enable = false
+
+cheat28_desc = "بازیکن دوم نیاز به ۵ پیروزی برای برد مسابقه دارد (حالت تک‌نفره)"
+cheat28_code = "A03A-AAGE"
+cheat28_enable = false
+
+cheat29_desc = "سلامتی / انرژی بی‌نهایت"
+cheat29_code = "9TNT-BCEJ+NANT-AAEL+CENT-B5YN"
+cheat29_enable = false
+
+cheat30_desc = "امکان انتخاب غول‌ها / بوس‌های بازی"
+cheat30_code = "ACEA-AR2R"
+cheat30_enable = false
+
+cheat31_desc = "دکمه‌های توربو (ضربه سریع و متوالی)"
+cheat31_code = "AANA-AFZC"
+cheat31_enable = false
+
+cheat32_desc = "فعال‌سازی سوئیچ‌های دیپ (Dipswitches)"
+cheat32_code = "9T2A-BGBC+YA2A-AABE"
+cheat32_enable = false
+
+cheat33_desc = "شخصیت‌های سریع‌تر"
+cheat33_code = "HXFT-DEAN+ADFT-CAAR"
+cheat33_enable = false
+
+cheat34_desc = "نسوز شدن نسبی / آسیب‌ناپذیری جزئی"
+cheat34_code = "9V8T-DCG2+HB8T-C106"
+cheat34_enable = false
+
+cheat35_desc = "ضربه زدن به حریف از هر نقطه صفحه (بازیکن اول)"
+cheat35_code = "AMJA-AA8R+AMKA-AA60"
+cheat35_enable = false
+
+cheat36_desc = "ضربه زدن به حریف از هر نقطه صفحه (بازیکن دوم)"
+cheat36_code = "AMJT-AA36+AMJT-AA74"
+cheat36_enable = false
+
+cheat37_desc = "نسوز شدن (بازیکن اول)"
+cheat37_code = "ADJT-AA36+ADJT-AA74"
+cheat37_enable = false
+
+cheat38_desc = "نسوز شدن (بازیکن دوم)"
+cheat38_code = "ADJA-AA8R+ADKA-AA60"
+cheat38_enable = false
+
+cheat39_desc = "شروع سلامتی بازیکن اول با ۱٪ در حالت بقا (Survival)"
+cheat39_code = "AG3A-AABL+AG2T-AAGN"
+cheat39_enable = false
+
+cheat40_desc = "شروع سلامتی بازیکن اول با ۲۵٪ در حالت بقا (Survival)"
+cheat40_code = "DC3A-AABL+DC2T-AAGN"
+cheat40_enable = false
+
+cheat41_desc = "شروع سلامتی بازیکن اول با ۵۰٪ در حالت بقا (Survival)"
+cheat41_code = "GC3A-AABL+GC2T-AAGN"
+cheat41_enable = false
+
+cheat42_desc = "شروع سلامتی بازیکن اول با ۷۵٪ در حالت بقا (Survival)"
+cheat42_code = "KC3A-AABL+KC2T-AAGN"
+cheat42_enable = false
+
+cheat43_desc = "شروع سلامتی بازیکن اول با ۱۳۲٪ در حالت بقا (Survival)"
+cheat43_code = "S83A-AABL+S82T-AAGN"
+cheat43_enable = false
+
+cheat44_desc = "شروع سلامتی بازیکن دوم با ۱٪ در حالت بقا (Survival)"
+cheat44_code = "AG3A-AACY+AG2T-AAG6"
+cheat44_enable = false
+
+cheat45_desc = "شروع سلامتی بازیکن دوم با ۲۵٪ در حالت بقا (Survival)"
+cheat45_code = "DC3A-AACY+DC2T-AAG6"
+cheat45_enable = false
+
+cheat46_desc = "شروع سلامتی بازیکن دوم با ۵۰٪ در حالت بقا (Survival)"
+cheat46_code = "GC3A-AACY+GC2T-AAG6"
+cheat46_enable = false
+
+cheat47_desc = "شروع سلامتی بازیکن دوم با ۷۵٪ در حالت بقا (Survival)"
+cheat47_code = "KC3A-AACY+KC2T-AAG6"
+cheat47_enable = false
+
+cheat48_desc = "شروع سلامتی بازیکن دوم با ۱۳۲٪ در حالت بقا (Survival)"
+cheat48_code = "S83A-AACY+S82T-AAG6"
+cheat48_enable = false
+
+cheat49_desc = "سلامتی / انرژی بی‌نهایت (بازیکن اول - کد RAM)"
+cheat49_code = "FFDD10:0060"
+cheat49_enable = false
+
+cheat50_desc = "سلامتی / انرژی بی‌نهایت (بازیکن دوم - کد RAM)"
+cheat50_code = "FFDF10:0060"
+cheat50_enable = false
+
+cheat51_desc = "پیروزی در مسابقه تنها با برد ۱ راند (بازیکن اول - کد RAM)"
+cheat51_code = "FFDCBA:0002"
+cheat51_enable = false
+
+cheat52_desc = "پیروزی در مسابقه تنها با برد ۱ راند (بازیکن دوم - کد RAM)"
+cheat52_code = "FFDEBA:0002"
+cheat52_enable = false
+
+cheat53_desc = "تغییر دهنده شخصیت بازیکن اول (کد RAM)"
+cheat53_code = "FFDC04:000C+FFDC74:000C"
+cheat53_enable = false
+
+cheat54_desc = "تغییر دهنده شخصیت بازیکن دوم (کد RAM)"
+cheat54_code = "FFDE04:0000+FFDE74:0000"
+cheat54_enable = false
+
+cheat55_desc = "زمان بی‌نهایت (کد RAM)"
+cheat55_code = "FF019E:0099"
+cheat55_enable = false

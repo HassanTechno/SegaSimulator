@@ -1,0 +1,65 @@
+cheats = 16
+
+cheat0_desc = "تغییردهنده هایلایتر کاراکتر بازیکن ۱"
+cheat0_code = "FF01E2:0000"
+cheat0_enable = false
+
+cheat1_desc = "زمان نامحدود (دقیقه)"
+cheat1_code = "FF1C6A:0000"
+cheat1_enable = false
+
+cheat2_desc = "زمان نامحدود (ثانیه)"
+cheat2_code = "FF1C6A:0000"
+cheat2_enable = false
+
+cheat3_desc = "زمان نامحدود (ثانیه)"
+cheat3_code = "FF1C6C:0000"
+cheat3_enable = false
+
+cheat4_desc = "شتاب دیوانه‌وار بازیکن ۱"
+cheat4_code = "FF136E:00FF"
+cheat4_enable = false
+
+cheat5_desc = "توربوهای نامحدود بازیکن ۱"
+cheat5_code = "FF140A:0009"
+cheat5_enable = false
+
+cheat6_desc = "تغییردهنده امتیاز (سومو)"
+cheat6_code = "FF0A26:0000"
+cheat6_enable = false
+
+cheat7_desc = "تغییردهنده امتیاز (هلموت)"
+cheat7_code = "FF0A24:0000"
+cheat7_enable = false
+
+cheat8_desc = "تغییردهنده امتیاز (سرف)"
+cheat8_code = "FF0A22:0000"
+cheat8_enable = false
+
+cheat9_desc = "تغییردهنده امتیاز (راف)"
+cheat9_code = "FF0A20:0000"
+cheat9_enable = false
+
+cheat10_desc = "تغییردهنده امتیاز (بیف)"
+cheat10_code = "FF0A1E:0000"
+cheat10_enable = false
+
+cheat11_desc = "تغییردهنده امتیاز (فرانک)"
+cheat11_code = "FF0A1C:0000"
+cheat11_enable = false
+
+cheat12_desc = "تغییردهنده امتیاز (خوجا)"
+cheat12_code = "FF0A1A:0000"
+cheat12_enable = false
+
+cheat13_desc = "تغییردهنده امتیاز (سوزولو)"
+cheat13_code = "FF0A18:0000"
+cheat13_enable = false
+
+cheat14_desc = "همیشه دارای امتیاز پاداش ۱+ ستاره"
+cheat14_code = "FF140A:00FF"
+cheat14_enable = false
+
+cheat15_desc = "توربو نامحدود"
+cheat15_code = "FF1408:0099"
+cheat15_enable = false

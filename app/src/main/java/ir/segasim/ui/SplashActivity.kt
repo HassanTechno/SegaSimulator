@@ -1,32 +1,32 @@
 package ir.segasim.ui
 
-import android.content.Intent
+import android.graphics.BitmapFactory
 import android.graphics.Color
-import android.net.Uri
+import android.media.MediaPlayer
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.view.WindowManager
 import android.widget.FrameLayout
-import android.widget.VideoView
+import android.widget.ImageView
 import ir.segasim.R
 
 /**
- * اسپلش ورودی: ویدیوی کاربر را تمام‌صفحه پخش می‌کند و پس از پایان،
- * برنامه‌ی اصلی را باز می‌کند.
+ * اسپلش ورودی: تصویر ثابت تمام‌صفحه + صدای کوتاه اختصاصی.
  *
- * چرا اکتیویتی جدا؟ Android 12 SplashScreen API فقط می‌تواند یک آیکون
- * ثابت نشان دهد و از پخش ویدیو پشتیبانی نمی‌کند؛ پس یک اکتیویتی سبک با
- * VideoView ساخته شده که همان تجربه را می‌دهد.
+ * چرا دیگر VideoView نیست؟ روی برخی گوشی‌ها لایه‌ی ویدیو فقط صدا پخش
+ * می‌کرد و تصویر سیاه می‌ماند. این نسخه تصویر JPEG داخل assets را
+ * تضمینی نشان می‌دهد و صدای استخراج‌شده از همان ویدیو را جدا پخش می‌کند.
  *
  * مسیرهای خروج (هر کدام اول اتفاق بیفتد):
- *  • پایان طبیعی ویدیو  → برنامه
- *  • خطای پخش/نبود فایل  → برنامه (بدون گیر کردن روی صفحه‌ی سیاه)
- *  • تور اطمینان ۳۰ ثانیه → برنامه
+ *  • پایان صدا                     → برنامه
+ *  • خطای پخش/نبود فایل صوتی       → برنامه
+ *  • تور اطمینان ۱۲ ثانیه           → برنامه
  */
 class SplashActivity : android.app.Activity() {
-
     private var moved = false
+    private var player: MediaPlayer? = null
+    private val handler = Handler(Looper.getMainLooper())
     private val advance = Runnable { goToApp() }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -36,44 +36,58 @@ class SplashActivity : android.app.Activity() {
             WindowManager.LayoutParams.FLAG_FULLSCREEN,
         )
 
-        val video = VideoView(this)
-        video.setBackgroundColor(Color.BLACK)
-        video.setOnPreparedListener { mp ->
-            mp.isLooping = false
-            video.start()
-        }
-        video.setOnCompletionListener { goToApp() }
-        video.setOnErrorListener { _, _, _ ->
-            goToApp()
-            true
-        }
-        video.setVideoURI(Uri.parse("android.resource://$packageName/${R.raw.segacomplete}"))
+        val root = FrameLayout(this)
+        root.setBackgroundColor(Color.BLACK)
 
-        setContentView(
-            video,
+        val image = ImageView(this)
+        image.setBackgroundColor(Color.BLACK)
+        image.scaleType = ImageView.ScaleType.FIT_CENTER
+        runCatching {
+            assets.open("splash/sega.jpg").use { BitmapFactory.decodeStream(it) }
+        }.getOrNull()?.let(image::setImageBitmap)
+
+        root.addView(
+            image,
             FrameLayout.LayoutParams(
                 FrameLayout.LayoutParams.MATCH_PARENT,
                 FrameLayout.LayoutParams.MATCH_PARENT,
             ),
         )
+        setContentView(root)
 
-        // تور اطمینان: اگر ویدیو به هر دلیلی تمام نشد، برنامه باز شود
-        Handler(Looper.getMainLooper()).postDelayed(advance, 30_000)
+        player =
+            runCatching {
+                MediaPlayer.create(this, R.raw.splash_audio)?.apply {
+                    setOnCompletionListener { goToApp() }
+                    setOnErrorListener { _, _, _ ->
+                        goToApp()
+                        true
+                    }
+                    start()
+                }
+            }.getOrNull()
+
+        // اگر پخش صدا به هر دلیلی شروع نشد، بیشتر از چند ثانیه معطل نکن.
+        handler.postDelayed(advance, if (player != null) 12_000 else 4_000)
     }
 
     private fun goToApp() {
         if (moved) return
         moved = true
-        Handler(Looper.getMainLooper()).removeCallbacks(advance)
-        try {
-            startActivity(Intent(this, MainActivity::class.java))
-        } catch (_: Exception) {
+        handler.removeCallbacks(advance)
+        runCatching { player?.stop() }
+        runCatching { player?.release() }
+        player = null
+        runCatching {
+            startActivity(android.content.Intent(this, MainActivity::class.java))
         }
         finish()
     }
 
     override fun onDestroy() {
-        Handler(Looper.getMainLooper()).removeCallbacks(advance)
+        handler.removeCallbacks(advance)
+        runCatching { player?.release() }
+        player = null
         super.onDestroy()
     }
 }

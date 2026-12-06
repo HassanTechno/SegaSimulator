@@ -1,0 +1,241 @@
+cheats = 60
+
+cheat0_desc = "شکست‌ناپذیری"
+cheat0_code = "GJAA-C33C"
+cheat0_enable = false
+
+cheat1_desc = "تارهای عنکبوت و نارنجک‌ها هر دو نامحدود هستند"
+cheat1_code = "AAXT-RAHR"
+cheat1_enable = false
+
+cheat2_desc = "شروع بدون تار آبی"
+cheat2_code = "AA6T-RAD2"
+cheat2_enable = false
+
+cheat3_desc = "شروع با تار آبی بیشتر"
+cheat3_code = "NA6T-RAD2"
+cheat3_enable = false
+
+cheat4_desc = "شروع بدون تار قرمز"
+cheat4_code = "AA6T-RAD6"
+cheat4_enable = false
+
+cheat5_desc = "شروع با تار قرمز بیشتر"
+cheat5_code = "NA6T-RAD6"
+cheat5_enable = false
+
+cheat6_desc = "شروع بدون نارنجک قرمز"
+cheat6_code = "AA6T-RAEC"
+cheat6_enable = false
+
+cheat7_desc = "شروع بدون نارنجک آبی"
+cheat7_code = "AA6T-RAEJ"
+cheat7_enable = false
+
+cheat8_desc = "شروع با نارنجک آبی بیشتر"
+cheat8_code = "NA6T-RAEJ"
+cheat8_enable = false
+
+cheat9_desc = "شروع با ۱ جان"
+cheat9_code = "AA7A-RADA"
+cheat9_enable = false
+
+cheat10_desc = "شروع با ۱۰ جان"
+cheat10_code = "BE7A-RADA"
+cheat10_enable = false
+
+cheat11_desc = "شروع با جان‌های مگا"
+cheat11_code = "NA7A-RADA"
+cheat11_enable = false
+
+cheat12_desc = "ارزش تارها صفر"
+cheat12_code = "ADWT-NAAY"
+cheat12_enable = false
+
+cheat13_desc = "ارزش تارها ۱"
+cheat13_code = "AHWT-NAAY"
+cheat13_enable = false
+
+cheat14_desc = "ارزش تارها ۱۵"
+cheat14_code = "D9WT-NAAY"
+cheat14_enable = false
+
+cheat15_desc = "ارزش تارها ۲۵"
+cheat15_code = "DHWT-NAAY"
+cheat15_enable = false
+
+cheat16_desc = "جان نامحدود"
+cheat16_code = "AMJA-AA5A"
+cheat16_enable = false
+
+cheat17_desc = "انرژی نامحدود"
+cheat17_code = "AXRT-AA6C"
+cheat17_enable = false
+
+cheat18_desc = "تار نامحدود"
+cheat18_code = "AMLT-AA46"
+cheat18_enable = false
+
+cheat19_desc = "سلامتی نامحدود"
+cheat19_code = "FFD3CA:6300"
+cheat19_enable = false
+
+cheat20_desc = "جان نامحدود"
+cheat20_code = "FFD786:0300"
+cheat20_enable = false
+
+cheat21_desc = "تارهای آبی و قرمز نامحدود"
+cheat21_code = "FFD77A:143C"
+cheat21_enable = false
+
+cheat22_desc = "نارنجک‌های آبی و قرمز نامحدود"
+cheat22_code = "FFD77C:0202"
+cheat22_enable = false
+
+cheat23_desc = "جان نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat23_code = "FFCB7B:0003"
+cheat23_enable = false
+
+cheat24_desc = "سلامتی نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat24_code = "FFC875:0062"
+cheat24_enable = false
+
+cheat25_desc = "تار نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat25_code = "FFCB6E:0050"
+cheat25_enable = false
+
+cheat26_desc = "یک ضربه و شکست‌ناپذیری - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat26_code = ""
+cheat26_enable = false
+
+cheat27_desc = "جان نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat27_code = "FFD76B:0003"
+cheat27_enable = false
+
+cheat28_desc = "تار نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat28_code = "FFD75E:0050"
+cheat28_enable = false
+
+cheat29_desc = "سلامتی نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat29_code = "FFD3C7:0063"
+cheat29_enable = false
+
+cheat30_desc = "نارنجک‌های قرمز/آبی نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat30_code = "FFD760:0009"
+cheat30_enable = false
+
+cheat31_desc = "تار آبی نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat31_code = "RHJA-A6YC+RHJT-A6XW+RHEA-A6W4+RHHA-A61E+RHET-A616+RHLA-A6YC+RHLA-A6YE"
+cheat31_enable = false
+
+cheat32_desc = "تار قرمز نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat32_code = "AMJA-AA50+RHJT-A6XW+AMEA-AA4N+AMET-AA9T+AMLA-AA50"
+cheat32_enable = false
+
+cheat33_desc = "جان نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat33_code = "AMFT-AA8N"
+cheat33_enable = false
+
+cheat34_desc = "نارنجک‌های نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat34_code = "AMJA-AA2J"
+cheat34_enable = false
+
+cheat35_desc = "نارنجک‌های قرمز/آبی نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat35_code = "FFCB70:0009"
+cheat35_enable = false
+
+cheat36_desc = "شروع بازی با فراخوانی نامحدود ابرقهرمانان - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat36_code = "FFCB72:0001+FFCB73:0001+FFCB74:0001+FFCB75:0001"
+cheat36_enable = false
+
+cheat37_desc = "جان نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat37_code = "AL3T-AA46"
+cheat37_enable = false
+
+cheat38_desc = "تارهای آبی/قرمز نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat38_code = "RG4A-A61W+RG4T-A60E+RG1A-A61G+RG2A-A6VG+RG6A-A6W0+RG3T-A6YC"
+cheat38_enable = false
+
+cheat39_desc = "انرژی نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat39_code = "AL7T-AA7E+AJ9A-CA44"
+cheat39_enable = false
+
+cheat40_desc = "نارنجک‌های نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat40_code = "AL4A-AA6Y"
+cheat40_enable = false
+
+cheat41_desc = "فراخوانی نامحدود ابرقهرمانان - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat41_code = "AMDT-AA6A"
+cheat41_enable = false
+
+cheat42_desc = "شروع بازی با فراخوانی نامحدود ابرقهرمانان - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat42_code = "FFD762:0001+FFD763:0001+FFD764:0001+FFD765:0001"
+cheat42_enable = false
+
+cheat43_desc = "شروع بازی با ابرقهرمانان نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat43_code = "ALKT-NAFG+ALKT-NAHW+ALLA-NAB8+ALLA-NAEL"
+cheat43_enable = false
+
+cheat44_desc = "شروع بازی با ابرقهرمانان - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat44_code = "AK3A-JAEC+AK3A-JAGJ+AK3T-JAAR+AK3T-JACY"
+cheat44_enable = false
+
+cheat45_desc = "شروع بازی با فراخوانی نامحدود ابرقهرمانان"
+cheat45_code = "FFD77E:0001+FFD77F:0001+FFD780:0001+FFD781:0001"
+cheat45_enable = false
+
+cheat46_desc = "تار آبی نامحدود"
+cheat46_code = "RHLT-A6W6+RHMA-A6WN+RHGA-A6YW+RHHA-A6VY+RHNT-A6V0+RHKT-A6ZY"
+cheat46_enable = false
+
+cheat47_desc = "تار قرمز نامحدود"
+cheat47_code = "AMLT-AA4T+RHMA-A6WN+AMGA-AA6E+AMHA-AA3J+AMNT-AA3L"
+cheat47_enable = false
+
+cheat48_desc = "انرژی نامحدود"
+cheat48_code = "AXRT-AA6C+AK9A-CA80"
+cheat48_enable = false
+
+cheat49_desc = "نارنجک‌های نامحدود"
+cheat49_code = "AMLA-AA8Y"
+cheat49_enable = false
+
+cheat50_desc = "شروع بازی با فراخوانی نامحدود ابرقهرمانان"
+cheat50_code = "ALRA-NAHW+ALRT-NAB8+ALRT-NAEL+ALRT-NAG0"
+cheat50_enable = false
+
+cheat51_desc = "شروع بازی با نارنجک‌های ویژه نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat51_code = ""
+cheat51_enable = false
+
+cheat52_desc = "شروع بازی با نارنجک‌های ویژه نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat52_code = "AK3T-JAE4+AK3T-JAHA+AK4A-JABG+AK4A-JADN"
+cheat52_enable = false
+
+cheat53_desc = "شروع بازی با نارنجک‌های ویژه نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat53_code = "FFD766:0001+FFD767:0001+FFD768:0001+FFD769:0001"
+cheat53_enable = false
+
+cheat54_desc = "شروع بازی با نارنجک‌های ویژه نامحدود - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat54_code = "ALLA-NAG0+ALLT-NABC+ALLT-NADR+ALLT-NAF4"
+cheat54_enable = false
+
+cheat55_desc = "شروع بازی با نارنجک‌های ویژه نامحدود"
+cheat55_code = "FFD782:0001+FFD783:0001+FFD784:0001+FFD785:0001"
+cheat55_enable = false
+
+cheat56_desc = "شروع بازی با نارنجک‌های ویژه نامحدود"
+cheat56_code = "ALSA-NABC+ALSA-NADR+ALSA-NAF4+ALST-NAAG"
+cheat56_enable = false
+
+cheat57_desc = "شکست‌ناپذیری"
+cheat57_code = "R1RA-A61Y+RZ9A-C600"
+cheat57_enable = false
+
+cheat58_desc = "شکست‌ناپذیری - اسپایدرمن (آمریکا) (اکلین) (بتا) (نسخه قدیمی‌تر)"
+cheat58_code = "R07T-A6YE+RY9A-C6W4"
+cheat58_enable = false
+
+cheat59_desc = "شکست‌ناپذیری - اسپایدرمن (آمریکا) (اکلین) (بتا)"
+cheat59_code = "R1NA-A6T8+RZ4T-C6ZW"
+cheat59_enable = false

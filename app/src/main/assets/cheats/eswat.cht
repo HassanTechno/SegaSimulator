@@ -1,0 +1,201 @@
+cheats = 50
+
+cheat0_desc = "شروع بازی با ۷ جان"
+cheat0_code = "A41T-FA38"
+cheat0_enable = false
+
+cheat1_desc = "شروع بازی با ۹ جان"
+cheat1_code = "BC1T-FA38"
+cheat1_enable = false
+
+cheat2_desc = "شروع بازی با ۲۵ جان"
+cheat2_code = "EW1T-FA38"
+cheat2_enable = false
+
+cheat3_desc = "شروع بازی با ۵۰ جان"
+cheat3_code = "KG1T-FA38"
+cheat3_enable = false
+
+cheat4_desc = "جان بی‌نهایت"
+cheat4_code = "AB2A-AACN"
+cheat4_enable = false
+
+cheat5_desc = "تقریباً نسوز شدن / آسیب‌ناپذیری نسبی"
+cheat5_code = "J78A-AEWC"
+cheat5_enable = false
+
+cheat6_desc = "صدمه ندیدن از تیغ‌های کف زمین"
+cheat6_code = "AATT-B62J"
+cheat6_enable = false
+
+cheat7_desc = "آیتم افزایش سلامتی ۱ خانه به جای ۲ خانه بازیابی می‌کند"
+cheat7_code = "AV3A-B666"
+cheat7_enable = false
+
+cheat8_desc = "آیتم افزایش سلامتی ۳ خانه بازیابی می‌کند"
+cheat8_code = "BV3A-B666"
+cheat8_enable = false
+
+cheat9_desc = "آیتم افزایش سلامتی ۴ خانه بازیابی می‌کند"
+cheat9_code = "CB3A-B666"
+cheat9_enable = false
+
+cheat10_desc = "آیتم افزایش سلامتی، درجه سلامتی را کاملاً پر می‌کند"
+cheat10_code = "JB3A-B666"
+cheat10_enable = false
+
+cheat11_desc = "ارزش آیتم افزایش سلامتی برابر با یک جان اضافی (1-Up)"
+cheat11_code = "1K3A-BE6Y"
+cheat11_enable = false
+
+cheat12_desc = "آیتم جان اضافی (1-Up) ۲ جان به جای ۱ جان می‌دهد"
+cheat12_code = "AK2A-AAB2"
+cheat12_enable = false
+
+cheat13_desc = "آیتم جان اضافی (1-Up) ۳ جان می‌دهد"
+cheat13_code = "AP2A-AAB2"
+cheat13_enable = false
+
+cheat14_desc = "آیتم جان اضافی (1-Up) ۵ جان می‌دهد"
+cheat14_code = "AZ2A-AAB2"
+cheat14_enable = false
+
+cheat15_desc = "آیتم جان اضافی (1-Up) ۱۰ جان می‌دهد"
+cheat15_code = "CB2A-AAB2"
+cheat15_enable = false
+
+cheat16_desc = "شروع بازی با ۱ کانتینیو / کردیت"
+cheat16_code = "AFWA-AABC"
+cheat16_enable = false
+
+cheat17_desc = "شروع بازی با ۲ کانتینیو / کردیت"
+cheat17_code = "AKWA-AABC"
+cheat17_enable = false
+
+cheat18_desc = "شروع بازی با ۱۰ کانتینیو / کردیت"
+cheat18_code = "BKWA-AABC"
+cheat18_enable = false
+
+cheat19_desc = "کانتینیو / کردیت بی‌نهایت"
+cheat19_code = "BDCA-EA9E"
+cheat19_enable = false
+
+cheat20_desc = "شروع از ماموریت ۲"
+cheat20_code = "AKWA-BA20+FKWA-B924+AKWA-AA26"
+cheat20_enable = false
+
+cheat21_desc = "شروع از ماموریت ۳"
+cheat21_code = "AVWA-BA20+FKWA-B924+AKWA-AA26"
+cheat21_enable = false
+
+cheat22_desc = "شروع از ماموریت ۴"
+cheat22_code = "A3WA-BA20+FKWA-B924+AKWA-AA26"
+cheat22_enable = false
+
+cheat23_desc = "شروع از ماموریت ۵"
+cheat23_code = "BBWA-BA20+FKWA-B924+AKWA-AA26"
+cheat23_enable = false
+
+cheat24_desc = "شروع از ماموریت ۶"
+cheat24_code = "BKWA-BA20+FKWA-B924+AKWA-AA26"
+cheat24_enable = false
+
+cheat25_desc = "شروع از ماموریت ۷"
+cheat25_code = "BVWA-BA20+FKWA-B924+AKWA-AA26"
+cheat25_enable = false
+
+cheat26_desc = "شروع از ماموریت ۸"
+cheat26_code = "B3WA-BA20+FKWA-B924+AKWA-AA26"
+cheat26_enable = false
+
+cheat27_desc = "سلامتی / انرژی بی‌نهایت"
+cheat27_code = "AK3A-AA84"
+cheat27_enable = false
+
+cheat28_desc = "جان بی‌نهایت (روش دوم)"
+cheat28_code = "RZ2A-A6VR"
+cheat28_enable = false
+
+cheat29_desc = "نسوز شدن (Invincibility)"
+cheat29_code = "ATWT-AA4C"
+cheat29_enable = false
+
+cheat30_desc = "سلامتی / انرژی بی‌نهایت (بازیکن اول - کد RAM)"
+cheat30_code = "FFFF28:0016"
+cheat30_enable = false
+
+cheat31_desc = "جان بی‌نهایت (بازیکن اول - کد RAM)"
+cheat31_code = "FFFF38:0009"
+cheat31_enable = false
+
+cheat32_desc = "سوخت / تیر شعله‌افکن بی‌نهایت (کد RAM)"
+cheat32_code = "FFF0E6:0001+FFF0F8:0001"
+cheat32_enable = false
+
+cheat33_desc = "استفاده بی‌نهایت از شعله‌افکن + دریافت اسلحه با انتخاب خانه آن"
+cheat33_code = "A2YA-AA3A"
+cheat33_enable = false
+
+cheat34_desc = "کد اصلی (Master Code)"
+cheat34_code = "BJBT-AA38"
+cheat34_enable = false
+
+cheat35_desc = "نسوز شدن (کد RAM)"
+cheat35_code = "FFD1F0:00FF"
+cheat35_enable = false
+
+cheat36_desc = "کشتن دشمنان با یک ضربه / تیر"
+cheat36_code = "ALBT-AA9L+AX5A-AA74+AA4A-AAAE"
+cheat36_enable = false
+
+cheat37_desc = "کشتن غول‌ها / بوس‌ها با یک ضربه / تیر"
+cheat37_code = "AM1A-AA38+ALST-AA96+AX0T-AA9G"
+cheat37_enable = false
+
+cheat38_desc = "نسوز شدن کامل (ترکیبی)"
+cheat38_code = "RZ7T-A6ZY+RYWT-A6V4+RZ3A-A60A+RYTT-A6WY"
+cheat38_enable = false
+
+cheat39_desc = "فعال‌سازی انتخاب مرحله (فشردن چپ+پایین+A+B+C بعد از صفحه تنظیمات - کد RAM)"
+cheat39_code = "FFFF14:0001"
+cheat39_enable = false
+
+cheat40_desc = "فعال‌سازی انتخاب مرحله (فشردن چپ+پایین+A+B+C بعد از صفحه تنظیمات)"
+cheat40_code = "RE9T-G6TG"
+cheat40_enable = false
+
+cheat41_desc = "غیرفعال‌سازی قرمز شدن صفحه"
+cheat41_code = "AJBT-AA4J"
+cheat41_enable = false
+
+cheat42_desc = "پرش بلندتر (توضیحات را ببینید)"
+cheat42_code = "86GT-B98R"
+cheat42_enable = false
+
+cheat43_desc = "پرش بسیار بلندتر (توضیحات را ببینید)"
+cheat43_code = "8TGT-B98R"
+cheat43_enable = false
+
+cheat44_desc = "فرود کند و ماه مانند هنگام پرش یا سقوط (توضیحات را ببینید)"
+cheat44_code = "AESA-AAAY+AESA-AAAN"
+cheat44_enable = false
+
+cheat45_desc = "نیفتادن از لبه‌ها هنگام راه رفتن / راه رفتن روی هوا (توضیحات را ببینید)"
+cheat45_code = "RYSA-A6YW"
+cheat45_enable = false
+
+cheat46_desc = "امکان انتخاب تا ۱۵ جان در صفحه تنظیمات (علامت ؟ یعنی ۱۵ جان)"
+cheat46_code = "A69A-GAAA"
+cheat46_enable = false
+
+cheat47_desc = "تغییر دهنده موزیک (کد تغییر دهنده/توضیحات را ببینید)"
+cheat47_code = ""
+cheat47_enable = false
+
+cheat48_desc = "همیشه در حداکثر بودن شارژ شعله‌افکن (کد RAM)"
+cheat48_code = "FFFF2B:0070"
+cheat48_enable = false
+
+cheat49_desc = "همیشه در حداکثر بودن شارژ شعله‌افکن"
+cheat49_code = "AK2A-AA8J"
+cheat49_enable = false

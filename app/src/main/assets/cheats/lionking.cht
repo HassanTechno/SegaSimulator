@@ -1,0 +1,301 @@
+cheats = 75
+
+cheat0_desc = "تقریباً نسوز شدن"
+cheat0_code = "ABZB-WAG6"
+cheat0_enable = false
+
+cheat1_desc = "جان بی‌نهایت"
+cheat1_code = "AV6B-4A5G"
+cheat1_enable = false
+
+cheat2_desc = "ادامه بازی (Continue) بی‌نهایت"
+cheat2_code = "PVYV-4A4G"
+cheat2_enable = false
+
+cheat3_desc = "شروع بازی با گیج‌کننده نئره/غرش ۲ برابر حد معمول"
+cheat3_code = "EB5B-4ABA"
+cheat3_enable = false
+
+cheat4_desc = "شروع بازی با گیج‌کننده نئره/غرش ۳ برابر حد معمول"
+cheat4_code = "GB5B-4ABA"
+cheat4_enable = false
+
+cheat5_desc = "شروع بازی با سلامتی ۲ برابر حد معمول"
+cheat5_code = "BB5B-4ABT"
+cheat5_enable = false
+
+cheat6_desc = "شروع بازی با سلامتی ۳ برابر حد معمول"
+cheat6_code = "BV5B-4ABT"
+cheat6_enable = false
+
+cheat7_desc = "شروع بازی بدون امکان ادامه (۰ Continue)"
+cheat7_code = "AB4B-4ACE"
+cheat7_enable = false
+
+cheat8_desc = "شروع بازی با ۳ حق ادامه (3 Continues)"
+cheat8_code = "AP4B-4ACE"
+cheat8_enable = false
+
+cheat9_desc = "شروع بازی با ۵ حق ادامه (5 Continues)"
+cheat9_code = "AZ4B-4ACE"
+cheat9_enable = false
+
+cheat10_desc = "پر شدن سریع‌تر درجه غرش"
+cheat10_code = "SHRT-ST04"
+cheat10_enable = false
+
+cheat11_desc = "کم نشدن درجه غرش هنگام غرش کردن"
+cheat11_code = "A3XV-WA7J"
+cheat11_enable = false
+
+cheat12_desc = "کم نشدن درجه غرش هنگام ضربه خوردن"
+cheat12_code = "A3ZB-WA3E"
+cheat12_enable = false
+
+cheat13_desc = "سوسک آبی هیچ مقداری به درجه اضافه نمی‌کند"
+cheat13_code = "AD6V-TAH2"
+cheat13_enable = false
+
+cheat14_desc = "سوسک آبی ۱/۲ مقدار معمول اضافه می‌کند"
+cheat14_code = "AX6V-TAH2"
+cheat14_enable = false
+
+cheat15_desc = "سوسک آبی ۲ برابر مقدار معمول اضافه می‌کند"
+cheat15_code = "CD6V-TAH2"
+cheat15_enable = false
+
+cheat16_desc = "سوسک آبی ۳ برابر مقدار معمول اضافه می‌کند"
+cheat16_code = "DD6V-TAH2"
+cheat16_enable = false
+
+cheat17_desc = "حشره قرمز آفریقایی هیچ سلامتی اضافه نمی‌کند"
+cheat17_code = "AD6B-TAA6"
+cheat17_enable = false
+
+cheat18_desc = "حشره قرمز آفریقایی ۱/۲ مقدار معمول سلامتی اضافه می‌کند"
+cheat18_code = "AH6B-TAA6"
+cheat18_enable = false
+
+cheat19_desc = "حشره قرمز آفریقایی ۲ برابر مقدار معمول سلامتی اضافه می‌کند"
+cheat19_code = "AX6B-TAA6"
+cheat19_enable = false
+
+cheat20_desc = "حشره قرمز آفریقایی ۳ برابر مقدار معمول سلامتی اضافه می‌کند"
+cheat20_code = "A56B-TAA6"
+cheat20_enable = false
+
+cheat21_desc = "سوسک معمولی هیچ سلامتی بازیابی نمی‌کند"
+cheat21_code = "AD4B-TAF2"
+cheat21_enable = false
+
+cheat22_desc = "سوسک معمولی ۱/۲ مقدار معمول سلامتی بازیابی می‌کند"
+cheat22_code = "AM4B-TAF2"
+cheat22_enable = false
+
+cheat23_desc = "سوسک طرح‌دار هیچ سلامتی بازیابی نمی‌کند"
+cheat23_code = "BD4V-TA2T"
+cheat23_enable = false
+
+cheat24_desc = "آیتم جان اضافه (1UP) هیچ جانی اضافه نمی‌کند"
+cheat24_code = "AD7V-TAF0"
+cheat24_enable = false
+
+cheat25_desc = "آیتم جان اضافه (1UP) ۲ جان اضافه می‌دهد"
+cheat25_code = "AM7V-TAF0"
+cheat25_enable = false
+
+cheat26_desc = "آیتم جان اضافه (1UP) ۳ جان اضافه می‌دهد"
+cheat26_code = "AS7V-TAF0"
+cheat26_enable = false
+
+cheat27_desc = "آیتم چرخه زندگی (Circle of Life) هیچ حق ادامه‌ای اضافه نمی‌کند"
+cheat27_code = "AD8V-TAEL"
+cheat27_enable = false
+
+cheat28_desc = "آیتم چرخه زندگی (Circle of Life) ۲ حق ادامه اضافه می‌کند"
+cheat28_code = "AM8V-TAEL"
+cheat28_enable = false
+
+cheat29_desc = "آیتم چرخه زندگی (Circle of Life) ۳ حق ادامه اضافه می‌کند"
+cheat29_code = "AS8V-TAEL"
+cheat29_enable = false
+
+cheat30_desc = "شروع از مرحله ۲ (Can't Wait To Be King)"
+cheat30_code = "AK4V-5A8W"
+cheat30_enable = false
+
+cheat31_desc = "شروع از مرحله ۳ (The Elephant Graveyard)"
+cheat31_code = "AP4V-5A8W"
+cheat31_enable = false
+
+cheat32_desc = "شروع از مرحله ۴ (The Stampede)"
+cheat32_code = "AV4V-5A8W"
+cheat32_enable = false
+
+cheat33_desc = "شروع از مرحله ۵ (Simba's Exile)"
+cheat33_code = "AZ4V-5A8W"
+cheat33_enable = false
+
+cheat34_desc = "شروع از مرحله ۶ (Hakuna Matata)"
+cheat34_code = "A34V-5A8W"
+cheat34_enable = false
+
+cheat35_desc = "شروع از مرحله ۷ (Simba's Destiny)"
+cheat35_code = "A74V-5A8W"
+cheat35_enable = false
+
+cheat36_desc = "شروع از مرحله ۸ (Be Prepared)"
+cheat36_code = "BB4V-5A8W"
+cheat36_enable = false
+
+cheat37_desc = "شروع از مرحله ۹ (Simba's Return)"
+cheat37_code = "BF4V-5A8W"
+cheat37_enable = false
+
+cheat38_desc = "شروع از مرحله ۱۰ (Pride Rock)"
+cheat38_code = "BK4V-5A8W"
+cheat38_enable = false
+
+cheat39_desc = "شروع از مرحله بونوس (Bug Toss)"
+cheat39_code = "BP4V-5A8W"
+cheat39_enable = false
+
+cheat40_desc = "شروع از مرحله بونوس (Bug Hunt 1)"
+cheat40_code = "BV4V-5A8W"
+cheat40_enable = false
+
+cheat41_desc = "شروع از مرحله بونوس (Bug Hunt 2)"
+cheat41_code = "BZ4V-5A8W"
+cheat41_enable = false
+
+cheat42_desc = "شروع از مرحله بونوس (Bug Hunt 3)"
+cheat42_code = "B34V-5A8W"
+cheat42_enable = false
+
+cheat43_desc = "سلامتی / انرژی بی‌نهایت"
+cheat43_code = "A3ZB-WA84"
+cheat43_enable = false
+
+cheat44_desc = "غرش بی‌نهایت"
+cheat44_code = "A5RT-RR82"
+cheat44_enable = false
+
+cheat45_desc = "نسوز شدن کامل"
+cheat45_code = "FDRT-RN6Y"
+cheat45_enable = false
+
+cheat46_desc = "شروع بازی با ۱ جان"
+cheat46_code = "AF5B-4AB2+AFZV-4AA0"
+cheat46_enable = false
+
+cheat47_desc = "شروع بازی با ۵ جان"
+cheat47_code = "AZ5B-4AB2+AZZV-4AA0"
+cheat47_enable = false
+
+cheat48_desc = "شروع بازی با ۷ جان"
+cheat48_code = "A75B-4AB2+A7ZV-4AA0"
+cheat48_enable = false
+
+cheat49_desc = "شروع بازی با ۹ جان"
+cheat49_code = "BF5B-4AB2+BFZV-4AA0"
+cheat49_enable = false
+
+cheat50_desc = "سلامتی بی‌نهایت (کد RAM)"
+cheat50_code = "FFCCF6:0005"
+cheat50_enable = false
+
+cheat51_desc = "جان بی‌نهایت (کد RAM)"
+cheat51_code = "FFCCEE:0003"
+cheat51_enable = false
+
+cheat52_desc = "نسوز شدن کامل (کد RAM)"
+cheat52_code = "FF9414:00FF"
+cheat52_enable = false
+
+cheat53_desc = "غرش بی‌نهایت (کد RAM)"
+cheat53_code = "FFCCF2:0030"
+cheat53_enable = false
+
+cheat54_desc = "منوی انتخاب مرحله (کد RAM)"
+cheat54_code = "FFF288:0000"
+cheat54_enable = false
+
+cheat55_desc = "فعال کردن حالت تقلب / نسوز شدن (کد RAM)"
+cheat55_code = "FFF288:0001"
+cheat55_enable = false
+
+cheat56_desc = "پرش شناور / معلق در هوا (کد RAM)"
+cheat56_code = "FF940A:00FE"
+cheat56_enable = false
+
+cheat57_desc = "تغییر دهنده شخصیت (کد RAM)"
+cheat57_code = "FFCCFA:0000"
+cheat57_enable = false
+
+cheat58_desc = "سیمبای بسیار سریع (Hyper Simba - کد RAM)"
+cheat58_code = "FF9368:0000+FF93E8:0000"
+cheat58_enable = false
+
+cheat59_desc = "راه رفتن روی هوا (سمت چپ)"
+cheat59_code = "ABDB-WA2E"
+cheat59_enable = false
+
+cheat60_desc = "راه رفتن روی هوا (سمت راست)"
+cheat60_code = "ABAV-WA5J"
+cheat60_enable = false
+
+cheat61_desc = "آسیب ندیدن از دشمنان و موانع"
+cheat61_code = "RF6B-46X0"
+cheat61_enable = false
+
+cheat62_desc = "پرش بلندتر (سیمبای کوچک)"
+cheat62_code = "ACKB-WTKC"
+cheat62_enable = false
+
+cheat63_desc = "پرش بسیار بلندتر (سیمبای کوچک)"
+cheat63_code = "ACKB-XNBC"
+cheat63_enable = false
+
+cheat64_desc = "فرود آهسته فضایی هنگام پرش یا سقوط (سیمبای کوچک)"
+cheat64_code = ""
+cheat64_enable = false
+
+cheat65_desc = "فرود بسیار آهسته فضایی هنگام پرش یا سقوط (سیمبای کوچک)"
+cheat65_code = "TCKB-WAHL"
+cheat65_enable = false
+
+cheat66_desc = "امکان پرش و عبور از میان صخره‌ها و موانع بالای سر"
+cheat66_code = "REYT-A6V4+BTYT-AA5E"
+cheat66_enable = false
+
+cheat67_desc = "عبور از داخل صخره‌ها، دیوارها و..."
+cheat67_code = "RYXA-A60E"
+cheat67_enable = false
+
+cheat68_desc = "فشردن دکمه A در منوی تنظیمات برای ورود به صفحه نسوز شدن و انتخاب مرحله"
+cheat68_code = "97KC-WNDJ"
+cheat68_enable = false
+
+cheat69_desc = "غرش بی‌نهایت (روش دوم)"
+cheat69_code = "A3XV-WA7J+A3ZB-WA3E"
+cheat69_enable = false
+
+cheat70_desc = "فشردن دکمه Start در منوی تنظیمات برای باز کردن منوی تقلب"
+cheat70_code = "FFFEB1:0004"
+cheat70_enable = false
+
+cheat71_desc = "فعال کردن سلامتی بی‌نهایت دیباگ"
+cheat71_code = "FFF288:0001"
+cheat71_enable = false
+
+cheat72_desc = "غیرفعال کردن سلامتی بی‌نهایت دیباگ"
+cheat72_code = "FFF288:0000"
+cheat72_enable = false
+
+cheat73_desc = "پرش بلندتر (سیمبای بالغ)"
+cheat73_code = "ACKB-WTJ4"
+cheat73_enable = false
+
+cheat74_desc = "پرش بسیار بلندتر (سیمبای بالغ)"
+cheat74_code = "ACKB-XNA4"
+cheat74_enable = false

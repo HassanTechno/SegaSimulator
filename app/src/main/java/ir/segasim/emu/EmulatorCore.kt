@@ -76,6 +76,11 @@ object EmulatorCore {
 
     external fun nativeReset()
 
+    /** تقلب‌ها را از نو اعمال می‌کند؛ کدها با + هم می‌توانند چند patch باشند. */
+    external fun nativeApplyCheats(codes: Array<String>)
+
+    external fun nativeCheatReset()
+
     /** SRAM باتری‌خور بازی (ذخیره‌ی داخل خود بازی مثل Shining Force). */
     external fun nativeSramSize(): Int
 

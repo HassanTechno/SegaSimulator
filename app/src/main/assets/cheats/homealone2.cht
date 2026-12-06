@@ -1,0 +1,41 @@
+cheats = 10
+
+cheat0_desc = "سلامتی / انرژی بی‌نهایت"
+cheat0_code = "9VMT-BCAE+NPMT-AAAG+XFMT-BBAJ"
+cheat0_enable = false
+
+cheat1_desc = "شروع بازی با ۲۵۵ جان"
+cheat1_code = "96RT-AABT"
+cheat1_enable = false
+
+cheat2_desc = "جان بی‌نهایت"
+cheat2_code = "ALCA-CA9E"
+cheat2_enable = false
+
+cheat3_desc = "شروع بازی با ۳ برابر سلامتی / انرژی بیشتر"
+cheat3_code = "WBYT-CAA2"
+cheat3_enable = false
+
+cheat4_desc = "سلامتی بی‌نهایت (کد RAM)"
+cheat4_code = "FF9098:0063"
+cheat4_enable = false
+
+cheat5_desc = "جان بی‌نهایت (کد RAM)"
+cheat5_code = "FF9114:0009"
+cheat5_enable = false
+
+cheat6_desc = "دور زدن قفل منطقه‌ای (Regional Lockout)"
+cheat6_code = "EAAT-AL1T"
+cheat6_enable = false
+
+cheat7_desc = "دور زدن قفل منطقه‌ای (روش دوم)"
+cheat7_code = "EAAT-AY1T"
+cheat7_enable = false
+
+cheat8_desc = "نسوز شدن با ۱ ضربه (کد RAM)"
+cheat8_code = "FF9052:0010"
+cheat8_enable = false
+
+cheat9_desc = "توقف بازی (Pause) و فشردن دکمه A برای منوی اشکال‌زدایی (Debug Menu)"
+cheat9_code = "BJTA-AA3R"
+cheat9_enable = false

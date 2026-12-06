@@ -1,0 +1,17 @@
+cheats = 4
+
+cheat0_desc = "توقف تایمر برای بازیکن ۱ در رویداد مَوْگول (Mogul)"
+cheat0_code = "AMPA-EA50"
+cheat0_enable = false
+
+cheat1_desc = "حرکت تایمر با نصف سرعت در رویدادهای داون‌هیل، سوپر جی، اسلالوم بزرگ و اسلالوم"
+cheat1_code = "SHCT-FE16"
+cheat1_enable = false
+
+cheat2_desc = "توقف تایمر در رویدادهای داون‌هیل، سوپر جی، اسلالوم بزرگ و اسلالوم"
+cheat2_code = "AXCT-EA96"
+cheat2_enable = false
+
+cheat3_desc = "مهمات نامحدود (بیاتلون)"
+cheat3_code = "FFE65E:0009"
+cheat3_enable = false

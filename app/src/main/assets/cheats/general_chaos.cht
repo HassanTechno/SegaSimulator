@@ -1,0 +1,61 @@
+cheats = 15
+
+cheat0_desc = "کد اصلی (Master Code)"
+cheat0_code = "RH8T-86VA"
+cheat0_enable = false
+
+cheat1_desc = "سلامتی بی‌نهایت تیم آبی در نبرد (روی تیم‌های ۲ نفره کار نمی‌کند)"
+cheat1_code = "NW5T-3WBR"
+cheat1_enable = false
+
+cheat2_desc = "سلامتی بی‌نهایت تیم ۲ نفره آبی در نبرد"
+cheat2_code = "SDFA-3WC8+SDFA-3WDE"
+cheat2_enable = false
+
+cheat3_desc = "شروع نبرد تیم قرمز با سلامتی بسیار کم"
+cheat3_code = "AL5T-2AFC"
+cheat3_enable = false
+
+cheat4_desc = "پزشک / امدادگر بی‌نهایت برای تیم آبی"
+cheat4_code = "AT4T-4A32"
+cheat4_enable = false
+
+cheat5_desc = "مرگ اعضای تیم قرمز در صورت استفاده از امدادگر"
+cheat5_code = "ACVT-2AG6"
+cheat5_enable = false
+
+cheat6_desc = "شروع بازی تیم قرمز بدون هیچ امدادگری"
+cheat6_code = "AAPA-AAA8"
+cheat6_enable = false
+
+cheat7_desc = "سلامتی تقریباً بی‌نهایت تیم آبی در مبارزات تن‌به‌تن (Close Combat)"
+cheat7_code = "9TET-CAEG"
+cheat7_enable = false
+
+cheat8_desc = "شکست دادن تیم قرمز تنها با ۱ ضربه در مبارزات تن‌به‌تن"
+cheat8_code = "AEET-CAEA"
+cheat8_enable = false
+
+cheat9_desc = "سلامتی بی‌نهایت تیم آبی در مبارزات تن‌به‌تن (کد RAM)"
+cheat9_code = "FFD3E4:0009"
+cheat9_enable = false
+
+cheat10_desc = "بدون سلامتی / جان برای تیم قرمز در مبارزات تن‌به‌تن (کد RAM)"
+cheat10_code = "FFDDB0:0000"
+cheat10_enable = false
+
+cheat11_desc = "خاموش کردن جلوه‌های صوتی (SFX - کد RAM)"
+cheat11_code = "FFD3C8:0000"
+cheat11_enable = false
+
+cheat12_desc = "تنظیم سلامتی تیم آبی روی ۱۰۰٪ (کد RAM)"
+cheat12_code = "FFD252:0064+FFD3F4:0064+FFD596:0064+FFD738:0064+FFD8DA:0064"
+cheat12_enable = false
+
+cheat13_desc = "صفر کردن سلامتی تیم قرمز (کد RAM)"
+cheat13_code = "FFDA7C:0000+FFDC1E:0000+FFDDC0:0000+FFDF62:0000+FFE104:0000"
+cheat13_enable = false
+
+cheat14_desc = "تکمیل خودکار ماموریت ویژه (کد RAM)"
+cheat14_code = "FFE4E2:0001"
+cheat14_enable = false

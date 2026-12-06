@@ -1,0 +1,149 @@
+cheats = 37
+
+cheat0_desc = "داشتن تمام زمردهای آشوب (Chaos Emeralds)"
+cheat0_code = "FF4F92:0007"
+cheat0_enable = false
+
+cheat1_desc = "شکست‌ناپذیری"
+cheat1_code = "CC5A-CN4L"
+cheat1_enable = false
+
+cheat2_desc = "دموی بی‌پایان"
+cheat2_code = "AJCA-AABY"
+cheat2_enable = false
+
+cheat3_desc = "توقف انیمیشن‌ها"
+cheat3,code = "AJLA-AACG"
+cheat3_enable = false
+
+cheat4_desc = "منوی انتخاب مرحله همیشه در شروع مرحله ظاهر می‌شود"
+cheat4_code = "AJNA-AA32"
+cheat4_enable = false
+
+cheat5_desc = "سونیک نامرئی، به جز سایه"
+cheat5_code = "AJNA-AAWT"
+cheat5_enable = false
+
+cheat6_desc = "جان نامحدود"
+cheat6_code = "ATEA-AA5J"
+cheat6_enable = false
+
+cheat7_desc = "هنگام ضربه خوردن حلقه از دست ندهید"
+cheat7_code = "BL5T-CA2W"
+cheat7_enable = false
+
+cheat8_desc = "پس از جمع‌آوری ۵ پرنده اول در مرحله اول، برای رفتن به مراحل بعدی نیازی به جمع‌آوری بیشتر ندارید"
+cheat8_code = "AVSA-AA44"
+cheat8_enable = false
+
+cheat9_desc = "در مراحل ویژه (Special Stages) حلقه از دست ندهید"
+cheat9_code = "AMJA-CA42"
+cheat9_enable = false
+
+cheat10_desc = "همیشه به مرحله ویژه بروید"
+cheat10_code = "DADA-AAAR"
+cheat10_enable = false
+
+cheat11_desc = "اسپین داش خودکار (Auto Spin Dash)"
+cheat11_code = "MA3A-AAAT"
+cheat11_enable = false
+
+cheat12_desc = "پرش از مراحل (Skip Levels)"
+cheat12_code = "AADA-AAAE"
+cheat12_enable = false
+
+cheat13_desc = "حلقه‌های نامحدود"
+cheat13_code = "FF0A5A:0064"
+cheat13_enable = false
+
+cheat14_desc = "جان نامحدود"
+cheat14_code = "FF0680:0003"
+cheat14_enable = false
+
+cheat15_desc = "تعداد پرندگان (Flickies) جمع‌آوری‌شده"
+cheat15_code = "FF0A8E:0000"
+cheat15_enable = false
+
+cheat16_desc = "سونیک هنگام ضربه خوردن چشمک نمی‌زند"
+cheat16_code = "HW5A-CA5N"
+cheat16_enable = false
+
+cheat17_desc = "با ضربه خوردن حداقل ۲۵ حلقه دریافت کنید"
+cheat17_code = "ACDT-CA9G"
+cheat17_enable = false
+
+cheat18_desc = "کشتن غول‌ها با یک ضربه (1 Hit Kill Bosses)"
+cheat18_code = "PDSA-AEYC+PB1A-AEYT+PD6A-AEV2+PCST-AEXG+PE0A-CEYT"
+cheat18_enable = false
+
+cheat19_desc = "فعال‌سازی انتخاب مرحله + پرش از مرحله با فشار دادن A در حالت مکث"
+cheat19_code = "RECA-A6W6+RFLT-A6X0"
+cheat19_enable = false
+
+cheat20_desc = "حفظ پرندگان (Flickies) پس از برخورد با دشمنان"
+cheat20_code = "RZSA-A6W4"
+cheat20_enable = false
+
+cheat21_desc = "فعال‌سازی انتخاب مرحله + پرش از مرحله با فشار دادن A در حالت مکث"
+cheat21_code = ""
+cheat21_enable = false
+
+cheat22_desc = "شکست‌ناپذیری"
+cheat22_code = ""
+cheat22_enable = false
+
+cheat23_desc = "شکست‌ناپذیری (غیرفعال‌سازی تشخیص برخورد)"
+cheat23_code = "R06T-C6Z8+R07A-C60C+R0CA-A6YC+RZ1T-A6YT+RY6T-A6Y6+R0RT-A6XW+R0ET-A6VE+R16A-A6YG+RYGT-C6VY+R06T-C6ZC+R05A-A61Y+R0VT-A6T8+RZ7T-C6YN+RYSA-C6TL+RYKA-C6TJ+RZPT-C6YL"
+cheat23_enable = false
+
+cheat24_desc = "شکست‌ناپذیری در مرحله ویژه"
+cheat24_code = ""
+cheat24_enable = false
+
+cheat25_desc = "هنگام راه رفتن روی لبه‌ها سقوط نکنید (راه رفتن در هوا)"
+cheat25_code = "AVAT-AA4T"
+cheat25_enable = false
+
+cheat26_desc = "چشمک زدن ۱.۵ برابر طولانی‌تر پس از ضربه خوردن"
+cheat26_code = "0W5A-CAFC"
+cheat26_enable = false
+
+cheat27_desc = "چشمک زدن ۲ برابر طولانی‌تر پس از ضربه خوردن"
+cheat27_code = "985A-CAFC"
+cheat27_enable = false
+
+cheat28_desc = "ارزش هر حلقه ۲ برابر"
+cheat28_code = "SGTT-DJXR+ALTT-CACT"
+cheat28_enable = false
+
+cheat29_desc = "ارزش هر حلقه ۳ برابر"
+cheat29_code = "SGTT-DNXR+ARTT-CACT"
+cheat29_enable = false
+
+cheat30_desc = "ارزش هر حلقه ۴ برابر"
+cheat30_code = "SGTT-DTXR+AWTT-CACT"
+cheat30_enable = false
+
+cheat31_desc = "ارزش هر حلقه ۸ برابر"
+cheat31_code = "SGTT-DAXR+BCTT-CACT"
+cheat31_enable = false
+
+cheat32_desc = "شروع با ۵ جان"
+cheat32_code = "REFA-A6TJ+ATFA-AAAN"
+cheat32_enable = false
+
+cheat33_desc = "شروع با ۷ جان"
+cheat33_code = "REFA-A6TJ+A2FA-AAAN"
+cheat33_enable = false
+
+cheat34_desc = "شروع با ۹ جان"
+cheat34_code = "REFA-A6TJ+BAFA-AAAN"
+cheat34_enable = false
+
+cheat35_desc = "امکان خروج از بخش/مرحله حتی بدون داشتن هیچ پرنده‌ای (Flickies)"
+cheat35_code = "RHGT-A61J"
+cheat35_enable = false
+
+cheat36_desc = "جمع‌آوری حلقه‌ها از هر نقطه‌ای"
+cheat36_code = "NLTA-CA3R"
+cheat36_enable = false

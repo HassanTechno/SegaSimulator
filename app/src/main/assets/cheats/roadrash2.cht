@@ -1,0 +1,1133 @@
+cheats = 283
+
+cheat0_desc = "نسوز شدن / آسیب‌ناپذیری"
+cheat0_code = "BD3T-AA8C"
+cheat0_enable = false
+
+cheat1_desc = "نیترو بی‌نهایت"
+cheat1_code = "AXXT-AA4L"
+cheat1_enable = false
+
+cheat2_desc = "حالت شب"
+cheat2_code = "MMCT-AZFW"
+cheat2_enable = false
+
+cheat3_desc = "حالت ماشین"
+cheat3_code = "CBNA-CP22"
+cheat3_enable = false
+
+cheat4_desc = "تغییر رنگ موتور به رنگ هوش مصنوعی (CPU)"
+cheat4_code = "CBNA-CPZR"
+cheat4_enable = false
+
+cheat5_desc = "همه موتورسواران هم‌رنگ شما می‌شوند"
+cheat5_code = "RNET-CFER"
+cheat5_enable = false
+
+cheat6_desc = "موتورسوار شفاف (دیدن پشت راننده)"
+cheat6_code = "AWVT-AAHT"
+cheat6_enable = false
+
+cheat7_desc = "کد اصلی / مستر کد (Must Be Entered)"
+cheat7_code = "RH6A-86YJ"
+cheat7_enable = false
+
+cheat8_desc = "شروع بازیکن ۱ با موتور Wildthing 2000"
+cheat8_code = "B6ST-AAEG"
+cheat8_enable = false
+
+cheat9_desc = "تغییر پیست‌ها و ظاهر شدن صفحه کیلومتر بزرگ در افق"
+cheat9_code = "BL3T-A4WW"
+cheat9_enable = false
+
+cheat10_desc = "چمن‌های چشمک‌زن سفید"
+cheat10_code = "BC3T-A0WW"
+cheat10_enable = false
+
+cheat11_desc = "کاهش ارتفاع زاویه دوربین (حدود ۱ متر پایین‌تر)"
+cheat11_code = "AG5T-AE52"
+cheat11_enable = false
+
+cheat12_desc = "کاهش شدید ارتفاع زاویه دوربین"
+cheat12_code = "AG5T-AEX2"
+cheat12_enable = false
+
+cheat13_desc = "موتور Diablo 1000N رایگان می‌شود"
+cheat13_code = "ACST-AAF2"
+cheat13_enable = false
+
+cheat14_desc = "موتور Banzai 7.11N رایگان می‌شود"
+cheat14_code = "ACST-AAF0"
+cheat14_enable = false
+
+cheat15_desc = "موتور Diablo 1000 رایگان می‌شود"
+cheat15_code = "ACST-AAGC"
+cheat15_enable = false
+
+cheat16_desc = "کند کردن شدید سرعت بازی"
+cheat16_code = "AMTA-AA3R"
+cheat16_enable = false
+
+cheat17_desc = "کند کردن اندک سرعت بازی"
+cheat17_code = "AMTA-AA3R+ASTA-AABY"
+cheat17_enable = false
+
+cheat18_desc = "عدم دریافت آسیب هنگام تصادف شاخ‌به‌شاخ با ماشین‌ها"
+cheat18_code = "AW3T-CA7E"
+cheat18_enable = false
+
+cheat19_desc = "عدم دریافت آسیب هنگام برخورد با تابلوهای جاده"
+cheat19_code = "AW1T-CA56"
+cheat19_enable = false
+
+cheat20_desc = "عدم دریافت آسیب هنگام برخورد با درختان"
+cheat20_code = "AW2A-CA6C"
+cheat20_enable = false
+
+cheat21_desc = "شتاب‌گیری سریع‌تر موتور اولیه (Shuriken 400) از حالت توقف کامل"
+cheat21_code = "H36A-EAFJ"
+cheat21_enable = false
+
+cheat22_desc = "شتاب‌گیری بسیار سریع‌تر موتور اولیه از حالت توقف کامل"
+cheat22_code = "PV6A-EAFJ"
+cheat22_enable = false
+
+cheat23_desc = "شتاب‌گیری بسیار سریع‌تر موتور اولیه در دنده آخر (دنده ۵)"
+cheat23_code = "FB6A-EAFW"
+cheat23_enable = false
+
+cheat24_desc = "افزایش حداکثر سرعت موتور اولیه به ۱۵۰ مایل بر ساعت (به جای ۱۲۰)"
+cheat24_code = "XB6A-FYP8"
+cheat24_enable = false
+
+cheat25_desc = "افزایش حداکثر سرعت موتور اولیه به ۲۰۰ مایل بر ساعت (به جای ۱۲۰)"
+cheat25_code = "EB6A-E6Z8"
+cheat25_enable = false
+
+cheat26_desc = "شروع موتور اولیه با ۸ نیترو (به جای صفر)"
+cheat26_code = "BB5T-EACJ"
+cheat26_enable = false
+
+cheat27_desc = "فرمان‌پذیری بسیار سریع‌تر موتور اولیه (دور زدن تیزتر)"
+cheat27_code = "LB5T-EACA"
+cheat27_enable = false
+
+cheat28_desc = "تغییر رنگ بازیکن ۱"
+cheat28_code = "XTDT-CACE"
+cheat28_enable = false
+
+cheat29_desc = "پرتاب شدن از روی موتور هنگام برخورد با درختان و موانع"
+cheat29_code = "FTJT-CADC"
+cheat29_enable = false
+
+cheat30_desc = "عدم لیز خوردن موتور اولیه (چسبندگی بسیار بهتر در پیچ‌ها)"
+cheat30_code = "EB5T-EACE"
+cheat30_enable = false
+
+cheat31_desc = "جاده‌های V شکل"
+cheat31_code = "CC3T-AABL"
+cheat31_enable = false
+
+cheat32_desc = "حالت شب با چمن‌های آبی"
+cheat32_code = "DMCT-A5FG"
+cheat32_enable = false
+
+cheat33_desc = "تغییر رنگ با برخورد به تیرک‌های کنار جاده"
+cheat33_code = "XG1T-CXTT"
+cheat33_enable = false
+
+cheat34_desc = "سرگیجه شدید بازیکن و عدم توانایی در بلند شدن"
+cheat34_code = "RHDT-CE9T"
+cheat34_enable = false
+
+cheat35_desc = "قفل شدن و عدم حرکت دوربین"
+cheat35_code = "SEZA-CPS0"
+cheat35_enable = false
+
+cheat36_desc = "تغییر رنگ بازیکن به رنگ هوش مصنوعی"
+cheat36_code = "CBNA-CP2R"
+cheat36_enable = false
+
+cheat37_desc = "تغییر رنگ راننده"
+cheat37_code = "BADT-CK3W"
+cheat37_enable = false
+
+cheat38_desc = "آسمان و جاده‌های صورتی"
+cheat38_code = "ZMCT-AZFG"
+cheat38_enable = false
+
+cheat39_desc = "ظاهر شدن همه‌چیز در وسط جاده"
+cheat39_code = "MP2T-CJEE"
+cheat39_enable = false
+
+cheat40_desc = "پس‌زمینه متحرک"
+cheat40_code = "HT1T-CRS2"
+cheat40_enable = false
+
+cheat41_desc = "شروع از مرحله ۲"
+cheat41_code = "AJST-AAF8"
+cheat41_enable = false
+
+cheat42_desc = "شروع از مرحله ۳"
+cheat42_code = "ANST-AAF8"
+cheat42_enable = false
+
+cheat43_desc = "شروع از مرحله ۴"
+cheat43_code = "ATST-AAF8"
+cheat43_enable = false
+
+cheat44_desc = "شروع از مرحله ۵"
+cheat44_code = "AYST-AAF8"
+cheat44_enable = false
+
+cheat45_desc = "شروع از مرحله مخفی ۶ (مسابقه در برابر پلیس‌ها!)"
+cheat45_code = "A2ST-AAF8"
+cheat45_enable = false
+
+cheat46_desc = "ایجاد دست‌اندازها و پرش‌های عظیم در تمام پیست‌ها"
+cheat46_code = "DR5T-AAXN"
+cheat46_enable = false
+
+cheat47_desc = "افزایش پیچ‌های جاده"
+cheat47_code = "AC4T-BA5N"
+cheat47_enable = false
+
+cheat48_desc = "مستقیم شدن تمام پیست‌ها"
+cheat48_code = "AC5T-AA1N"
+cheat48_enable = false
+
+cheat49_desc = "حذف تمام شیب‌ها و تپه‌های پیست"
+cheat49_code = "AL3T-AAKN"
+cheat49_enable = false
+
+cheat50_desc = "تغییر کامل هر ۵ پیست"
+cheat50_code = "AC3T-AA70"
+cheat50_enable = false
+
+cheat51_desc = "تغییر جذاب پیست آریزونا"
+cheat51_code = "AR3T-AAFY"
+cheat51_enable = false
+
+cheat52_desc = "تغییر ویژه پیست‌ها"
+cheat52_code = "DC3T-AJ5T"
+cheat52_enable = false
+
+cheat53_desc = "کاهش تپه‌ها و فراز و نشیب‌های جاده"
+cheat53_code = "DL3T-AAVY"
+cheat53_enable = false
+
+cheat54_desc = "۵ پیست کاملاً جدید"
+cheat54_code = "HR3T-AJXJ"
+cheat54_enable = false
+
+cheat55_desc = "ایجاد پرش‌های کوچک متعدد در پیست‌ها"
+cheat55_code = "AC3T-AE40"
+cheat55_enable = false
+
+cheat56_desc = "ایجاد پرش‌های بزرگ در پیست‌ها"
+cheat56_code = "AC5T-AE30"
+cheat56_enable = false
+
+cheat57_desc = "تغییر ظاهر پیست‌ها"
+cheat57_code = "AG3T-AE70"
+cheat57_enable = false
+
+cheat58_desc = "تغییرات متفاوت‌تر در پیست‌ها"
+cheat58_code = "AG3T-AE72"
+cheat58_enable = false
+
+cheat59_desc = "جاده‌های تقریباً صاف و بدون تپه"
+cheat59_code = "DR5T-AAE2"
+cheat59_enable = false
+
+cheat60_desc = "تبدیل پیست‌ها به حالت موتورکراس"
+cheat60_code = "AG5T-AE72"
+cheat60_enable = false
+
+cheat61_desc = "سربالایی طولانی ۴ مایلی"
+cheat61_code = "AG3T-AE52"
+cheat61_enable = false
+
+cheat62_desc = "جاده‌های مستقیم و بدون حضور پلیس"
+cheat62_code = "AG4T-AE22"
+cheat62_enable = false
+
+cheat63_desc = "پرش‌های بسیار بلند (احتمال باگ تصویری)"
+cheat63_code = "AC3T-AAG2"
+cheat63_enable = false
+
+cheat64_desc = "کد تغییر عالی پیست‌ها"
+cheat64_code = "AG5T-AE02"
+cheat64_enable = false
+
+cheat65_desc = "یک کد تغییر عالی دیگر برای پیست‌ها"
+cheat65_code = "AG3T-AEZ2"
+cheat65_enable = false
+
+cheat66_desc = "پیست‌های موتورکراس بیشتر"
+cheat66_code = "AL5T-AAP2"
+cheat66_enable = false
+
+cheat67_desc = "تقریباً بدون تپه"
+cheat67_code = "AG5T-AEY2"
+cheat67_enable = false
+
+cheat68_desc = "تغییرات بیشتر در پیست‌ها"
+cheat68_code = "AG5T-AER2"
+cheat68_enable = false
+
+cheat69_desc = "پیست‌های متفاوت با تپه‌های بسیار کوچک"
+cheat69_code = "AL5T-AAN2"
+cheat69_enable = false
+
+cheat70_desc = "پرش‌های بزرگ"
+cheat70_code = "AC5T-AAJ2"
+cheat70_enable = false
+
+cheat71_desc = "کد عالی برای تغییر پیست‌ها"
+cheat71_code = "AC5T-AAG2"
+cheat71_enable = false
+
+cheat72_desc = "پیست‌های سبک موتورکراس بیشتر"
+cheat72_code = "AC5T-AAF2"
+cheat72_enable = false
+
+cheat73_desc = "جاده‌های کاملاً مستقیم"
+cheat73_code = "BW4T-BA6T"
+cheat73_enable = false
+
+cheat74_desc = "پیست‌های فوق‌العاده پرپیچ‌وخم (بدون باگ)"
+cheat74_code = "AW4T-AJTT"
+cheat74_enable = false
+
+cheat75_desc = "تغییر جذاب پیست آلاسکا (بعد از مایل ۵)"
+cheat75_code = "BL3T-BA7T"
+cheat75_enable = false
+
+cheat76_desc = "تغییر کامل تمام پیست‌ها (بدون باگ)"
+cheat76_code = "AR3T-AAXW"
+cheat76_enable = false
+
+cheat77_desc = "پرش‌های فوق‌العاده شدید (همراه با باگ)"
+cheat77_code = ""
+cheat77_enable = false
+
+cheat78_desc = "مشابه کد قبلی"
+cheat78_code = "BC5T-AAVN"
+cheat78_enable = false
+
+cheat79_desc = "پرش‌های عظیم (پیست ورمونت بدون باگ)"
+cheat79_code = "AW5T-AATT"
+cheat79_enable = false
+
+cheat80_desc = "پیست‌های کاملاً متفاوت"
+cheat80_code = "AW3T-AAWW"
+cheat80_enable = false
+
+cheat81_desc = "مشابه کد قبلی با اندکی تغییر"
+cheat81_code = "A03T-AAWW"
+cheat81_enable = false
+
+cheat82_desc = "مشابه کد قبلی با اندکی تغییر"
+cheat82_code = "BC3T-AAWW"
+cheat82_enable = false
+
+cheat83_desc = "مشابه کد قبلی با اندکی تغییر"
+cheat83_code = "CC3T-AAWW"
+cheat83_enable = false
+
+cheat84_desc = "تمام پیست‌ها کاملاً مستقیم می‌شوند"
+cheat84_code = "BL3T-A4W2"
+cheat84_enable = false
+
+cheat85_desc = "پیست‌های متفاوت با ترافیک بیشتر و پرش‌های کوچک هر ۱/۴ مایل"
+cheat85_code = "BL3T-A4W6"
+cheat85_enable = false
+
+cheat86_desc = "پیست عادی شروع می‌شود و در مایل ۱ با پیچ بسیار تند همه تصادف می‌کنند"
+cheat86_code = "AW3T-AAFT"
+cheat86_enable = false
+
+cheat87_desc = "تمام پیست‌ها ۹۸٪ مستقیم هستند"
+cheat87_code = "AW4T-AJNW"
+cheat87_enable = false
+
+cheat88_desc = "پیست‌های متفاوت با پرش‌های بزرگ (بدون باگ)"
+cheat88_code = "AG5T-AE82"
+cheat88_enable = false
+
+cheat89_desc = "پیست‌ها دارای پیچ‌های S شکل بزرگ می‌شوند"
+cheat89_code = "AW4T-AAFT"
+cheat89_enable = false
+
+cheat90_desc = "پرش‌های عظیم (بدون باگ)"
+cheat90_code = "AW5T-AJTW"
+cheat90_enable = false
+
+cheat91_desc = "تمام پیست‌ها کاملاً متفاوت می‌شوند"
+cheat91_code = "AW3T-AEFW"
+cheat91_enable = false
+
+cheat92_desc = "پرش‌های فوق‌العاده"
+cheat92_code = "AW5T-AJJW"
+cheat92_enable = false
+
+cheat93_desc = "پرش‌های فوق‌العاده (پیست آلاسکا بدون باگ)"
+cheat93_code = "AW3T-AJKW"
+cheat93_enable = false
+
+cheat94_desc = "پرش‌های فوق‌العاده (کد دوم - آلاسکا بدون باگ)"
+cheat94_code = "AW5T-AJMW"
+cheat94_enable = false
+
+cheat95_desc = "پیست فقط یک پیچ به سمت راست دارد"
+cheat95_code = "AW4T-AAGT"
+cheat95_enable = false
+
+cheat96_desc = "تغییرات زیاد در پیست‌ها"
+cheat96_code = "AW3T-AJPW"
+cheat96_enable = false
+
+cheat97_desc = "پرش‌های غول‌آسا"
+cheat97_code = "AW5T-AJ6Y"
+cheat97_enable = false
+
+cheat98_desc = "یکی از بهترین کدهای تغییر پیست (پیست‌های کاملاً متفاوت)"
+cheat98_code = "AL3T-ANWY"
+cheat98_enable = false
+
+cheat99_desc = "پرش‌های بسیار بزرگ (بدون باگ)"
+cheat99_code = "AC3T-AEX0"
+cheat99_enable = false
+
+cheat100_desc = "پیچ‌های بسیار تند به سمت چپ"
+cheat100_code = "AG4T-AA5T"
+cheat100_enable = false
+
+cheat101_desc = "پیچ‌های تند به سمت راست"
+cheat101_code = "AL4T-AA5T"
+cheat101_enable = false
+
+cheat102_desc = "تغییر پیست‌ها"
+cheat102_code = "AR4T-AJ4Y"
+cheat102_enable = false
+
+cheat103_desc = "جاده‌های بسیار پرپیچ‌وخم"
+cheat103_code = "AC4T-AEW0"
+cheat103_enable = false
+
+cheat104_desc = "پرش‌های بزرگ در پیست ورمونت (بدون باگ)"
+cheat104_code = "AL5T-ANXY"
+cheat104_enable = false
+
+cheat105_desc = "تغییر پیست آلاسکا همراه با پرش‌های بزرگ (بدون باگ)"
+cheat105_code = "A83T-AC7T"
+cheat105_enable = false
+
+cheat106_desc = "پیچ‌های تماماً به سمت راست"
+cheat106_code = "BR4T-AA5T"
+cheat106_enable = false
+
+cheat107_desc = "پیچ‌های تماماً به سمت چپ"
+cheat107_code = "CC4T-AA5T"
+cheat107_enable = false
+
+cheat108_desc = "مستقیمی‌های طولانی همراه با پرش‌های بزرگ"
+cheat108_code = "AL3T-ANM0"
+cheat108_enable = false
+
+cheat109_desc = "جاده‌های انحنادار و بسیار خوش‌دست (کد عالی)"
+cheat109_code = "AC4T-AEY0"
+cheat109_enable = false
+
+cheat110_desc = "پرش‌های فوق‌العاده سنگین"
+cheat110_code = "E03T-BA3T"
+cheat110_enable = false
+
+cheat111_desc = "پیست‌های کاملاً مستقیم همراه با تپه‌ها"
+cheat111_code = "AR4T-AJYY"
+cheat111_enable = false
+
+cheat112_desc = "پیست‌های متفاوت"
+cheat112_code = "AC3T-BA5T"
+cheat112_enable = false
+
+cheat113_desc = "پرش‌های فوق‌العاده بزرگ"
+cheat113_code = "AC5T-AAXN"
+cheat113_enable = false
+
+cheat114_desc = "پیست‌های کاملاً متفاوت (بدون باگ)"
+cheat114_code = "A03T-AA5W"
+cheat114_enable = false
+
+cheat115_desc = "دست‌اندازها و تپه‌های پشت سر هم در همه‌جا"
+cheat115_code = "BW3T-AA3J"
+cheat115_enable = false
+
+cheat116_desc = "جاده‌های فوق‌العاده مارپیچ"
+cheat116_code = "AG4T-ANL0"
+cheat116_enable = false
+
+cheat117_desc = "چندین پرش کوچک"
+cheat117_code = "A43T-AC3N"
+cheat117_enable = false
+
+cheat118_desc = "پیست ورمونت تماماً پیچ به چپ و پیست تنسی تماماً پیچ به راست"
+cheat118_code = "DC3T-AAXT"
+cheat118_enable = false
+
+cheat119_desc = "پیست هاوایی تماماً پیچ به راست و پیست آریزونا تماماً پیچ به چپ"
+cheat119_code = "D03T-AAZN"
+cheat119_enable = false
+
+cheat120_desc = "پیست‌های متفاوت"
+cheat120_code = "AC3T-AC70"
+cheat120_enable = false
+
+cheat121_desc = "جاده‌های پرپیچ‌وخم"
+cheat121_code = "AL4T-AA6N"
+cheat121_enable = false
+
+cheat122_desc = "جاده‌های پرپیچ‌وخم بیشتر"
+cheat122_code = "AW4T-BA5N"
+cheat122_enable = false
+
+cheat123_desc = "پیست‌های متفاوت"
+cheat123_code = "AC3T-AEZ0"
+cheat123_enable = false
+
+cheat124_desc = "مستقیم شدن هر ۵ پیست"
+cheat124_code = "AR4T-BA5T"
+cheat124_enable = false
+
+cheat125_desc = "جاده‌های کاملاً صاف (بدون تپه)"
+cheat125_code = "H43T-AA3N"
+cheat125_enable = false
+
+cheat126_desc = "پیست‌های متفاوت"
+cheat126_code = "AL3T-ANVY"
+cheat126_enable = false
+
+cheat127_desc = "پرش‌های فوق‌العاده جذاب"
+cheat127_code = "A43T-AA5N"
+cheat127_enable = false
+
+cheat128_desc = "کد تغییر پیست بسیار خوب"
+cheat128_code = "AC3T-AEP0"
+cheat128_enable = false
+
+cheat129_desc = "تغییر عالی مخصوص پیست تنسی"
+cheat129_code = "H03T-AA5T"
+cheat129_enable = false
+
+cheat130_desc = "بدون تپه"
+cheat130_code = "A43T-AAVN"
+cheat130_enable = false
+
+cheat131_desc = "پیست آلاسکا تماماً پیچ به چپ می‌شود"
+cheat131_code = "AC4T-BA5T"
+cheat131_enable = false
+
+cheat132_desc = "پیست آلاسکا تماماً پیچ به راست؛ پیست تنسی نیز جذاب می‌شود (بدون باگ)"
+cheat132_code = "AC3T-AAPY"
+cheat132_enable = false
+
+cheat133_desc = "تغییرات جذاب در پیست‌ها"
+cheat133_code = "AW3T-AA5T"
+cheat133_enable = false
+
+cheat134_desc = "کد عالی برای جاده‌های پرپیچ‌وخم"
+cheat134_code = "AC4T-BA6N"
+cheat134_enable = false
+
+cheat135_desc = "تغییرات جذاب"
+cheat135_code = "AC3T-AAZN"
+cheat135_enable = false
+
+cheat136_desc = "پیچ‌های بسیار تند به چپ و راست"
+cheat136_code = "A83T-AA5T"
+cheat136_enable = false
+
+cheat137_desc = "پیست‌های متفاوت (بدون باگ)"
+cheat137_code = "AC3T-AAMT"
+cheat137_enable = false
+
+cheat138_desc = "پیست‌های متفاوت (کد دوم - بدون باگ)"
+cheat138_code = "AC3T-AAPN"
+cheat138_enable = false
+
+cheat139_desc = "پیست‌های متفاوت (کد سوم - بدون باگ)"
+cheat139_code = "DL3T-AAPT"
+cheat139_enable = false
+
+cheat140_desc = "بدون تپه"
+cheat140_code = "DL3T-AAVN"
+cheat140_enable = false
+
+cheat141_desc = "بدون تپه تا مایل ۵، سپس یک تپه بسیار بزرگ (باگ در پیست آریزونا)"
+cheat141_code = "A03T-AAKY"
+cheat141_enable = false
+
+cheat142_desc = "پیست‌های متفاوت (بدون باگ)"
+cheat142_code = "BL3T-AAMY"
+cheat142_enable = false
+
+cheat143_desc = "تغییر پیست آلاسکا (بدون باگ)"
+cheat143_code = "B83T-AADN"
+cheat143_enable = false
+
+cheat144_desc = "پیست‌های آلاسکا، هاوایی و تنسی همگی عالی می‌شوند (بدون باگ)"
+cheat144_code = "CL3T-AADA"
+cheat144_enable = false
+
+cheat145_desc = "تغییر پیست‌های آریزونا و آلاسکا (بدون باگ)"
+cheat145_code = "C83T-AAH2"
+cheat145_enable = false
+
+cheat146_desc = "تغییر پیست‌های آریزونا و آلاسکا (کد دوم - بدون باگ)"
+cheat146_code = "DG3T-AJ1T"
+cheat146_enable = false
+
+cheat147_desc = "پیست آلاسکا دارای پیچ‌های راست U شکل، آریزونا متفاوت و تنسی تماماً پیچ به راست"
+cheat147_code = "D03T-AJ5J"
+cheat147_enable = false
+
+cheat148_desc = "پیست‌های تنسی و آلاسکا بسیار جذاب می‌شوند"
+cheat148_code = "ER3T-AT5T"
+cheat148_enable = false
+
+cheat149_desc = "سربالایی‌ها و سرازیری‌های بسیار زیاد"
+cheat149_code = "E02T-AJ5T"
+cheat149_enable = false
+
+cheat150_desc = "تغییر اکثر پیست‌ها"
+cheat150_code = "HW3T-AGXJ"
+cheat150_enable = false
+
+cheat151_desc = "پیست‌های آریزونا، آلاسکا و تنسی جذاب می‌شوند (پیست هاوایی باگ دارد)"
+cheat151_code = "H03T-BA5T"
+cheat151_enable = false
+
+cheat152_desc = "شروع بازیکن ۱ با ۵,۰۰۰ دلار (به جای ۱,۰۰۰ دلار)"
+cheat152_code = "8TST-ACD8"
+cheat152_enable = false
+
+cheat153_desc = "شروع بازیکن ۱ با ۱۰,۰۰۰ دلار"
+cheat153_code = "7AST-AGD8"
+cheat153_enable = false
+
+cheat154_desc = "شروع بازیکن ۱ با ۲۵,۰۰۰ دلار"
+cheat154_code = "2TST-AWD8"
+cheat154_enable = false
+
+cheat155_desc = "شروع بازیکن ۱ با ۵۰,۰۰۰ دلار"
+cheat155_code = "VAST-BGD8"
+cheat155_enable = false
+
+cheat156_desc = "شروع بازیکن ۱ با ۱۰۰,۰۰۰ دلار"
+cheat156_code = "CAST-ARM8"
+cheat156_enable = false
+
+cheat157_desc = "شروع بازیکن ۱ با ۲۵۰,۰۰۰ دلار"
+cheat157_code = "ZAST-AC58"
+cheat157_enable = false
+
+cheat158_desc = "شروع بازیکن ۱ بدون پول (۰ دلار)"
+cheat158_code = "AAST-AAD8"
+cheat158_enable = false
+
+cheat159_desc = "شروع بازیکن ۲ با ۵,۰۰۰ دلار (به جای ۱,۰۰۰ دلار)"
+cheat159_code = "8TTA-ACDW"
+cheat159_enable = false
+
+cheat160_desc = "شروع بازیکن ۲ با ۱۰,۰۰۰ دلار"
+cheat160_code = "7ATA-AGDW"
+cheat160_enable = false
+
+cheat161_desc = "شروع بازیکن ۲ با ۲۵,۰۰۰ دلار"
+cheat161_code = "2TTA-AWDW"
+cheat161_enable = false
+
+cheat162_desc = "شروع بازیکن ۲ با ۵۰,۰۰۰ دلار"
+cheat162_code = "VATA-BGDW"
+cheat162_enable = false
+
+cheat163_desc = "شروع بازیکن ۲ با ۱۰۰,۰۰۰ دلار"
+cheat163_code = "CATA-ARMW"
+cheat163_enable = false
+
+cheat164_desc = "شروع بازیکن ۲ با ۲۵۰,۰۰۰ دلار"
+cheat164_code = "ZATA-AC5W"
+cheat164_enable = false
+
+cheat165_desc = "شروع بازیکن ۲ بدون پول (۰ دلار)"
+cheat165_code = "AATA-AADW"
+cheat165_enable = false
+
+cheat166_desc = "شروع بازیکن ۱ با موتور Panda 500 (به جای Shuriken 400)"
+cheat166_code = "AEST-AAEG"
+cheat166_enable = false
+
+cheat167_desc = "شروع بازیکن ۱ با موتور Shuriken TT 250"
+cheat167_code = "AJST-AAEG"
+cheat167_enable = false
+
+cheat168_desc = "شروع بازیکن ۱ با موتور Panda 900"
+cheat168_code = "ANST-AAEG"
+cheat168_enable = false
+
+cheat169_desc = "شروع بازیکن ۱ با موتور Banzai 7.11"
+cheat169_code = "ATST-AAEG"
+cheat169_enable = false
+
+cheat170_desc = "شروع بازیکن ۱ با موتور Banzai 600N"
+cheat170_code = "AYST-AAEG"
+cheat170_enable = false
+
+cheat171_desc = "شروع بازیکن ۱ با موتور Banzai 750N"
+cheat171_code = "A2ST-AAEG"
+cheat171_enable = false
+
+cheat172_desc = "شروع بازیکن ۱ با موتور Shuriken 1000N"
+cheat172_code = "A6ST-AAEG"
+cheat172_enable = false
+
+cheat173_desc = "شروع بازیکن ۱ با موتور Banzai 7.11N"
+cheat173_code = "BAST-AAEG"
+cheat173_enable = false
+
+cheat174_desc = "شروع بازیکن ۱ با موتور Diablo 1000N"
+cheat174_code = "BEST-AAEG"
+cheat174_enable = false
+
+cheat175_desc = "شروع بازیکن ۱ با موتور Panda 600"
+cheat175_code = "BJST-AAEG"
+cheat175_enable = false
+
+cheat176_desc = "شروع بازیکن ۱ با موتور Banzai 600"
+cheat176_code = "BNST-AAEG"
+cheat176_enable = false
+
+cheat177_desc = "شروع بازیکن ۱ با موتور Banzai 750"
+cheat177_code = "BTST-AAEG"
+cheat177_enable = false
+
+cheat178_desc = "شروع بازیکن ۱ با موتور Shuriken 1000"
+cheat178_code = "BYST-AAEG"
+cheat178_enable = false
+
+cheat179_desc = "شروع بازیکن ۱ با موتور Diablo 1000"
+cheat179_code = "B2ST-AAEG"
+cheat179_enable = false
+
+cheat180_desc = "شروع بازیکن ۲ با موتور Panda 500 (به جای Shuriken 400)"
+cheat180_code = "AETA-AAD4"
+cheat180_enable = false
+
+cheat181_desc = "شروع بازیکن ۲ با موتور Shuriken TT 250"
+cheat181_code = "AJTA-AAD4"
+cheat181_enable = false
+
+cheat182_desc = "شروع بازیکن ۲ با موتور Panda 900"
+cheat182_code = "ANTA-AAD4"
+cheat182_enable = false
+
+cheat183_desc = "شروع بازیکن ۲ با موتور Banzai 7.11"
+cheat183_code = "ATTA-AAD4"
+cheat183_enable = false
+
+cheat184_desc = "شروع بازیکن ۲ با موتور Banzai 600N"
+cheat184_code = "AYTA-AAD4"
+cheat184_enable = false
+
+cheat185_desc = "شروع بازیکن ۲ با موتور Banzai 750N"
+cheat185_code = "A2TA-AAD4"
+cheat185_enable = false
+
+cheat186_desc = "شروع بازیکن ۲ با موتور Shuriken 1000N"
+cheat186_code = "A6TA-AAD4"
+cheat186_enable = false
+
+cheat187_desc = "شروع بازیکن ۲ با موتور Banzai 7.11N"
+cheat187_code = "BATA-AAD4"
+cheat187_enable = false
+
+cheat188_desc = "شروع بازیکن ۲ با موتور Diablo 1000N"
+cheat188_code = "BETA-AAD4"
+cheat188_enable = false
+
+cheat189_desc = "شروع بازیکن ۲ با موتور Panda 600"
+cheat189_code = "BJTA-AAD4"
+cheat189_enable = false
+
+cheat190_desc = "شروع بازیکن ۲ با موتور Banzai 600"
+cheat190_code = "BNTA-AAD4"
+cheat190_enable = false
+
+cheat191_desc = "شروع بازیکن ۲ با موتور Banzai 750"
+cheat191_code = "BTTA-AAD4"
+cheat191_enable = false
+
+cheat192_desc = "شروع بازیکن ۲ با موتور Shuriken 1000"
+cheat192_code = "BYTA-AAD4"
+cheat192_enable = false
+
+cheat193_desc = "شروع بازیکن ۲ با موتور Diablo 1000"
+cheat193_code = "B2TA-AAD4"
+cheat193_enable = false
+
+cheat194_desc = "بازیکن ۱ در پیست آلاسکا به طور پیش‌فرض صعود می‌کند"
+cheat194_code = "AEST-AAER"
+cheat194_enable = false
+
+cheat195_desc = "بازیکن ۱ در پیست هاوایی به طور پیش‌فرض صعود می‌کند"
+cheat195_code = "AEST-AAE0"
+cheat195_enable = false
+
+cheat196_desc = "بازیکن ۱ در پیست تنسی به طور پیش‌فرض صعود می‌کند"
+cheat196_code = "AEST-AAE8"
+cheat196_enable = false
+
+cheat197_desc = "بازیکن ۱ در پیست آریزونا به طور پیش‌فرض صعود می‌کند"
+cheat197_code = "AEST-AAFG"
+cheat197_enable = false
+
+cheat198_desc = "بازیکن ۱ در پیست ورمونت به طور پیش‌فرض صعود می‌کند"
+cheat198_code = "AEST-AAFR"
+cheat198_enable = false
+
+cheat199_desc = "بازیکن ۲ در پیست آلاسکا به طور پیش‌فرض صعود می‌کند"
+cheat199_code = "AETA-AAEC"
+cheat199_enable = false
+
+cheat200_desc = "بازیکن ۲ در پیست هاوایی به طور پیش‌فرض صعود می‌کند"
+cheat200_code = "AETA-AAEL"
+cheat200_enable = false
+
+cheat201_desc = "بازیکن ۲ در پیست تنسی به طور پیش‌فرض صعود می‌کند"
+cheat201_code = "AETA-AAEW"
+cheat201_enable = false
+
+cheat202_desc = "بازیکن ۲ در پیست آریزونا به طور پیش‌فرض صعود می‌کند"
+cheat202_code = "AETA-AAE4"
+cheat202_enable = false
+
+cheat203_desc = "بازیکن ۲ در پیست ورمونت به طور پیش‌فرض صعود می‌کند"
+cheat203_code = "AETA-AAFC"
+cheat203_enable = false
+
+cheat204_desc = "قفل کردن حرکت هوش مصنوعی (CPU)"
+cheat204_code = "ACPA-CAD4"
+cheat204_enable = false
+
+cheat205_desc = "داشتن دائمی زنجیر"
+cheat205_code = "FF0ACC0024"
+cheat205_enable = false
+
+cheat206_desc = "افتادن حریفان از موتور با تنها یک ضربه (مشت یا سلاح)"
+cheat206_code = "AL7T-CA5E"
+cheat206_enable = false
+
+cheat207_desc = "عدم پر شدن سلامتی حریفان پس از ضربه خوردن"
+cheat207_code = "AWPA-CA4Y"
+cheat207_enable = false
+
+cheat208_desc = "شروع مسابقه برخی از حریفان بدون سلامتی (جان صفر)"
+cheat208_code = "A73A-EAF8"
+cheat208_enable = false
+
+cheat209_desc = "کد اصلی / مستر کد بهبودیافته"
+cheat209_code = "R16A-86XJ"
+cheat209_enable = false
+
+cheat210_desc = "کند شدن بقیه رانندگان برای برد آسان‌تر + شروع مسابقه با چماق"
+cheat210_code = "WJEA-CEX4"
+cheat210_enable = false
+
+cheat211_desc = "شروع تمام مسابقات با چماق"
+cheat211_code = "AAHT-DAEW"
+cheat211_enable = false
+
+cheat212_desc = "شروع تمام مسابقات با زنجیر"
+cheat212_code = "AAHT-DANW"
+cheat212_enable = false
+
+cheat213_desc = "عدم جریمه و دستگیری توسط پلیس هنگام ایستادن یا پیاده‌روی"
+cheat213_code = "AWYT-CA38"
+cheat213_enable = false
+
+cheat214_desc = "راه رفتن سریع‌تر راننده"
+cheat214_code = "4B6T-D8FC"
+cheat214_enable = false
+
+cheat215_desc = "راه رفتن (دویدن) بسیار سریع‌تر راننده"
+cheat215_code = "4B6T-CNZC"
+cheat215_enable = false
+
+cheat216_desc = "تغییر رنگ راننده"
+cheat216_code = "JADT-DA3R"
+cheat216_enable = false
+
+cheat217_desc = "افتادن موتور در فاصله بسیار نزدیک‌تر هنگام تصادف"
+cheat217_code = "AGBA-CAEY+AGBA-CAE8"
+cheat217_enable = false
+
+cheat218_desc = "طولانی‌تر شدن زمان سوار شدن مجدد حریفان پس از زمین خوردن"
+cheat218_code = "ACBA-CAFJ"
+cheat218_enable = false
+
+cheat219_desc = "حذف کامل ترافیک (بدون ماشین)"
+cheat219_code = "A4XA-CA34"
+cheat219_enable = false
+
+cheat220_desc = "تغییر رنگ راننده (کد دوم)"
+cheat220_code = "NADT-DA3R"
+cheat220_enable = false
+
+cheat221_desc = "هم‌رنگ شدن موتور تمام رانندگان"
+cheat221_code = "M2EA-CAAA"
+cheat221_enable = false
+
+cheat222_desc = "تغییر پیست‌ها"
+cheat222_code = "BL3T-A4XW"
+cheat222_enable = false
+
+cheat223_desc = "پیچ‌های بسیار تند چپ و راست"
+cheat223_code = "AC3T-AAPT"
+cheat223_enable = false
+
+cheat224_desc = "حرکت خودکار با سرعت ۳۲۵+ مایل بر ساعت"
+cheat224_code = "FF0A74:007F"
+cheat224_enable = false
+
+cheat225_desc = "برد آنی مسابقه با روشن کردن افکت صوتی (F/X)"
+cheat225_code = "FF0A66:0040"
+cheat225_enable = false
+
+cheat226_desc = "هرگز از روی موتور پرت نمی‌شوید"
+cheat226_code = "FF0AD3:00FF"
+cheat226_enable = false
+
+cheat227_desc = "عدم دریافت آسیب یا پرت شدن از موتور هنگام تصادف با ماشین‌ها"
+cheat227_code = "AW4T-CA4R"
+cheat227_enable = false
+
+cheat228_desc = "عبور از تابلوها، تیرک‌ها و حیوانات بدون کم شدن سرعت یا آسیب دیدن"
+cheat228_code = "AW1T-CA32"
+cheat228_enable = false
+
+cheat229_desc = "عبور از درون درختان بدون کم شدن سرعت یا آسیب دیدن"
+cheat229_code = "AL1T-CA7T"
+cheat229_enable = false
+
+cheat230_desc = "شتاب‌گیری سریع‌تر هنگام خروج از جاده"
+cheat230_code = "JLYA-DFZR"
+cheat230_enable = false
+
+cheat231_desc = "عدم کاهش سرعت هنگام خروج از جاده"
+cheat231_code = "RGYA-C6ZR"
+cheat231_enable = false
+
+cheat232_desc = "داشتن ۲۰ نیترو برای موتور Panda 500"
+cheat232_code = "CV5T-EAC2"
+cheat232_enable = false
+
+cheat233_desc = "داشتن ۲۰ نیترو برای موتور Shuriken TT 250"
+cheat233_code = "CV5T-EADJ"
+cheat233_enable = false
+
+cheat234_desc = "داشتن ۲۰ نیترو برای موتور Panda 900"
+cheat234_code = "CV5T-EAD2"
+cheat234_enable = false
+
+cheat235_desc = "داشتن ۲۰ نیترو برای موتور Banzai 7.11"
+cheat235_code = "CV5T-EAEJ"
+cheat235_enable = false
+
+cheat236_desc = "رسیدن سرعت موتور Panda 500 به ۲۰۰ مایل بر ساعت"
+cheat236_code = "EB6A-E608"
+cheat236_enable = false
+
+cheat237_desc = "فعال‌سازی تقلب موتور Wild Thing 2000"
+cheat237_code = "AJTA-AA9N"
+cheat237_enable = false
+
+cheat238_desc = "دریافت چماق با متوقف کردن بازی (Pause)"
+cheat238_code = "EKTA-CAAE+3VTA-CYAJ"
+cheat238_enable = false
+
+cheat239_desc = "دریافت زنجیر با متوقف کردن بازی (Pause)"
+cheat239_code = "EVTA-CAAE+3VTA-CYAJ"
+cheat239_enable = false
+
+cheat240_desc = "تغییر دهنده موتور بازیکن ۱"
+cheat240_code = "FFF503:0000"
+cheat240_enable = false
+
+cheat241_desc = "تغییر دهنده موتور بازیکن ۲"
+cheat241_code = "FFF505:0000"
+cheat241_enable = false
+
+cheat242_desc = "تغییر دهنده مرحله بازیکن ۱"
+cheat242_code = "FFF4D1:0001"
+cheat242_enable = false
+
+cheat243_desc = "تغییر دهنده مرحله بازیکن ۲"
+cheat243_code = "FFF4D3:0001"
+cheat243_enable = false
+
+cheat244_desc = "پول بی‌نهایت بازیکن ۱"
+cheat244_code = "FFF4DC:270F"
+cheat244_enable = false
+
+cheat245_desc = "پول بی‌نهایت بازیکن ۲"
+cheat245_code = "FFF4DE:270F"
+cheat245_enable = false
+
+cheat246_desc = "بازیکن ۱ هرگز تصادف نمی‌کند"
+cheat246_code = "FF0AD3:00FF"
+cheat246_enable = false
+
+cheat247_desc = "بازیکن ۲ هرگز تصادف نمی‌کند"
+cheat247_code = "FF0F53:00FF"
+cheat247_enable = false
+
+cheat248_desc = "برد آنی مسابقه برای بازیکن ۱"
+cheat248_code = "FF0A66:0040"
+cheat248_enable = false
+
+cheat249_desc = "برد آنی مسابقه برای بازیکن ۲"
+cheat249_code = "FF0EE6:0040"
+cheat249_enable = false
+
+cheat250_desc = "نیترو بی‌نهایت بازیکن ۱"
+cheat250_code = "FF05BF:0004"
+cheat250_enable = false
+
+cheat251_desc = "نیترو بی‌نهایت بازیکن ۲"
+cheat251_code = "FF05CF:0004"
+cheat251_enable = false
+
+cheat252_desc = "تغییر دهنده سلاح بازیکن ۱"
+cheat252_code = "FF0ACD:0020"
+cheat252_enable = false
+
+cheat253_desc = "تغییر دهنده سلاح بازیکن ۲"
+cheat253_code = "FF0F4D:0020"
+cheat253_enable = false
+
+cheat254_desc = "سرعت فعلی بازیکن ۱ در حداکثر"
+cheat254_code = "FF0A74:007F"
+cheat254_enable = false
+
+cheat255_desc = "سرعت فعلی بازیکن ۲ در حداکثر"
+cheat255_code = "FF0EF4:007F"
+cheat255_enable = false
+
+cheat256_desc = "موتور بازیکن ۱ می‌تواند به حداکثر سرعت ممکن برسد"
+cheat256_code = "FF0A7B:0001"
+cheat256_enable = false
+
+cheat257_desc = "موتور بازیکن ۲ می‌تواند به حداکثر سرعت ممکن برسد"
+cheat257_code = "FF0EFB:0001"
+cheat257_enable = false
+
+cheat258_desc = "تغییر رنگ بازیکن به رنگ سایر حریفان"
+cheat258_code = "FF0AD8:0002"
+cheat258_enable = false
+
+cheat259_desc = "زمین خوردن متوالی و پی‌درپی تمام حریفان"
+cheat259_code = "FF0BEF:0009+FF0CEF:0009+FF0DEF:0009+FF0EEF:0009+FF0FEF:0009+FF10EF:0009+FF11EF:0009+FF0B6F:0009+FF0C6F:0009+FF0D6F:0009+FF0E6F:0009+FF0F6F:0009+FF106F:0009+FF116F:0009"
+cheat259_enable = false
+
+cheat260_desc = "زوم شدن بیشتر دوربین به جلو"
+cheat260_code = "FF0A1A:0001"
+cheat260_enable = false
+
+cheat261_desc = "زوم شدن بیشتر دوربین به عقب"
+cheat261_code = "FF0A19:0001"
+cheat261_enable = false
+
+cheat262_desc = "تغییر دهنده ارتفاع دوربین"
+cheat262_code = ""
+cheat262_enable = false
+
+cheat263_desc = "هیچ‌کس نمی‌تواند از شما سبقت بگیرد"
+cheat263_code = "FF0A45:0001"
+cheat263_enable = false
+
+cheat264_desc = "حرکت بسیار کند تمام حریفان و پلیس‌ها"
+cheat264_code = "FF0B74:0000+FF0C74:0000+FF0D74:0000+FF0E74:0000+FF0F74:0000+FF1074:0000+FF1174:0000+FF1274:0000+FF0BF4:0000+FF0C4F:0000+FF0DF4:0000+FF0EF4:0000+FF0FF4:0000+FF10F4:0000+FF11F4:0000+FF12F4:0000"
+cheat264_enable = false
+
+cheat265_desc = "شتاب‌گیری سریع‌تر تمام موتورها و بدون محدودیت سرعت"
+cheat265_code = "9TLT-BGKN+AELT-AABR+96LT-AABT+SJLT-AYBW"
+cheat265_enable = false
+
+cheat266_desc = "همیشه مقام اول شدن در مسابقه"
+cheat266_code = "AD7T-BJ84+ACAT-AA5W"
+cheat266_enable = false
+
+cheat267_desc = "ارتقای سطح (Level-up) همیشگی پس از هر مسابقه"
+cheat267_code = "ALHA-AA2E"
+cheat267_enable = false
+
+cheat268_desc = "رایگان شدن تمام موتورها (حتی بدون پول کافی)"
+cheat268_code = "A4RT-AA4L"
+cheat268_enable = false
+
+cheat269_desc = "داشتن دائمی چماق"
+cheat269_code = "SX5A-DGAG+EM5A-CAAJ"
+cheat269_enable = false
+
+cheat270_desc = "داشتن دائمی زنجیر"
+cheat270_code = "SX5A-DGAG+EX5A-CAAJ+AD5A-CA2N"
+cheat270_enable = false
+
+cheat271_desc = "زمان بی‌نهایت"
+cheat271_code = "ADST-AA5A"
+cheat271_enable = false
+
+cheat272_desc = "متوقف کردن تایمر"
+cheat272_code = "FF0A53:0000"
+cheat272_enable = false
+
+cheat273_desc = "عدم کسر پول بابت جریمه‌ها"
+cheat273_code = "RH9T-A6XT"
+cheat273_enable = false
+
+cheat274_desc = "عدم کسر پول بابت تعمیرات موتور"
+cheat274_code = "RH9T-A6YN"
+cheat274_enable = false
+
+cheat275_desc = "سلامتی بی‌نهایت موتور بازیکن ۱"
+cheat275_code = "FF068B:0000"
+cheat275_enable = false
+
+cheat276_desc = "سلامتی بی‌نهایت موتور بازیکن ۲"
+cheat276_code = "FF068F:0000"
+cheat276_enable = false
+
+cheat277_desc = "سلامتی/جان بی‌نهایت بازیکن ۱"
+cheat277_code = "FF0ABE:000A"
+cheat277_enable = false
+
+cheat278_desc = "سلامتی/جان بی‌نهایت بازیکن ۲"
+cheat278_code = "FF0F3E:000A"
+cheat278_enable = false
+
+cheat279_desc = "عدم توانایی پلیس در دستگیری شما"
+cheat279_code = "ACDT-CA50"
+cheat279_enable = false
+
+cheat280_desc = "اصلاح ضرایب دنده هوش مصنوعی (AI Gear Ratios)"
+cheat280_code = "CV7A-FRS2"
+cheat280_enable = false
+
+cheat281_desc = "کاهش آسیب دیدن موتور"
+cheat281_code = "KC2T-CP6T"
+cheat281_enable = false
+
+cheat282_desc = "عدم آسیب دیدن موتور"
+cheat282_code = "AC2T-DA6T"
+cheat282_enable = false

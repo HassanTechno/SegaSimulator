@@ -1,0 +1,373 @@
+cheats = 93
+
+cheat0_desc = "شروع با ۱ جان"
+cheat0_code = "GEAB-0AC0"
+cheat0_enable = false
+
+cheat1_desc = "شروع با ۷ جان"
+cheat1_code = "G6AB-0AC0"
+cheat1_enable = false
+
+cheat2_desc = "شروع با ۹ جان"
+cheat2_code = "HEAB-0AC0"
+cheat2_enable = false
+
+cheat3_desc = "جان بی‌نهایت"
+cheat3_code = "RGJB-Y6Z8"
+cheat3_enable = false
+
+cheat4_desc = "شانس ادامه (Continue) بی‌نهایت"
+cheat4_code = "ATFB-0A26"
+cheat4_enable = false
+
+cheat5_desc = "سلامتی/انرژی بی‌نهایت"
+cheat5_code = "ATCB-0A24"
+cheat5_enable = false
+
+cheat6_desc = "شروع با ۱ واحد سلامتی به جای ۸"
+cheat6_code = "AGXB-YAE2"
+cheat6_enable = false
+
+cheat7_desc = "شروع با ۲ واحد سلامتی به جای ۸"
+cheat7_code = "ALXB-YAE2"
+cheat7_enable = false
+
+cheat8_desc = "شروع با ۴ واحد سلامتی به جای ۸"
+cheat8_code = "AWXB-YAE2"
+cheat8_enable = false
+
+cheat9_desc = "شروع با ۱۲ واحد سلامتی به جای ۸"
+cheat9_code = "BWXB-YAE2"
+cheat9_enable = false
+
+cheat10_desc = "شروع با ۱۶ واحد سلامتی به جای ۸"
+cheat10_code = "CCXB-YAE2"
+cheat10_enable = false
+
+cheat11_desc = "شروع با ۳۲ واحد سلامتی به جای ۸"
+cheat11_code = "ECXB-YAE2"
+cheat11_enable = false
+
+cheat12_desc = "قلب‌های غول چراغ جادو سلامتی را افزایش نمی‌دهند"
+cheat12_code = "D51V-YA32"
+cheat12_enable = false
+
+cheat13_desc = "قلب‌های غول چراغ جادو سلامتی را به حداکثر می‌رسانند"
+cheat13_code = "CM1V-YA32"
+cheat13_enable = false
+
+cheat14_desc = "سیب بی‌نهایت"
+cheat14_code = "ATBV-0A5L"
+cheat14_enable = false
+
+cheat15_desc = "شروع با ۰ سیب"
+cheat15_code = "GCXB-ZAM8"
+cheat15_enable = false
+
+cheat16_desc = "شروع با ۵ سیب"
+cheat16_code = "G0XB-ZAM8"
+cheat16_enable = false
+
+cheat17_desc = "شروع با ۲۰ سیب"
+cheat17_code = "GCXB-ZEM8"
+cheat17_enable = false
+
+cheat18_desc = "شروع با ۵۰ سیب"
+cheat18_code = "GCXB-ZLM8"
+cheat18_enable = false
+
+cheat19_desc = "شروع با ۹۹ سیب"
+cheat19_code = "HGXB-ZWM8"
+cheat19_enable = false
+
+cheat20_desc = "هر سیب پیدا شده ارزش ۰ سیب دارد"
+cheat20_code = "ATBV-0A4A"
+cheat20_enable = false
+
+cheat21_desc = "هر سیب پیدا شده ارزش ۱۰ سیب دارد"
+cheat21_code = "6ABV-094E"
+cheat21_enable = false
+
+cheat22_desc = "دزد سیب، سیب‌های شما را نمی‌دزدد"
+cheat22_code = "BMYV-YA6G"
+cheat22_enable = false
+
+cheat23_desc = "شروع با ۵ الماس"
+cheat23_code = "G0XB-ZAMG"
+cheat23_enable = false
+
+cheat24_desc = "شروع با ۱۰ الماس"
+cheat24_code = "GCXB-ZCMG"
+cheat24_enable = false
+
+cheat25_desc = "شروع با ۲۰ الماس"
+cheat25_code = "GCXB-ZEMG"
+cheat25_enable = false
+
+cheat26_desc = "شروع با ۵۰ الماس"
+cheat26_code = "GCXB-ZLMG"
+cheat26_enable = false
+
+cheat27_desc = "شروع با ۹۹ الماس"
+cheat27_code = "HGXB-ZWMG"
+cheat27_enable = false
+
+cheat28_desc = "هر الماس پیدا شده ارزش ۰ الماس دارد"
+cheat28_code = "ATBV-0A68"
+cheat28_enable = false
+
+cheat29_desc = "هر الماس پیدا شده ارزش ۱۰ الماس دارد"
+cheat29_code = "6JBV-097C"
+cheat29_enable = false
+
+cheat30_desc = "هر سکه غول چراغ جادو ارزش ۰ سکه دارد"
+cheat30_code = "AX4B-YA82"
+cheat30_enable = false
+
+cheat31_desc = "هر سکه غول چراغ جادو ارزش ۲ سکه دارد"
+cheat31_code = "HH4B-ZJ02"
+cheat31_enable = false
+
+cheat32_desc = "هر سکه غول چراغ جادو ارزش ۴ سکه دارد"
+cheat32_code = "HH4B-ZT02"
+cheat32_enable = false
+
+cheat33_desc = "هر سکه غول چراغ جادو ارزش ۸ سکه دارد"
+cheat33_code = "HH4B-ZA02"
+cheat33_enable = false
+
+cheat34_desc = "سکه‌های غول در مرحله بونوس کم نمی‌شوند"
+cheat34_code = "ATNV-0A68"
+cheat34_enable = false
+
+cheat35_desc = "کلمه Lose! (باخت) در مرحله بونوس حساب نمی‌شود"
+cheat35_code = "ATPB-0A6W"
+cheat35_enable = false
+
+cheat36_desc = "شروع از مرحله زندان سلطان (Sultan's Dungeon)"
+cheat36_code = "AWWB-YACN+W4WB-YAWE"
+cheat36_enable = false
+
+cheat37_desc = "شروع از مرحله غار عجایب (Cave of Wonders)"
+cheat37_code = "A0WB-YACN+XLWB-YAWE"
+cheat37_enable = false
+
+cheat38_desc = "شروع از مرحله ابو در غار (Abu in the Cave)"
+cheat38_code = "A4WB-YACN+X4WB-YAWE"
+cheat38_enable = false
+
+cheat39_desc = "شروع از مرحله فرار (The Escape)"
+cheat39_code = "A8WB-YACN+YLWB-YAWE"
+cheat39_enable = false
+
+cheat40_desc = "شروع از مرحله قالیچه پرنده (Rug Ride)"
+cheat40_code = "BCWB-YACN+Y4WB-YAWE"
+cheat40_enable = false
+
+cheat41_desc = "شروع از مرحله داخل چراغ (Inside the Lamp)"
+cheat41_code = "BGWB-YACN+ZLWB-YAWE"
+cheat41_enable = false
+
+cheat42_desc = "شروع از مرحله قصر سلطان (Sultan's Palace)"
+cheat42_code = "BLWB-YACN+Z4WB-YAWE"
+cheat42_enable = false
+
+cheat43_desc = "شروع از مرحله اقامتگاه جعفر (Jafar's Quarters)"
+cheat43_code = "BWWB-YACN+0LWB-YAWE"
+cheat43_enable = false
+
+cheat44_desc = "شروع از مرحله قصر جعفر (Jafar's Palace)"
+cheat44_code = "BRWB-YACN+04WB-YAWE"
+cheat44_enable = false
+
+cheat45_desc = "نسوز شدن (Invincibility)"
+cheat45_code = "ADWB-YR98"
+cheat45_enable = false
+
+cheat46_desc = "جان بی‌نهایت (کد RAM)"
+cheat46_code = "FF7E3C:3300"
+cheat46_enable = false
+
+cheat47_desc = "انرژی بی‌نهایت (کد RAM)"
+cheat47_code = "FFEFFA:0808"
+cheat47_enable = false
+
+cheat48_desc = "سیب بی‌نهایت (کد RAM)"
+cheat48_code = "FFEFE0:3130"
+cheat48_enable = false
+
+cheat49_desc = "نسوز شدن (کد RAM ترکیبی)"
+cheat49_code = "FFF0F2:0200+1ABB60:6606"
+cheat49_enable = false
+
+cheat50_desc = "پرش فوق‌العاده بلند"
+cheat50_code = "FFF0BE:0000"
+cheat50_enable = false
+
+cheat51_desc = "اتمام آنی مرحله"
+cheat51_code = "FFF0E8:00FF"
+cheat51_enable = false
+
+cheat52_desc = "پرتاب یک سیب تمام سیب‌ها را مصرف می‌کند"
+cheat52_code = "9TBV-1GMA+RYBV-06XJ"
+cheat52_enable = false
+
+cheat53_desc = "تلاش‌ها در دکه فروشنده رایگان است"
+cheat53_code = "GD9B-ZALJ+CM9B-YA5E"
+cheat53_enable = false
+
+cheat54_desc = "تلاش‌ها در دکه فروشنده ۱ الماس است"
+cheat54_code = "GH9B-ZALJ+B59B-YA5E"
+cheat54_enable = false
+
+cheat55_desc = "تلاش‌ها در دکه فروشنده ۳ الماس است"
+cheat55_code = "GS9B-ZALJ+A59B-YA5E"
+cheat55_enable = false
+
+cheat56_desc = "آرزوها در دکه فروشنده رایگان است"
+cheat56_code = "GD9B-ZAPC+E59B-YA7W"
+cheat56_enable = false
+
+cheat57_desc = "آرزوها در دکه فروشنده ۱ الماس است"
+cheat57_code = "GH9B-ZAPC+EM9B-YA7W"
+cheat57_enable = false
+
+cheat58_desc = "آرزوها در دکه فروشنده ۳ الماس است"
+cheat58_code = "GS9B-ZAPC+DM9B-YA7W"
+cheat58_enable = false
+
+cheat59_desc = "آرزوها در دکه فروشنده ۵ الماس است"
+cheat59_code = "G19B-ZAPC+CM9B-YA7W"
+cheat59_enable = false
+
+cheat60_desc = "آرزوها در دکه فروشنده ۷ الماس است"
+cheat60_code = "G99B-ZAPC+BM9B-YA7W"
+cheat60_enable = false
+
+cheat61_desc = "سلامتی بی‌نهایت (روش RAM)"
+cheat61_code = "FFEFFA:0003"
+cheat61_enable = false
+
+cheat62_desc = "تنظیم جان بی‌نهایت روی ۹"
+cheat62_code = "FF7E3C:0039"
+cheat62_enable = false
+
+cheat63_desc = "تنظیم سیب بی‌نهایت روی ۲۰"
+cheat63_code = "FFEFE0:0032"
+cheat63_enable = false
+
+cheat64_desc = "تنظیم الماس بی‌نهایت روی ۲۰"
+cheat64_code = "FFEFE2:0032"
+cheat64_enable = false
+
+cheat65_desc = "آیکون‌های بونوس غول چراغ بی‌نهایت"
+cheat65_code = "FFF002:0009"
+cheat65_enable = false
+
+cheat66_desc = "نسوز شدن (روش RAM)"
+cheat66_code = "FFF0F2:0080"
+cheat66_enable = false
+
+cheat67_desc = "منوی انتخاب مرحله (Stage Select)"
+cheat67_code = "FF7E26:0001"
+cheat67_enable = false
+
+cheat68_desc = "فعال‌سازی حالت چیت (نسوز شدن)"
+cheat68_code = "FF7E20:00FF"
+cheat68_enable = false
+
+cheat69_desc = "فعال‌سازی حالت توقف/فریز بازی"
+cheat69_code = "FF7E24:00FF"
+cheat69_enable = false
+
+cheat70_desc = "فعال‌سازی حالت مشاهده نقشه"
+cheat70_code = "FF7272:00FF"
+cheat70_enable = false
+
+cheat71_desc = "فعال‌سازی افکت برای پرش معلق"
+cheat71_code = "FF7E5A:0080"
+cheat71_enable = false
+
+cheat72_desc = "حالت فوق سرعت/هایپر (در آسمان)"
+cheat72_code = "FFF09E:0000"
+cheat72_enable = false
+
+cheat73_desc = "غیرفعال کردن مردن"
+cheat73_code = "FFF0E6:0000"
+cheat73_enable = false
+
+cheat74_desc = "رد کردن مرحله (نسخه ابو)"
+cheat74_code = "FFF0E8:0020"
+cheat74_enable = false
+
+cheat75_desc = "تغییر دهنده کاراکتر بازی"
+cheat75_code = "FFF172:00BE"
+cheat75_enable = false
+
+cheat76_desc = "دور زدن قفل منطقه‌ای (Regional Lockout)"
+cheat76_code = "EAAT-AL1T"
+cheat76_enable = false
+
+cheat77_desc = "دور زدن قفل منطقه‌ای (روش دوم)"
+cheat77_code = "EAAT-AY1T"
+cheat77_enable = false
+
+cheat78_desc = "توقف بازی و فشردن A برای رد کردن مرحله"
+cheat78_code = "FF7279:0036"
+cheat78_enable = false
+
+cheat79_desc = "پریدن بلندتر"
+cheat79_code = "D4RB-YAC6"
+cheat79_enable = false
+
+cheat80_desc = "پریدن بسیار بلندتر"
+cheat80_code = "CLRB-YAC6"
+cheat80_enable = false
+
+cheat81_desc = "دسترسی به منوی دیباگ با فشردن A در منوی تنظیمات"
+cheat81_code = "D2GB-0A5C"
+cheat81_enable = false
+
+cheat82_desc = "رد کردن مرحله با توقف بازی و فشردن کلید A"
+cheat82_code = "ABAT-B93L"
+cheat82_enable = false
+
+cheat83_desc = "پرش قابل کنترل بی‌نهایت"
+cheat83_code = "ACMV-YACL"
+cheat83_enable = false
+
+cheat84_desc = "فشردن B در منوی تنظیمات برای باز شدن منوی دیباگ"
+cheat84_code = "FF7279:0050"
+cheat84_enable = false
+
+cheat85_desc = "فعال‌سازی سلامتی بی‌نهایت دیباگ"
+cheat85_code = "FF7E20:00FF"
+cheat85_enable = false
+
+cheat86_desc = "غیرفعال‌سازی سلامتی بی‌نهایت دیباگ"
+cheat86_code = "FF7E20:0000"
+cheat86_enable = false
+
+cheat87_desc = "نسوز شدن (روش Game Genie)"
+cheat87_code = "ADWV-YA26"
+cheat87_enable = false
+
+cheat88_desc = "چشمک زدن پس از ضربه خوردن ۲ برابر طولانی‌تر"
+cheat88_code = "LACB-0ABC"
+cheat88_enable = false
+
+cheat89_desc = "چشمک زدن پس از ضربه خوردن ۳ برابر طولانی‌تر"
+cheat89_code = "SACB-0ABC"
+cheat89_enable = false
+
+cheat90_desc = "پرش بلند همراه با فرود کندتر"
+cheat90_code = "FCRB-YAC6+NCRB-YABL"
+cheat90_enable = false
+
+cheat91_desc = "پرش فوق‌العاده همراه با فرود کندتر"
+cheat91_code = "DWRB-YAC6+NCRB-YABL"
+cheat91_enable = false
+
+cheat92_desc = "پرش ماه (خیلی بلند) همراه با فرود کندتر"
+cheat92_code = "CLRB-YAC6+NCRB-YABL"
+cheat92_enable = false

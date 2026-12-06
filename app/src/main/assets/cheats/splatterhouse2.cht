@@ -1,0 +1,129 @@
+cheats = 32
+
+cheat0_desc = "غیرقابل لمس (Untouchable)"
+cheat0_code = "AD2A-AA9J"
+cheat0_enable = false
+
+cheat1_desc = "غیرقابل لمس در برابر حملاتی که به بدن کاراکتر آسیب می‌زنند"
+cheat1_code = "ABFT-CA3N"
+cheat1_enable = false
+
+cheat2_desc = "غیرقابل لمس در برابر چیزهایی که به پاهای کاراکتر آسیب می‌زنند"
+cheat2_code = "AADA-CA56"
+cheat2_enable = false
+
+cheat3_desc = "جان نامحدود"
+cheat3_code = "AX3A-AA2N"
+cheat3_enable = false
+
+cheat4_desc = "شروع با ۲ جان"
+cheat4_code = "AE0A-AAG8"
+cheat4_enable = false
+
+cheat5_desc = "شروع با ۳ جان"
+cheat5_code = "AJ0A-AAG8"
+cheat5_enable = false
+
+cheat6_desc = "شروع با ۴ جان"
+cheat6_code = "AN0A-AAG8"
+cheat6_enable = false
+
+cheat7_desc = "شروع با ۶ جان"
+cheat7_code = "AY0A-AAG8"
+cheat7_enable = false
+
+cheat8_desc = "شروع با ۷ جان"
+cheat8_code = "A20A-AAG8"
+cheat8_enable = false
+
+cheat9_desc = "شروع با ۸ جان"
+cheat9_code = "A60A-AAG8"
+cheat9_enable = false
+
+cheat10_desc = "شروع با ۹ جان"
+cheat10_code = "BA0A-AAG8"
+cheat10_enable = false
+
+cheat11_desc = "شروع با ۱۰ جان"
+cheat11_code = "BE0A-AAG8"
+cheat11_enable = false
+
+cheat12_desc = "شروع با ۱ امتیاز سلامتی"
+cheat12_code = "AEBT-AAB6"
+cheat12_enable = false
+
+cheat13_desc = "شروع با ۲ امتیاز سلامتی"
+cheat13_code = "AJBT-AAB6"
+cheat13_enable = false
+
+cheat14_desc = "شروع با ۳ امتیاز سلامتی"
+cheat14_code = "ANBT-AAB6"
+cheat14_enable = false
+
+cheat15_desc = "شروع با ۵ امتیاز سلامتی"
+cheat15_code = "AYBT-AAB6"
+cheat15_enable = false
+
+cheat16_desc = "شروع با ۱۰ امتیاز سلامتی"
+cheat16_code = "BJBT-AAB6"
+cheat16_enable = false
+
+cheat17_desc = "شروع با ۱۵ امتیاز سلامتی"
+cheat17_code = "B6BT-AAB6"
+cheat17_enable = false
+
+cheat18_desc = "شروع با ۲۰ امتیاز سلامتی"
+cheat18_code = "CTBT-AAB6"
+cheat18_enable = false
+
+cheat19_desc = "شروع با ۲۵ امتیاز سلامتی"
+cheat19_code = "DEBT-AAB6"
+cheat19_enable = false
+
+cheat20_desc = "شروع با ۳۰ امتیاز سلامتی"
+cheat20_code = "D2BT-AAB6"
+cheat20_enable = false
+
+cheat21_desc = "شروع با ۵۰ امتیاز سلامتی"
+cheat21_code = "GJBT-AAB6"
+cheat21_enable = false
+
+cheat22_desc = "شروع با ۱۰۰ امتیاز سلامتی"
+cheat22_code = "NTBT-AAB6"
+cheat22_enable = false
+
+cheat23_desc = "شروع با ۲۰۰ امتیاز سلامتی"
+cheat23_code = "3ABT-AAB6"
+cheat23_enable = false
+
+cheat24_desc = "شروع با ۲۵۰ امتیاز سلامتی"
+cheat24_code = "9JBT-AAB6"
+cheat24_enable = false
+
+cheat25_desc = "انرژی نامحدود"
+cheat25_code = "AX2T-AA80"
+cheat25_enable = false
+
+cheat26_desc = "شکست‌ناپذیری"
+cheat26_code = "AM2A-AA9E"
+cheat26_enable = false
+
+cheat27_desc = "جان نامحدود"
+cheat27_code = "HH0T-AY0G"
+cheat27_enable = false
+
+cheat28_desc = "انرژی نامحدود"
+cheat28_code = "HH0T-AYYT"
+cheat28_enable = false
+
+cheat29_desc = "غیرقابل لمس توسط آب"
+cheat29_code = "AADA-CA96"
+cheat29_enable = false
+
+cheat30_desc = "انرژی نامحدود"
+cheat30_code = "FF00F7:0003"
+cheat30_enable = false
+
+cheat31_desc = "جان نامحدود"
+cheat31_code = "FF00F8:0003"
+cheat31_enable = false
